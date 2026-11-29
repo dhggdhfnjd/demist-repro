@@ -1,0 +1,23 @@
+# 不推上 GitHub 的東西（2026-11-29）
+
+# 資料（3.9 GB）：模擬與 SSVEP 窗、Localize-MI 準備好的資料、頭模型。
+# 也包含 data/ext_code/：作者的 DEMIST 程式與 Localize-MI 的 fx_bids.py，都沒有授權檔，只能在本機用。
+# 怎麼取得、怎麼重做，見 README.md 第 6 節與第 13 節。
+data/
+
+# 模型權重（0.7 GB；latest.pt 超過 GitHub 單檔 100 MB 上限）
+ckpt/
+
+# 論文全文（期刊版權）
+paper.txt
+
+# Python 環境與暫存
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 執行中的狀態檔、可以重產的檔
+logs/pretrain.pid
+manual/manual.html
+results/_pre_lcmv/

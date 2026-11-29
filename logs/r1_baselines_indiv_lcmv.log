@@ -1,0 +1,159 @@
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-01
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-02
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.05 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-03
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-04
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-05
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-06
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-07
+r1_baselines_indiv.csv indiv w200
+            dle      sd    sd_p    auc
+method                                
+LCMV     26.529  69.685  73.334  0.889
+MNE      27.416  47.775  67.580  0.830
+dSPM     23.246  33.797  58.439  0.916
+eLORETA  28.108  45.051  65.224  0.918
+floor 中位 2.2 mm
+done

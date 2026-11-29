@@ -1,0 +1,7 @@
+sub-01: 256 ch，traditional 縮放 [0.934, 0.98, 0.951]，殘差中位 2.5 mm，11 session，真值到最近源點中位 10.4 mm（最大 11.9），eLORETA 23 次
+sub-02: 256 ch，traditional 縮放 [0.903, 0.918, 0.93]，殘差中位 2.5 mm，6 session，真值到最近源點中位 10.5 mm（最大 13.5），eLORETA 23 次
+sub-03: 256 ch，traditional 縮放 [0.93, 0.885, 0.929]，殘差中位 2.6 mm，7 session，真值到最近源點中位 11.7 mm（最大 14.4），eLORETA 23 次
+sub-04: 256 ch，traditional 縮放 [0.92, 0.936, 0.922]，殘差中位 2.9 mm，9 session，真值到最近源點中位 8.8 mm（最大 13.4），eLORETA 23 次
+sub-05: 256 ch，traditional 縮放 [0.946, 1.022, 1.059]，殘差中位 2.6 mm，14 session，真值到最近源點中位 4.0 mm（最大 15.7），eLORETA 23 次
+sub-06: 256 ch，traditional 縮放 [0.983, 0.987, 1.01]，殘差中位 2.4 mm，7 session，真值到最近源點中位 7.4 mm（最大 10.6），eLORETA 23 次
+sub-07: 256 ch，traditional 縮放 [0.989, 0.98, 1.001]，殘差中位 2.3 mm，7 session，真值到最近源點中位 10.0 mm（最大 11.0），eLORETA 23 次

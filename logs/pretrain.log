@@ -1,0 +1,746 @@
+參數：decay 15,207,360、不 decay 42,840
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 0） 11-28 03:04
+step 100 ep 0 loss 1.1232 1.95s/step 牆鐘 20.9 分 11-28 03:24 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 200 ep 0 loss 0.9275 1.96s/step 牆鐘 18.7 分 11-28 03:43 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 300 ep 0 loss 0.9030 1.97s/step 牆鐘 22.4 分 11-28 04:06 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 400 ep 0 loss 0.8838 2.22s/step 牆鐘 23.8 分 11-28 04:29 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 500 ep 0 loss 0.8592 1.98s/step 牆鐘 36.3 分 11-28 05:06 ⚠ 2 步超過 30 秒（Mac 睡眠？）
+step 600 ep 0 loss 0.8357 1.97s/step 牆鐘 19.4 分 11-28 05:25 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 700 ep 0 loss 0.8115 1.96s/step 牆鐘 20.9 分 11-28 05:46 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 800 ep 0 loss 0.7747 1.97s/step 牆鐘 20.5 分 11-28 06:07 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 900 ep 0 loss 0.7675 1.96s/step 牆鐘 21.0 分 11-28 06:28 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 1000 ep 0 loss 0.7453 1.95s/step 牆鐘 32.5 分 11-28 07:00 ⚠ 2 步超過 30 秒（Mac 睡眠？）
+step 1100 ep 0 loss 0.7273 1.94s/step 牆鐘 25.4 分 11-28 07:26 ⚠ 2 步超過 30 秒（Mac 睡眠？）
+step 1200 ep 0 loss 0.7360 1.94s/step 牆鐘 27.0 分 11-28 07:53 ⚠ 2 步超過 30 秒（Mac 睡眠？）
+step 1300 ep 0 loss 0.7211 1.96s/step 牆鐘 18.7 分 11-28 08:11 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 1400 ep 0 loss 0.7059 2.04s/step 牆鐘 7.2 分 11-28 08:19 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 1500 ep 0 loss 0.7037 2.07s/step 牆鐘 3.5 分 11-28 08:22
+step 1600 ep 0 loss 0.7036 1.98s/step 牆鐘 3.3 分 11-28 08:25
+step 1700 ep 0 loss 0.6961 1.97s/step 牆鐘 3.3 分 11-28 08:29
+step 1800 ep 0 loss 0.6928 2.05s/step 牆鐘 3.4 分 11-28 08:32
+EPOCH 1 step 1875 train 0.7906 val_ssvep 0.5880 val_sim 0.7400 運算累計 1.4h 11-28 08:35
+step 1900 ep 1 loss 0.6508 1.99s/step 牆鐘 0.9 分 11-28 08:36
+step 2000 ep 1 loss 0.6463 1.96s/step 牆鐘 3.3 分 11-28 08:39
+step 2100 ep 1 loss 0.6318 1.96s/step 牆鐘 3.3 分 11-28 08:42
+step 2200 ep 1 loss 0.6184 2.02s/step 牆鐘 3.4 分 11-28 08:46
+step 2300 ep 1 loss 0.6034 1.94s/step 牆鐘 3.2 分 11-28 08:49
+step 2400 ep 1 loss 0.5969 1.94s/step 牆鐘 3.3 分 11-28 08:52
+step 2500 ep 1 loss 0.5902 1.95s/step 牆鐘 3.2 分 11-28 08:55
+step 2600 ep 1 loss 0.5896 1.97s/step 牆鐘 3.3 分 11-28 08:59
+step 2700 ep 1 loss 0.5821 1.98s/step 牆鐘 3.3 分 11-28 09:02
+step 2800 ep 1 loss 0.5581 1.97s/step 牆鐘 3.3 分 11-28 09:05
+step 2900 ep 1 loss 0.5640 1.97s/step 牆鐘 3.3 分 11-28 09:09
+step 3000 ep 1 loss 0.5503 1.97s/step 牆鐘 3.3 分 11-28 09:12
+step 3100 ep 1 loss 0.5493 1.97s/step 牆鐘 3.3 分 11-28 09:15
+step 3200 ep 1 loss 0.5333 1.98s/step 牆鐘 3.3 分 11-28 09:19
+step 3300 ep 1 loss 0.5294 1.97s/step 牆鐘 3.3 分 11-28 09:22
+step 3400 ep 1 loss 0.5273 1.98s/step 牆鐘 3.3 分 11-28 09:25
+step 3500 ep 1 loss 0.5221 1.98s/step 牆鐘 3.3 分 11-28 09:28
+step 3600 ep 1 loss 0.5125 1.98s/step 牆鐘 3.3 分 11-28 09:32
+step 3700 ep 1 loss 0.5117 1.98s/step 牆鐘 3.3 分 11-28 09:35
+EPOCH 2 step 3750 train 0.5674 val_ssvep 0.4856 val_sim 0.5023 運算累計 2.4h 11-28 09:37
+step 3800 ep 2 loss 0.5152 1.99s/step 牆鐘 1.7 分 11-28 09:39
+step 3900 ep 2 loss 0.5092 1.97s/step 牆鐘 3.3 分 11-28 09:42
+step 4000 ep 2 loss 0.5118 1.98s/step 牆鐘 3.3 分 11-28 09:45
+step 4100 ep 2 loss 0.5033 1.97s/step 牆鐘 3.3 分 11-28 09:49
+step 4200 ep 2 loss 0.4980 1.97s/step 牆鐘 3.3 分 11-28 09:52
+step 4300 ep 2 loss 0.5016 2.05s/step 牆鐘 3.4 分 11-28 09:55
+step 4400 ep 2 loss 0.4982 1.97s/step 牆鐘 3.3 分 11-28 09:59
+step 4500 ep 2 loss 0.5008 1.97s/step 牆鐘 3.3 分 11-28 10:02
+step 4600 ep 2 loss 0.4965 1.98s/step 牆鐘 3.3 分 11-28 10:05
+step 4700 ep 2 loss 0.4866 1.97s/step 牆鐘 3.3 分 11-28 10:09
+step 4800 ep 2 loss 0.4775 1.98s/step 牆鐘 3.3 分 11-28 10:12
+step 4900 ep 2 loss 0.4783 1.98s/step 牆鐘 3.3 分 11-28 10:15
+step 5000 ep 2 loss 0.4798 1.97s/step 牆鐘 3.3 分 11-28 10:18
+step 5100 ep 2 loss 0.4698 1.98s/step 牆鐘 3.3 分 11-28 10:22
+step 5200 ep 2 loss 0.4590 1.97s/step 牆鐘 3.3 分 11-28 10:25
+step 5300 ep 2 loss 0.4566 1.98s/step 牆鐘 3.3 分 11-28 10:28
+step 5400 ep 2 loss 0.4646 2.08s/step 牆鐘 3.4 分 11-28 10:32
+step 5500 ep 2 loss 0.4572 1.96s/step 牆鐘 3.3 分 11-28 10:35
+step 5600 ep 2 loss 0.4487 1.96s/step 牆鐘 3.3 分 11-28 10:38
+EPOCH 3 step 5625 train 0.4837 val_ssvep 0.4495 val_sim 0.4005 運算累計 3.5h 11-28 10:39
+step 5700 ep 3 loss 0.4491 1.96s/step 牆鐘 2.5 分 11-28 10:42
+step 5800 ep 3 loss 0.4416 1.95s/step 牆鐘 3.3 分 11-28 10:45
+step 5900 ep 3 loss 0.4414 1.97s/step 牆鐘 3.3 分 11-28 10:49
+step 6000 ep 3 loss 0.4508 1.96s/step 牆鐘 3.3 分 11-28 10:52
+step 6100 ep 3 loss 0.4363 1.96s/step 牆鐘 3.3 分 11-28 10:55
+step 6200 ep 3 loss 0.4486 1.96s/step 牆鐘 3.3 分 11-28 10:58
+step 6300 ep 3 loss 0.4389 1.96s/step 牆鐘 3.3 分 11-28 11:02
+step 6400 ep 3 loss 0.4383 1.97s/step 牆鐘 3.3 分 11-28 11:05
+step 6500 ep 3 loss 0.4368 1.97s/step 牆鐘 3.3 分 11-28 11:08
+step 6600 ep 3 loss 0.4319 1.97s/step 牆鐘 3.3 分 11-28 11:11
+step 6700 ep 3 loss 0.4367 1.97s/step 牆鐘 3.3 分 11-28 11:15
+step 6800 ep 3 loss 0.4390 1.97s/step 牆鐘 3.3 分 11-28 11:18
+step 6900 ep 3 loss 0.4321 1.97s/step 牆鐘 3.3 分 11-28 11:21
+step 7000 ep 3 loss 0.4260 2.08s/step 牆鐘 3.4 分 11-28 11:25
+step 7100 ep 3 loss 0.4218 1.96s/step 牆鐘 3.3 分 11-28 11:28
+step 7200 ep 3 loss 0.4244 1.97s/step 牆鐘 3.3 分 11-28 11:31
+step 7300 ep 3 loss 0.4237 1.97s/step 牆鐘 3.3 分 11-28 11:35
+step 7400 ep 3 loss 0.4124 1.96s/step 牆鐘 3.3 分 11-28 11:38
+step 7500 ep 3 loss 0.4187 1.97s/step 牆鐘 3.3 分 11-28 11:41
+EPOCH 4 step 7500 train 0.4339 val_ssvep 0.4190 val_sim 0.3563 運算累計 4.5h 11-28 11:42
+step 7600 ep 4 loss 0.4125 1.97s/step 牆鐘 3.3 分 11-28 11:45
+step 7700 ep 4 loss 0.4101 1.97s/step 牆鐘 3.3 分 11-28 11:48
+step 7800 ep 4 loss 0.4086 1.97s/step 牆鐘 3.3 分 11-28 11:51
+step 7900 ep 4 loss 0.4159 1.96s/step 牆鐘 3.3 分 11-28 11:55
+step 8000 ep 4 loss 0.4067 1.96s/step 牆鐘 3.3 分 11-28 11:58
+step 8100 ep 4 loss 0.4027 1.96s/step 牆鐘 3.3 分 11-28 12:01
+step 8200 ep 4 loss 0.4066 1.96s/step 牆鐘 3.3 分 11-28 12:05
+step 8300 ep 4 loss 0.4075 1.96s/step 牆鐘 3.3 分 11-28 12:08
+step 8400 ep 4 loss 0.3962 1.97s/step 牆鐘 3.3 分 11-28 12:11
+step 8500 ep 4 loss 0.3955 1.97s/step 牆鐘 3.3 分 11-28 12:14
+step 8600 ep 4 loss 0.4027 1.97s/step 牆鐘 3.3 分 11-28 12:18
+step 8700 ep 4 loss 0.3999 1.96s/step 牆鐘 3.3 分 11-28 12:21
+step 8800 ep 4 loss 0.3953 1.97s/step 牆鐘 3.3 分 11-28 12:24
+step 8900 ep 4 loss 0.3951 1.96s/step 牆鐘 3.3 分 11-28 12:28
+step 9000 ep 4 loss 0.3921 1.96s/step 牆鐘 3.3 分 11-28 12:31
+step 9100 ep 4 loss 0.3905 1.96s/step 牆鐘 3.3 分 11-28 12:34
+step 9200 ep 4 loss 0.3902 1.96s/step 牆鐘 3.3 分 11-28 12:37
+step 9300 ep 4 loss 0.3936 1.96s/step 牆鐘 3.3 分 11-28 12:41
+EPOCH 5 step 9375 train 0.4008 val_ssvep 0.3989 val_sim 0.3243 運算累計 5.5h 11-28 12:43
+step 9400 ep 5 loss 0.3871 1.97s/step 牆鐘 0.9 分 11-28 12:44
+step 9500 ep 5 loss 0.3758 1.97s/step 牆鐘 3.3 分 11-28 12:48
+step 9600 ep 5 loss 0.3841 1.97s/step 牆鐘 3.4 分 11-28 12:51
+step 9700 ep 5 loss 0.3751 1.97s/step 牆鐘 3.3 分 11-28 12:54
+step 9800 ep 5 loss 0.3796 1.94s/step 牆鐘 3.2 分 11-28 12:58
+step 9900 ep 5 loss 0.3729 2.02s/step 牆鐘 3.4 分 11-28 13:01
+step 10000 ep 5 loss 0.3705 2.04s/step 牆鐘 3.5 分 11-28 13:04
+step 10100 ep 5 loss 0.3691 2.02s/step 牆鐘 3.4 分 11-28 13:08
+step 10200 ep 5 loss 0.3651 1.95s/step 牆鐘 3.3 分 11-28 13:11
+step 10300 ep 5 loss 0.3621 1.95s/step 牆鐘 3.3 分 11-28 13:14
+step 10400 ep 5 loss 0.3654 1.95s/step 牆鐘 3.3 分 11-28 13:18
+step 10500 ep 5 loss 0.3651 1.95s/step 牆鐘 3.3 分 11-28 13:21
+step 10600 ep 5 loss 0.3630 1.95s/step 牆鐘 3.3 分 11-28 13:24
+step 10700 ep 5 loss 0.3710 1.96s/step 牆鐘 3.3 分 11-28 13:28
+step 10800 ep 5 loss 0.3586 1.94s/step 牆鐘 3.3 分 11-28 13:31
+step 10900 ep 5 loss 0.3518 1.96s/step 牆鐘 3.3 分 11-28 13:34
+step 11000 ep 5 loss 0.3552 1.97s/step 牆鐘 3.3 分 11-28 13:37
+step 11100 ep 5 loss 0.3611 1.96s/step 牆鐘 3.3 分 11-28 13:41
+step 11200 ep 5 loss 0.3435 1.96s/step 牆鐘 3.3 分 11-28 13:44
+EPOCH 6 step 11250 train 0.3657 val_ssvep 0.3716 val_sim 0.2750 運算累計 6.6h 11-28 13:46
+step 11300 ep 6 loss 0.3420 1.98s/step 牆鐘 1.7 分 11-28 13:48
+step 11400 ep 6 loss 0.3507 1.96s/step 牆鐘 3.3 分 11-28 13:51
+step 11500 ep 6 loss 0.3378 1.96s/step 牆鐘 3.3 分 11-28 13:54
+step 11600 ep 6 loss 0.3436 1.96s/step 牆鐘 3.3 分 11-28 13:57
+step 11700 ep 6 loss 0.3362 1.96s/step 牆鐘 3.3 分 11-28 14:01
+step 11800 ep 6 loss 0.3459 1.96s/step 牆鐘 3.3 分 11-28 14:04
+step 11900 ep 6 loss 0.3373 1.97s/step 牆鐘 3.3 分 11-28 14:07
+step 12000 ep 6 loss 0.3371 1.96s/step 牆鐘 3.3 分 11-28 14:11
+step 12100 ep 6 loss 0.3360 1.96s/step 牆鐘 3.3 分 11-28 14:14
+step 12200 ep 6 loss 0.3303 1.97s/step 牆鐘 3.3 分 11-28 14:17
+step 12300 ep 6 loss 0.3274 1.97s/step 牆鐘 3.3 分 11-28 14:20
+step 12400 ep 6 loss 0.3307 1.97s/step 牆鐘 3.3 分 11-28 14:24
+step 12500 ep 6 loss 0.3284 1.97s/step 牆鐘 3.3 分 11-28 14:27
+step 12600 ep 6 loss 0.3297 1.96s/step 牆鐘 3.3 分 11-28 14:30
+step 12700 ep 6 loss 0.3249 1.97s/step 牆鐘 3.3 分 11-28 14:34
+step 12800 ep 6 loss 0.3208 1.96s/step 牆鐘 3.3 分 11-28 14:37
+step 12900 ep 6 loss 0.3309 1.96s/step 牆鐘 3.3 分 11-28 14:40
+step 13000 ep 6 loss 0.3193 1.97s/step 牆鐘 3.3 分 11-28 14:43
+step 13100 ep 6 loss 0.3202 1.96s/step 牆鐘 3.3 分 11-28 14:47
+EPOCH 7 step 13125 train 0.3328 val_ssvep 0.3452 val_sim 0.2541 運算累計 7.6h 11-28 14:48
+step 13200 ep 7 loss 0.3163 1.99s/step 牆鐘 2.5 分 11-28 14:50
+step 13300 ep 7 loss 0.3139 2.01s/step 牆鐘 3.4 分 11-28 14:54
+step 13400 ep 7 loss 0.3141 1.96s/step 牆鐘 3.3 分 11-28 14:57
+step 13500 ep 7 loss 0.3090 1.96s/step 牆鐘 3.3 分 11-28 15:00
+step 13600 ep 7 loss 0.3095 1.97s/step 牆鐘 3.3 分 11-28 15:04
+step 13700 ep 7 loss 0.3151 1.99s/step 牆鐘 3.4 分 11-28 15:07
+step 13800 ep 7 loss 0.3146 1.96s/step 牆鐘 8.1 分 11-28 15:15 ⚠ 2 步超過 30 秒（Mac 睡眠？）
+step 13900 ep 7 loss 0.3076 2.37s/step 牆鐘 4.7 分 11-28 15:20 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 14000 ep 7 loss 0.3095 2.10s/step 牆鐘 4.0 分 11-28 15:24
+step 14100 ep 7 loss 0.3112 1.96s/step 牆鐘 3.3 分 11-28 15:27
+step 14200 ep 7 loss 0.3034 2.07s/step 牆鐘 3.4 分 11-28 15:31
+step 14300 ep 7 loss 0.3107 2.08s/step 牆鐘 3.6 分 11-28 15:34
+step 14400 ep 7 loss 0.2980 3.91s/step 牆鐘 7.5 分 11-28 15:42
+step 14500 ep 7 loss 0.2963 4.99s/step 牆鐘 10.8 分 11-28 15:52
+step 14600 ep 7 loss 0.3020 4.62s/step 牆鐘 7.8 分 11-28 16:00
+step 14700 ep 7 loss 0.3001 2.22s/step 牆鐘 3.7 分 11-28 16:04
+step 14800 ep 7 loss 0.2963 2.20s/step 牆鐘 3.7 分 11-28 16:08
+step 14900 ep 7 loss 0.2947 2.19s/step 牆鐘 3.7 分 11-28 16:11
+step 15000 ep 7 loss 0.3032 2.20s/step 牆鐘 3.7 分 11-28 16:15
+EPOCH 8 step 15000 train 0.3065 val_ssvep 0.3183 val_sim 0.2372 運算累計 9.0h 11-28 16:15
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 15000、epoch 8
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 15000） 11-28 16:27
+step 15100 ep 8 loss 0.2908 2.14s/step 牆鐘 3.6 分 11-28 16:30
+step 15200 ep 8 loss 0.2961 2.10s/step 牆鐘 3.5 分 11-28 16:34
+step 15300 ep 8 loss 0.2963 2.03s/step 牆鐘 3.4 分 11-28 16:37
+step 15400 ep 8 loss 0.2913 2.05s/step 牆鐘 3.4 分 11-28 16:41
+step 15500 ep 8 loss 0.2922 2.06s/step 牆鐘 3.5 分 11-28 16:44
+step 15600 ep 8 loss 0.2822 2.14s/step 牆鐘 3.6 分 11-28 16:48
+step 15700 ep 8 loss 0.2861 2.20s/step 牆鐘 3.7 分 11-28 16:51
+step 15800 ep 8 loss 0.2829 2.18s/step 牆鐘 3.6 分 11-28 16:55
+step 15900 ep 8 loss 0.2830 2.17s/step 牆鐘 3.6 分 11-28 16:59
+step 16000 ep 8 loss 0.2887 2.15s/step 牆鐘 3.6 分 11-28 17:02
+step 16100 ep 8 loss 0.2847 2.14s/step 牆鐘 3.6 分 11-28 17:06
+step 16200 ep 8 loss 0.2789 2.22s/step 牆鐘 3.7 分 11-28 17:10
+step 16300 ep 8 loss 0.2800 2.20s/step 牆鐘 3.7 分 11-28 17:13
+step 16400 ep 8 loss 0.2652 2.16s/step 牆鐘 3.6 分 11-28 17:17
+step 16500 ep 8 loss 0.2787 2.19s/step 牆鐘 3.7 分 11-28 17:21
+step 16600 ep 8 loss 0.2781 2.23s/step 牆鐘 3.7 分 11-28 17:24
+step 16700 ep 8 loss 0.2758 2.12s/step 牆鐘 3.6 分 11-28 17:28
+step 16800 ep 8 loss 0.2697 2.15s/step 牆鐘 3.7 分 11-28 17:31
+EPOCH 9 step 16875 train 0.2832 val_ssvep 0.3002 val_sim 0.2276 運算累計 10.1h 11-28 17:35
+step 16900 ep 9 loss 0.2584 2.18s/step 牆鐘 1.0 分 11-28 17:36
+step 17000 ep 9 loss 0.2683 2.12s/step 牆鐘 3.6 分 11-28 17:39
+step 17100 ep 9 loss 0.2765 2.18s/step 牆鐘 3.6 分 11-28 17:43
+step 17200 ep 9 loss 0.2708 2.21s/step 牆鐘 3.6 分 11-28 17:46
+step 17300 ep 9 loss 0.2759 2.24s/step 牆鐘 3.8 分 11-28 17:50
+step 17400 ep 9 loss 0.2748 2.18s/step 牆鐘 3.7 分 11-28 17:54
+step 17500 ep 9 loss 0.2663 2.23s/step 牆鐘 3.7 分 11-28 17:58
+step 17600 ep 9 loss 0.2678 2.17s/step 牆鐘 3.6 分 11-28 18:01
+step 17700 ep 9 loss 0.2678 2.18s/step 牆鐘 3.6 分 11-28 18:05
+step 17800 ep 9 loss 0.2661 2.18s/step 牆鐘 3.7 分 11-28 18:09
+step 17900 ep 9 loss 0.2526 2.14s/step 牆鐘 3.6 分 11-28 18:12
+step 18000 ep 9 loss 0.2675 2.14s/step 牆鐘 3.6 分 11-28 18:16
+step 18100 ep 9 loss 0.2646 2.13s/step 牆鐘 3.6 分 11-28 18:19
+step 18200 ep 9 loss 0.2581 2.11s/step 牆鐘 3.5 分 11-28 18:23
+step 18300 ep 9 loss 0.2663 2.03s/step 牆鐘 3.4 分 11-28 18:26
+step 18400 ep 9 loss 0.2577 2.05s/step 牆鐘 3.4 分 11-28 18:30
+step 18500 ep 9 loss 0.2549 2.05s/step 牆鐘 3.4 分 11-28 18:33
+step 18600 ep 9 loss 0.2530 2.04s/step 牆鐘 3.4 分 11-28 18:37
+step 18700 ep 9 loss 0.2560 2.05s/step 牆鐘 3.4 分 11-28 18:40
+EPOCH 10 step 18750 train 0.2644 val_ssvep 0.2836 val_sim 0.2193 運算累計 11.2h 11-28 18:42
+step 18800 ep 10 loss 0.2596 2.05s/step 牆鐘 1.8 分 11-28 18:44
+step 18900 ep 10 loss 0.2570 2.04s/step 牆鐘 3.4 分 11-28 18:47
+step 19000 ep 10 loss 0.2502 2.03s/step 牆鐘 3.4 分 11-28 18:51
+step 19100 ep 10 loss 0.2503 2.04s/step 牆鐘 3.4 分 11-28 18:54
+step 19200 ep 10 loss 0.2587 2.04s/step 牆鐘 3.4 分 11-28 18:57
+step 19300 ep 10 loss 0.2503 2.05s/step 牆鐘 3.4 分 11-28 19:01
+step 19400 ep 10 loss 0.2512 2.05s/step 牆鐘 3.4 分 11-28 19:04
+step 19500 ep 10 loss 0.2454 2.04s/step 牆鐘 3.4 分 11-28 19:08
+step 19600 ep 10 loss 0.2545 2.05s/step 牆鐘 3.5 分 11-28 19:11
+step 19700 ep 10 loss 0.2517 2.04s/step 牆鐘 3.5 分 11-28 19:15
+step 19800 ep 10 loss 0.2417 2.03s/step 牆鐘 3.4 分 11-28 19:18
+step 19900 ep 10 loss 0.2491 2.03s/step 牆鐘 3.4 分 11-28 19:21
+step 20000 ep 10 loss 0.2514 2.04s/step 牆鐘 3.4 分 11-28 19:25
+step 20100 ep 10 loss 0.2507 2.04s/step 牆鐘 3.4 分 11-28 19:28
+step 20200 ep 10 loss 0.2493 2.04s/step 牆鐘 3.4 分 11-28 19:32
+step 20300 ep 10 loss 0.2429 2.04s/step 牆鐘 3.4 分 11-28 19:35
+step 20400 ep 10 loss 0.2440 2.03s/step 牆鐘 3.4 分 11-28 19:38
+step 20500 ep 10 loss 0.2450 2.02s/step 牆鐘 3.4 分 11-28 19:42
+step 20600 ep 10 loss 0.2491 2.03s/step 牆鐘 3.4 分 11-28 19:45
+EPOCH 11 step 20625 train 0.2499 val_ssvep 0.2702 val_sim 0.2151 運算累計 12.3h 11-28 19:46
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 20625、epoch 11
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 20625） 11-28 19:47
+step 20700 ep 11 loss 0.2457 1.99s/step 牆鐘 2.5 分 11-28 19:49
+step 20800 ep 11 loss 0.2456 2.00s/step 牆鐘 3.3 分 11-28 19:53
+step 20900 ep 11 loss 0.2360 2.01s/step 牆鐘 3.3 分 11-28 19:56
+step 21000 ep 11 loss 0.2387 2.01s/step 牆鐘 3.3 分 11-28 19:59
+step 21100 ep 11 loss 0.2404 2.00s/step 牆鐘 3.3 分 11-28 20:03
+step 21200 ep 11 loss 0.2358 2.01s/step 牆鐘 3.3 分 11-28 20:06
+step 21300 ep 11 loss 0.2401 2.01s/step 牆鐘 3.4 分 11-28 20:09
+step 21400 ep 11 loss 0.2442 2.01s/step 牆鐘 3.4 分 11-28 20:13
+step 21500 ep 11 loss 0.2331 2.02s/step 牆鐘 3.4 分 11-28 20:16
+step 21600 ep 11 loss 0.2388 2.02s/step 牆鐘 3.4 分 11-28 20:19
+step 21700 ep 11 loss 0.2354 2.01s/step 牆鐘 3.4 分 11-28 20:23
+step 21800 ep 11 loss 0.2374 2.05s/step 牆鐘 3.5 分 11-28 20:26
+step 21900 ep 11 loss 0.2339 2.02s/step 牆鐘 3.4 分 11-28 20:30
+step 22000 ep 11 loss 0.2338 2.01s/step 牆鐘 3.4 分 11-28 20:33
+step 22100 ep 11 loss 0.2413 2.02s/step 牆鐘 3.4 分 11-28 20:36
+step 22200 ep 11 loss 0.2363 2.02s/step 牆鐘 3.4 分 11-28 20:40
+step 22300 ep 11 loss 0.2406 2.02s/step 牆鐘 3.4 分 11-28 20:43
+step 22400 ep 11 loss 0.2388 2.02s/step 牆鐘 3.4 分 11-28 20:47
+step 22500 ep 11 loss 0.2298 2.02s/step 牆鐘 3.4 分 11-28 20:50
+EPOCH 12 step 22500 train 0.2381 val_ssvep 0.2606 val_sim 0.2133 運算累計 13.4h 11-28 20:50
+step 22600 ep 12 loss 0.2264 2.03s/step 牆鐘 3.4 分 11-28 20:54
+step 22700 ep 12 loss 0.2250 2.03s/step 牆鐘 3.4 分 11-28 20:57
+step 22800 ep 12 loss 0.2263 2.04s/step 牆鐘 3.4 分 11-28 21:00
+step 22900 ep 12 loss 0.2256 2.03s/step 牆鐘 3.4 分 11-28 21:04
+step 23000 ep 12 loss 0.2299 2.04s/step 牆鐘 3.4 分 11-28 21:07
+step 23100 ep 12 loss 0.2306 2.04s/step 牆鐘 3.4 分 11-28 21:11
+step 23200 ep 12 loss 0.2350 2.04s/step 牆鐘 3.4 分 11-28 21:14
+step 23300 ep 12 loss 0.2358 2.04s/step 牆鐘 3.4 分 11-28 21:17
+step 23400 ep 12 loss 0.2305 2.03s/step 牆鐘 3.4 分 11-28 21:21
+step 23500 ep 12 loss 0.2244 2.08s/step 牆鐘 3.6 分 11-28 21:24
+step 23600 ep 12 loss 0.2350 2.02s/step 牆鐘 3.4 分 11-28 21:28
+step 23700 ep 12 loss 0.2315 2.03s/step 牆鐘 3.4 分 11-28 21:31
+step 23800 ep 12 loss 0.2309 2.12s/step 牆鐘 3.5 分 11-28 21:35
+step 23900 ep 12 loss 0.2253 2.03s/step 牆鐘 3.4 分 11-28 21:38
+step 24000 ep 12 loss 0.2226 2.03s/step 牆鐘 3.4 分 11-28 21:42
+step 24100 ep 12 loss 0.2282 2.03s/step 牆鐘 3.4 分 11-28 21:45
+step 24200 ep 12 loss 0.2253 2.04s/step 牆鐘 3.4 分 11-28 21:48
+step 24300 ep 12 loss 0.2210 2.03s/step 牆鐘 3.4 分 11-28 21:52
+EPOCH 13 step 24375 train 0.2284 val_ssvep 0.2543 val_sim 0.2126 運算累計 14.4h 11-28 21:55
+step 24400 ep 13 loss 0.2217 2.04s/step 牆鐘 0.9 分 11-28 21:56
+step 24500 ep 13 loss 0.2212 2.04s/step 牆鐘 3.4 分 11-28 21:59
+step 24600 ep 13 loss 0.2248 2.03s/step 牆鐘 3.4 分 11-28 22:02
+step 24700 ep 13 loss 0.2306 2.03s/step 牆鐘 3.4 分 11-28 22:06
+step 24800 ep 13 loss 0.2173 2.03s/step 牆鐘 3.4 分 11-28 22:09
+step 24900 ep 13 loss 0.2212 2.02s/step 牆鐘 3.4 分 11-28 22:13
+step 25000 ep 13 loss 0.2222 2.03s/step 牆鐘 3.4 分 11-28 22:16
+step 25100 ep 13 loss 0.2127 2.03s/step 牆鐘 3.4 分 11-28 22:19
+step 25200 ep 13 loss 0.2266 2.03s/step 牆鐘 3.4 分 11-28 22:23
+step 25300 ep 13 loss 0.2189 2.04s/step 牆鐘 3.4 分 11-28 22:26
+step 25400 ep 13 loss 0.2168 2.03s/step 牆鐘 3.4 分 11-28 22:30
+step 25500 ep 13 loss 0.2236 2.03s/step 牆鐘 3.4 分 11-28 22:33
+step 25600 ep 13 loss 0.2148 2.03s/step 牆鐘 3.4 分 11-28 22:36
+step 25700 ep 13 loss 0.2212 2.04s/step 牆鐘 3.4 分 11-28 22:40
+step 25800 ep 13 loss 0.2128 2.03s/step 牆鐘 3.4 分 11-28 22:43
+step 25900 ep 13 loss 0.2174 2.03s/step 牆鐘 3.4 分 11-28 22:47
+step 26000 ep 13 loss 0.2191 2.03s/step 牆鐘 3.4 分 11-28 22:50
+step 26100 ep 13 loss 0.2179 2.03s/step 牆鐘 3.4 分 11-28 22:53
+step 26200 ep 13 loss 0.2190 2.03s/step 牆鐘 3.4 分 11-28 22:57
+EPOCH 14 step 26250 train 0.2198 val_ssvep 0.2421 val_sim 0.2104 運算累計 15.5h 11-28 22:59
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 26250、epoch 14
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 26250） 11-28 22:59
+step 26300 ep 14 loss 0.2214 1.97s/step 牆鐘 1.6 分 11-28 23:01
+step 26400 ep 14 loss 0.2203 2.01s/step 牆鐘 3.4 分 11-28 23:04
+step 26500 ep 14 loss 0.2126 2.01s/step 牆鐘 3.4 分 11-28 23:07
+step 26600 ep 14 loss 0.2163 2.01s/step 牆鐘 3.4 分 11-28 23:11
+step 26700 ep 14 loss 0.2145 2.00s/step 牆鐘 3.3 分 11-28 23:14
+step 26800 ep 14 loss 0.2124 2.00s/step 牆鐘 3.3 分 11-28 23:17
+step 26900 ep 14 loss 0.2147 2.01s/step 牆鐘 3.4 分 11-28 23:21
+step 27000 ep 14 loss 0.2165 2.01s/step 牆鐘 3.4 分 11-28 23:24
+step 27100 ep 14 loss 0.2180 2.02s/step 牆鐘 3.4 分 11-28 23:28
+step 27200 ep 14 loss 0.2124 2.04s/step 牆鐘 3.5 分 11-28 23:31
+step 27300 ep 14 loss 0.2145 2.08s/step 牆鐘 3.5 分 11-28 23:35
+step 27400 ep 14 loss 0.2110 2.08s/step 牆鐘 3.5 分 11-28 23:38
+step 27500 ep 14 loss 0.2157 2.07s/step 牆鐘 3.5 分 11-28 23:42
+step 27600 ep 14 loss 0.2077 2.04s/step 牆鐘 3.4 分 11-28 23:45
+step 27700 ep 14 loss 0.2045 2.03s/step 牆鐘 3.4 分 11-28 23:48
+step 27800 ep 14 loss 0.2085 2.01s/step 牆鐘 3.4 分 11-28 23:52
+step 27900 ep 14 loss 0.2043 2.13s/step 牆鐘 3.7 分 11-28 23:55
+step 28000 ep 14 loss 0.2072 2.30s/step 牆鐘 4.1 分 11-29 00:00
+step 28100 ep 14 loss 0.2069 2.40s/step 牆鐘 4.0 分 11-29 00:04
+EPOCH 15 step 28125 train 0.2123 val_ssvep 0.2346 val_sim 0.2042 運算累計 16.6h 11-29 00:05
+step 28200 ep 15 loss 0.1984 2.34s/step 牆鐘 2.9 分 11-29 00:08
+step 28300 ep 15 loss 0.2011 2.04s/step 牆鐘 3.4 分 11-29 00:11
+step 28400 ep 15 loss 0.2090 2.28s/step 牆鐘 3.8 分 11-29 00:15
+step 28500 ep 15 loss 0.2056 2.36s/step 牆鐘 4.4 分 11-29 00:20
+step 28600 ep 15 loss 0.2024 2.30s/step 牆鐘 3.9 分 11-29 00:23
+step 28700 ep 15 loss 0.2142 2.21s/step 牆鐘 3.7 分 11-29 00:27
+step 28800 ep 15 loss 0.2018 2.21s/step 牆鐘 3.7 分 11-29 00:31
+step 28900 ep 15 loss 0.2035 2.22s/step 牆鐘 3.7 分 11-29 00:35
+step 29000 ep 15 loss 0.2109 2.26s/step 牆鐘 3.8 分 11-29 00:38
+step 29100 ep 15 loss 0.2089 2.25s/step 牆鐘 3.8 分 11-29 00:42
+step 29200 ep 15 loss 0.2097 2.25s/step 牆鐘 3.8 分 11-29 00:46
+step 29300 ep 15 loss 0.2055 2.26s/step 牆鐘 3.8 分 11-29 00:50
+step 29400 ep 15 loss 0.2040 2.25s/step 牆鐘 3.8 分 11-29 00:53
+step 29500 ep 15 loss 0.1989 2.25s/step 牆鐘 3.8 分 11-29 00:57
+step 29600 ep 15 loss 0.2050 2.25s/step 牆鐘 3.8 分 11-29 01:01
+step 29700 ep 15 loss 0.2103 2.13s/step 牆鐘 3.6 分 11-29 01:05
+step 29800 ep 15 loss 0.2024 2.13s/step 牆鐘 3.6 分 11-29 01:08
+step 29900 ep 15 loss 0.2034 2.13s/step 牆鐘 3.6 分 11-29 01:12
+step 30000 ep 15 loss 0.2064 2.12s/step 牆鐘 3.5 分 11-29 01:15
+EPOCH 16 step 30000 train 0.2054 val_ssvep 0.2295 val_sim 0.2022 運算累計 17.8h 11-29 01:16
+step 30100 ep 16 loss 0.2010 2.13s/step 牆鐘 3.6 分 11-29 01:19
+step 30200 ep 16 loss 0.2049 2.13s/step 牆鐘 3.6 分 11-29 01:23
+step 30300 ep 16 loss 0.1959 2.17s/step 牆鐘 3.6 分 11-29 01:26
+step 30400 ep 16 loss 0.1967 2.14s/step 牆鐘 3.6 分 11-29 01:30
+step 30500 ep 16 loss 0.2038 2.13s/step 牆鐘 3.6 分 11-29 01:34
+step 30600 ep 16 loss 0.1983 2.12s/step 牆鐘 3.5 分 11-29 01:37
+step 30700 ep 16 loss 0.2000 2.13s/step 牆鐘 3.6 分 11-29 01:41
+step 30800 ep 16 loss 0.2047 2.13s/step 牆鐘 3.6 分 11-29 01:44
+step 30900 ep 16 loss 0.2002 2.14s/step 牆鐘 3.6 分 11-29 01:48
+step 31000 ep 16 loss 0.2005 2.11s/step 牆鐘 3.5 分 11-29 01:51
+step 31100 ep 16 loss 0.2001 2.03s/step 牆鐘 3.4 分 11-29 01:55
+step 31200 ep 16 loss 0.2032 2.13s/step 牆鐘 3.5 分 11-29 01:58
+step 31300 ep 16 loss 0.2023 2.07s/step 牆鐘 3.5 分 11-29 02:02
+step 31400 ep 16 loss 0.2007 2.03s/step 牆鐘 3.4 分 11-29 02:05
+step 31500 ep 16 loss 0.1997 2.04s/step 牆鐘 3.4 分 11-29 02:09
+step 31600 ep 16 loss 0.1925 2.04s/step 牆鐘 3.4 分 11-29 02:12
+step 31700 ep 16 loss 0.1929 2.28s/step 牆鐘 3.8 分 11-29 02:16
+step 31800 ep 16 loss 0.1995 2.28s/step 牆鐘 3.9 分 11-29 02:20
+EPOCH 17 step 31875 train 0.1996 val_ssvep 0.2246 val_sim 0.2006 運算累計 18.9h 11-29 02:23
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 31875、epoch 17
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 31875） 11-29 02:23
+step 31900 ep 17 loss 0.1985 2.14s/step 牆鐘 0.9 分 11-29 02:24
+step 32000 ep 17 loss 0.1970 2.24s/step 牆鐘 3.7 分 11-29 02:28
+step 32100 ep 17 loss 0.1924 2.24s/step 牆鐘 3.8 分 11-29 02:31
+step 32200 ep 17 loss 0.1945 2.28s/step 牆鐘 3.8 分 11-29 02:35
+step 32300 ep 17 loss 0.1995 2.20s/step 牆鐘 3.7 分 11-29 02:39
+step 32400 ep 17 loss 0.1941 2.02s/step 牆鐘 3.4 分 11-29 02:42
+step 32500 ep 17 loss 0.1942 2.02s/step 牆鐘 3.4 分 11-29 02:46
+step 32600 ep 17 loss 0.1950 2.03s/step 牆鐘 3.4 分 11-29 02:49
+step 32700 ep 17 loss 0.1956 2.03s/step 牆鐘 3.4 分 11-29 02:53
+step 32800 ep 17 loss 0.1955 2.11s/step 牆鐘 3.5 分 11-29 02:56
+step 32900 ep 17 loss 0.1961 2.11s/step 牆鐘 3.5 分 11-29 03:00
+step 33000 ep 17 loss 0.1917 2.11s/step 牆鐘 3.5 分 11-29 03:03
+step 33100 ep 17 loss 0.2014 2.12s/step 牆鐘 3.5 分 11-29 03:07
+step 33200 ep 17 loss 0.1886 2.12s/step 牆鐘 3.5 分 11-29 03:10
+step 33300 ep 17 loss 0.1979 2.12s/step 牆鐘 3.5 分 11-29 03:14
+step 33400 ep 17 loss 0.1917 2.11s/step 牆鐘 3.5 分 11-29 03:17
+step 33500 ep 17 loss 0.1886 2.11s/step 牆鐘 3.5 分 11-29 03:21
+step 33600 ep 17 loss 0.1937 2.02s/step 牆鐘 3.4 分 11-29 03:24
+step 33700 ep 17 loss 0.1922 2.03s/step 牆鐘 3.4 分 11-29 03:28
+EPOCH 18 step 33750 train 0.1943 val_ssvep 0.2216 val_sim 0.2064 運算累計 20.0h 11-29 03:30
+step 33800 ep 18 loss 0.1967 2.05s/step 牆鐘 1.7 分 11-29 03:31
+step 33900 ep 18 loss 0.1838 2.04s/step 牆鐘 3.4 分 11-29 03:35
+step 34000 ep 18 loss 0.1867 2.03s/step 牆鐘 3.4 分 11-29 03:38
+step 34100 ep 18 loss 0.1874 2.06s/step 牆鐘 3.5 分 11-29 03:42
+step 34200 ep 18 loss 0.1918 2.03s/step 牆鐘 3.4 分 11-29 03:45
+step 34300 ep 18 loss 0.1923 2.04s/step 牆鐘 3.4 分 11-29 03:48
+step 34400 ep 18 loss 0.1847 2.04s/step 牆鐘 3.4 分 11-29 03:52
+step 34500 ep 18 loss 0.1948 2.16s/step 牆鐘 3.7 分 11-29 03:55
+step 34600 ep 18 loss 0.1857 2.03s/step 牆鐘 3.4 分 11-29 03:59
+step 34700 ep 18 loss 0.1857 2.04s/step 牆鐘 3.4 分 11-29 04:02
+step 34800 ep 18 loss 0.1906 2.04s/step 牆鐘 3.4 分 11-29 04:06
+step 34900 ep 18 loss 0.1869 2.05s/step 牆鐘 3.4 分 11-29 04:09
+step 35000 ep 18 loss 0.1972 2.05s/step 牆鐘 3.4 分 11-29 04:13
+step 35100 ep 18 loss 0.1893 2.03s/step 牆鐘 3.4 分 11-29 04:16
+step 35200 ep 18 loss 0.1921 2.04s/step 牆鐘 3.4 分 11-29 04:19
+step 35300 ep 18 loss 0.1921 2.03s/step 牆鐘 3.4 分 11-29 04:23
+step 35400 ep 18 loss 0.1935 2.03s/step 牆鐘 3.4 分 11-29 04:26
+step 35500 ep 18 loss 0.1833 2.04s/step 牆鐘 3.4 分 11-29 04:30
+step 35600 ep 18 loss 0.1867 2.04s/step 牆鐘 3.4 分 11-29 04:33
+EPOCH 19 step 35625 train 0.1893 val_ssvep 0.2148 val_sim 0.1993 運算累計 21.0h 11-29 04:34
+step 35700 ep 19 loss 0.1846 2.05s/step 牆鐘 2.6 分 11-29 04:37
+step 35800 ep 19 loss 0.1868 2.03s/step 牆鐘 3.4 分 11-29 04:40
+step 35900 ep 19 loss 0.1811 2.03s/step 牆鐘 3.4 分 11-29 04:43
+step 36000 ep 19 loss 0.1890 2.04s/step 牆鐘 3.4 分 11-29 04:47
+step 36100 ep 19 loss 0.1864 2.03s/step 牆鐘 3.4 分 11-29 04:50
+step 36200 ep 19 loss 0.1873 2.03s/step 牆鐘 3.4 分 11-29 04:54
+step 36300 ep 19 loss 0.1881 2.14s/step 牆鐘 3.5 分 11-29 04:57
+step 36400 ep 19 loss 0.1875 2.02s/step 牆鐘 3.4 分 11-29 05:01
+step 36500 ep 19 loss 0.1901 2.03s/step 牆鐘 3.4 分 11-29 05:04
+step 36600 ep 19 loss 0.1878 2.03s/step 牆鐘 3.4 分 11-29 05:07
+step 36700 ep 19 loss 0.1819 2.03s/step 牆鐘 3.4 分 11-29 05:11
+step 36800 ep 19 loss 0.1831 2.04s/step 牆鐘 3.4 分 11-29 05:14
+step 36900 ep 19 loss 0.1841 2.03s/step 牆鐘 3.4 分 11-29 05:17
+step 37000 ep 19 loss 0.1877 2.03s/step 牆鐘 3.4 分 11-29 05:21
+step 37100 ep 19 loss 0.1820 2.04s/step 牆鐘 3.4 分 11-29 05:24
+step 37200 ep 19 loss 0.1832 2.04s/step 牆鐘 3.4 分 11-29 05:28
+step 37300 ep 19 loss 0.1793 2.03s/step 牆鐘 3.4 分 11-29 05:31
+step 37400 ep 19 loss 0.1834 2.04s/step 牆鐘 3.4 分 11-29 05:35
+step 37500 ep 19 loss 0.1787 2.04s/step 牆鐘 3.4 分 11-29 05:38
+EPOCH 20 step 37500 train 0.1849 val_ssvep 0.2135 val_sim 0.1970 運算累計 22.1h 11-29 05:38
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 37500、epoch 20
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 37500） 11-29 05:39
+step 37600 ep 20 loss 0.1822 2.00s/step 牆鐘 3.3 分 11-29 05:42
+step 37700 ep 20 loss 0.1841 2.01s/step 牆鐘 3.4 分 11-29 05:45
+step 37800 ep 20 loss 0.1828 2.01s/step 牆鐘 3.4 分 11-29 05:49
+step 37900 ep 20 loss 0.1844 2.02s/step 牆鐘 3.4 分 11-29 05:52
+step 38000 ep 20 loss 0.1772 2.01s/step 牆鐘 3.4 分 11-29 05:55
+step 38100 ep 20 loss 0.1827 2.01s/step 牆鐘 3.4 分 11-29 05:59
+step 38200 ep 20 loss 0.1798 2.01s/step 牆鐘 3.4 分 11-29 06:02
+step 38300 ep 20 loss 0.1784 2.01s/step 牆鐘 3.4 分 11-29 06:06
+step 38400 ep 20 loss 0.1815 2.02s/step 牆鐘 3.4 分 11-29 06:09
+step 38500 ep 20 loss 0.1810 2.01s/step 牆鐘 3.4 分 11-29 06:12
+step 38600 ep 20 loss 0.1774 2.01s/step 牆鐘 3.4 分 11-29 06:16
+step 38700 ep 20 loss 0.1773 2.13s/step 牆鐘 3.5 分 11-29 06:19
+step 38800 ep 20 loss 0.1835 2.02s/step 牆鐘 3.4 分 11-29 06:23
+step 38900 ep 20 loss 0.1858 2.02s/step 牆鐘 3.4 分 11-29 06:26
+step 39000 ep 20 loss 0.1786 2.02s/step 牆鐘 3.4 分 11-29 06:29
+step 39100 ep 20 loss 0.1809 2.01s/step 牆鐘 3.4 分 11-29 06:33
+step 39200 ep 20 loss 0.1838 2.01s/step 牆鐘 3.4 分 11-29 06:36
+step 39300 ep 20 loss 0.1778 2.02s/step 牆鐘 3.4 分 11-29 06:39
+EPOCH 21 step 39375 train 0.1808 val_ssvep 0.2066 val_sim 0.1916 運算累計 23.2h 11-29 06:42
+step 39400 ep 21 loss 0.1816 2.02s/step 牆鐘 0.9 分 11-29 06:43
+step 39500 ep 21 loss 0.1846 2.02s/step 牆鐘 3.4 分 11-29 06:46
+step 39600 ep 21 loss 0.1805 2.02s/step 牆鐘 3.4 分 11-29 06:50
+step 39700 ep 21 loss 0.1733 2.02s/step 牆鐘 3.4 分 11-29 06:53
+step 39800 ep 21 loss 0.1762 2.03s/step 牆鐘 3.4 分 11-29 06:56
+step 39900 ep 21 loss 0.1786 2.02s/step 牆鐘 3.4 分 11-29 07:00
+step 40000 ep 21 loss 0.1764 2.02s/step 牆鐘 3.4 分 11-29 07:03
+step 40100 ep 21 loss 0.1790 2.03s/step 牆鐘 3.4 分 11-29 07:07
+step 40200 ep 21 loss 0.1717 2.03s/step 牆鐘 3.4 分 11-29 07:10
+step 40300 ep 21 loss 0.1766 2.03s/step 牆鐘 3.4 分 11-29 07:13
+step 40400 ep 21 loss 0.1752 2.03s/step 牆鐘 3.4 分 11-29 07:17
+step 40500 ep 21 loss 0.1680 2.03s/step 牆鐘 3.4 分 11-29 07:20
+step 40600 ep 21 loss 0.1767 2.03s/step 牆鐘 3.4 分 11-29 07:24
+step 40700 ep 21 loss 0.1825 2.13s/step 牆鐘 3.5 分 11-29 07:27
+step 40800 ep 21 loss 0.1769 2.02s/step 牆鐘 3.4 分 11-29 07:30
+step 40900 ep 21 loss 0.1781 2.02s/step 牆鐘 3.4 分 11-29 07:34
+step 41000 ep 21 loss 0.1819 2.03s/step 牆鐘 3.4 分 11-29 07:37
+step 41100 ep 21 loss 0.1727 2.04s/step 牆鐘 3.4 分 11-29 07:41
+step 41200 ep 21 loss 0.1776 2.03s/step 牆鐘 3.4 分 11-29 07:44
+EPOCH 22 step 41250 train 0.1772 val_ssvep 0.2018 val_sim 0.1910 運算累計 24.2h 11-29 07:46
+step 41300 ep 22 loss 0.1850 2.04s/step 牆鐘 1.7 分 11-29 07:48
+step 41400 ep 22 loss 0.1698 2.05s/step 牆鐘 3.5 分 11-29 07:51
+step 41500 ep 22 loss 0.1752 2.13s/step 牆鐘 3.6 分 11-29 07:55
+step 41600 ep 22 loss 0.1703 2.08s/step 牆鐘 3.7 分 11-29 07:59
+step 41700 ep 22 loss 0.1779 2.07s/step 牆鐘 3.5 分 11-29 08:02
+step 41800 ep 22 loss 0.1777 2.10s/step 牆鐘 3.6 分 11-29 08:06
+step 41900 ep 22 loss 0.1768 2.04s/step 牆鐘 3.4 分 11-29 08:09
+step 42000 ep 22 loss 0.1714 2.05s/step 牆鐘 3.5 分 11-29 08:12
+step 42100 ep 22 loss 0.1728 2.20s/step 牆鐘 3.7 分 11-29 08:16
+step 42200 ep 22 loss 0.1767 2.07s/step 牆鐘 3.5 分 11-29 08:20
+step 42300 ep 22 loss 0.1697 2.05s/step 牆鐘 3.4 分 11-29 08:23
+step 42400 ep 22 loss 0.1730 2.06s/step 牆鐘 3.4 分 11-29 08:27
+step 42500 ep 22 loss 0.1686 2.07s/step 牆鐘 3.5 分 11-29 08:30
+step 42600 ep 22 loss 0.1748 2.04s/step 牆鐘 3.4 分 11-29 08:33
+step 42700 ep 22 loss 0.1748 2.05s/step 牆鐘 3.5 分 11-29 08:37
+step 42800 ep 22 loss 0.1744 2.06s/step 牆鐘 3.5 分 11-29 08:40
+step 42900 ep 22 loss 0.1762 2.09s/step 牆鐘 3.6 分 11-29 08:44
+step 43000 ep 22 loss 0.1716 2.02s/step 牆鐘 3.4 分 11-29 08:47
+step 43100 ep 22 loss 0.1756 2.00s/step 牆鐘 3.3 分 11-29 08:51
+EPOCH 23 step 43125 train 0.1741 val_ssvep 0.2010 val_sim 0.1895 運算累計 25.3h 11-29 08:52
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 43125、epoch 23
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 43125） 11-29 08:52
+step 43200 ep 23 loss 0.1775 2.06s/step 牆鐘 2.6 分 11-29 08:55
+step 43300 ep 23 loss 0.1680 1.99s/step 牆鐘 3.3 分 11-29 08:58
+step 43400 ep 23 loss 0.1725 1.99s/step 牆鐘 3.3 分 11-29 09:01
+step 43500 ep 23 loss 0.1792 1.99s/step 牆鐘 3.3 分 11-29 09:05
+step 43600 ep 23 loss 0.1703 2.02s/step 牆鐘 3.4 分 11-29 09:08
+step 43700 ep 23 loss 0.1722 2.03s/step 牆鐘 3.4 分 11-29 09:11
+step 43800 ep 23 loss 0.1673 2.05s/step 牆鐘 3.5 分 11-29 09:15
+step 43900 ep 23 loss 0.1663 2.02s/step 牆鐘 3.4 分 11-29 09:18
+step 44000 ep 23 loss 0.1747 2.03s/step 牆鐘 3.4 分 11-29 09:22
+step 44100 ep 23 loss 0.1736 2.08s/step 牆鐘 3.5 分 11-29 09:25
+step 44200 ep 23 loss 0.1733 3.31s/step 牆鐘 9.1 分 11-29 09:34 ⚠ 1 步超過 30 秒（Mac 睡眠？）
+step 44300 ep 23 loss 0.1677 1.98s/step 牆鐘 3.3 分 11-29 09:38
+step 44400 ep 23 loss 0.1673 2.00s/step 牆鐘 3.4 分 11-29 09:41
+step 44500 ep 23 loss 0.1722 2.01s/step 牆鐘 3.4 分 11-29 09:44
+step 44600 ep 23 loss 0.1691 2.00s/step 牆鐘 3.3 分 11-29 09:48
+step 44700 ep 23 loss 0.1694 2.00s/step 牆鐘 3.3 分 11-29 09:51
+step 44800 ep 23 loss 0.1682 1.99s/step 牆鐘 3.3 分 11-29 09:54
+step 44900 ep 23 loss 0.1705 1.99s/step 牆鐘 3.3 分 11-29 09:58
+step 45000 ep 23 loss 0.1729 1.99s/step 牆鐘 3.3 分 11-29 10:01
+EPOCH 24 step 45000 train 0.1711 val_ssvep 0.1986 val_sim 0.1877 運算累計 26.5h 11-29 10:01
+step 45100 ep 24 loss 0.1739 2.02s/step 牆鐘 3.4 分 11-29 10:05
+step 45200 ep 24 loss 0.1692 2.02s/step 牆鐘 3.4 分 11-29 10:08
+step 45300 ep 24 loss 0.1659 2.02s/step 牆鐘 3.4 分 11-29 10:11
+step 45400 ep 24 loss 0.1746 2.02s/step 牆鐘 3.4 分 11-29 10:15
+step 45500 ep 24 loss 0.1682 2.02s/step 牆鐘 3.4 分 11-29 10:18
+step 45600 ep 24 loss 0.1653 2.02s/step 牆鐘 3.4 分 11-29 10:22
+step 45700 ep 24 loss 0.1691 2.02s/step 牆鐘 3.4 分 11-29 10:25
+step 45800 ep 24 loss 0.1717 2.03s/step 牆鐘 3.4 分 11-29 10:28
+step 45900 ep 24 loss 0.1665 2.13s/step 牆鐘 3.5 分 11-29 10:32
+step 46000 ep 24 loss 0.1696 2.01s/step 牆鐘 3.4 分 11-29 10:35
+step 46100 ep 24 loss 0.1664 2.02s/step 牆鐘 3.4 分 11-29 10:39
+step 46200 ep 24 loss 0.1690 2.02s/step 牆鐘 3.4 分 11-29 10:42
+step 46300 ep 24 loss 0.1658 2.01s/step 牆鐘 3.4 分 11-29 10:45
+step 46400 ep 24 loss 0.1703 2.01s/step 牆鐘 3.4 分 11-29 10:49
+step 46500 ep 24 loss 0.1684 2.01s/step 牆鐘 3.4 分 11-29 10:52
+step 46600 ep 24 loss 0.1679 2.14s/step 牆鐘 3.5 分 11-29 10:56
+step 46700 ep 24 loss 0.1595 2.02s/step 牆鐘 3.4 分 11-29 10:59
+step 46800 ep 24 loss 0.1647 2.02s/step 牆鐘 3.4 分 11-29 11:02
+EPOCH 25 step 46875 train 0.1682 val_ssvep 0.1945 val_sim 0.1859 運算累計 27.5h 11-29 11:05
+step 46900 ep 25 loss 0.1539 2.03s/step 牆鐘 0.9 分 11-29 11:06
+step 47000 ep 25 loss 0.1698 2.02s/step 牆鐘 3.4 分 11-29 11:09
+step 47100 ep 25 loss 0.1673 2.02s/step 牆鐘 3.4 分 11-29 11:13
+step 47200 ep 25 loss 0.1679 2.02s/step 牆鐘 3.4 分 11-29 11:16
+step 47300 ep 25 loss 0.1634 2.03s/step 牆鐘 3.4 分 11-29 11:20
+step 47400 ep 25 loss 0.1680 2.02s/step 牆鐘 3.4 分 11-29 11:23
+step 47500 ep 25 loss 0.1634 2.03s/step 牆鐘 3.4 分 11-29 11:26
+step 47600 ep 25 loss 0.1654 2.03s/step 牆鐘 3.4 分 11-29 11:30
+step 47700 ep 25 loss 0.1716 2.02s/step 牆鐘 3.4 分 11-29 11:33
+step 47800 ep 25 loss 0.1681 2.03s/step 牆鐘 3.4 分 11-29 11:36
+step 47900 ep 25 loss 0.1661 2.03s/step 牆鐘 3.4 分 11-29 11:40
+step 48000 ep 25 loss 0.1672 2.02s/step 牆鐘 3.4 分 11-29 11:43
+step 48100 ep 25 loss 0.1650 2.03s/step 牆鐘 3.4 分 11-29 11:47
+step 48200 ep 25 loss 0.1652 2.03s/step 牆鐘 3.4 分 11-29 11:50
+step 48300 ep 25 loss 0.1646 2.02s/step 牆鐘 3.4 分 11-29 11:53
+step 48400 ep 25 loss 0.1629 2.02s/step 牆鐘 3.4 分 11-29 11:57
+step 48500 ep 25 loss 0.1692 2.03s/step 牆鐘 3.4 分 11-29 12:00
+step 48600 ep 25 loss 0.1641 2.03s/step 牆鐘 3.4 分 11-29 12:04
+step 48700 ep 25 loss 0.1625 2.03s/step 牆鐘 3.4 分 11-29 12:07
+EPOCH 26 step 48750 train 0.1659 val_ssvep 0.1939 val_sim 0.1851 運算累計 28.6h 11-29 12:09
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 48750、epoch 26
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 48750） 11-29 12:09
+step 48800 ep 26 loss 0.1622 1.96s/step 牆鐘 1.6 分 11-29 12:11
+step 48900 ep 26 loss 0.1603 2.01s/step 牆鐘 3.4 分 11-29 12:14
+step 49000 ep 26 loss 0.1562 2.00s/step 牆鐘 3.3 分 11-29 12:18
+step 49100 ep 26 loss 0.1559 2.02s/step 牆鐘 3.4 分 11-29 12:21
+step 49200 ep 26 loss 0.1727 2.01s/step 牆鐘 3.4 分 11-29 12:25
+step 49300 ep 26 loss 0.1657 2.00s/step 牆鐘 3.4 分 11-29 12:28
+step 49400 ep 26 loss 0.1645 2.00s/step 牆鐘 3.3 分 11-29 12:31
+step 49500 ep 26 loss 0.1678 2.00s/step 牆鐘 3.3 分 11-29 12:35
+step 49600 ep 26 loss 0.1705 2.00s/step 牆鐘 3.3 分 11-29 12:38
+step 49700 ep 26 loss 0.1614 2.01s/step 牆鐘 3.4 分 11-29 12:41
+step 49800 ep 26 loss 0.1593 2.00s/step 牆鐘 3.3 分 11-29 12:45
+step 49900 ep 26 loss 0.1642 2.00s/step 牆鐘 3.3 分 11-29 12:48
+step 50000 ep 26 loss 0.1690 2.01s/step 牆鐘 3.3 分 11-29 12:51
+step 50100 ep 26 loss 0.1656 2.00s/step 牆鐘 3.3 分 11-29 12:55
+step 50200 ep 26 loss 0.1620 2.00s/step 牆鐘 3.3 分 11-29 12:58
+step 50300 ep 26 loss 0.1631 2.00s/step 牆鐘 3.3 分 11-29 13:01
+step 50400 ep 26 loss 0.1647 2.01s/step 牆鐘 3.4 分 11-29 13:05
+step 50500 ep 26 loss 0.1632 2.00s/step 牆鐘 3.3 分 11-29 13:08
+step 50600 ep 26 loss 0.1599 2.01s/step 牆鐘 3.4 分 11-29 13:11
+EPOCH 27 step 50625 train 0.1637 val_ssvep 0.1913 val_sim 0.1847 運算累計 29.6h 11-29 13:12
+step 50700 ep 27 loss 0.1632 2.01s/step 牆鐘 2.6 分 11-29 13:15
+step 50800 ep 27 loss 0.1685 2.02s/step 牆鐘 3.4 分 11-29 13:18
+step 50900 ep 27 loss 0.1630 2.01s/step 牆鐘 3.4 分 11-29 13:22
+step 51000 ep 27 loss 0.1598 2.01s/step 牆鐘 3.4 分 11-29 13:25
+step 51100 ep 27 loss 0.1621 2.02s/step 牆鐘 3.4 分 11-29 13:29
+step 51200 ep 27 loss 0.1604 2.14s/step 牆鐘 3.5 分 11-29 13:32
+step 51300 ep 27 loss 0.1604 2.02s/step 牆鐘 3.4 分 11-29 13:35
+step 51400 ep 27 loss 0.1593 2.01s/step 牆鐘 3.4 分 11-29 13:39
+step 51500 ep 27 loss 0.1573 2.01s/step 牆鐘 3.4 分 11-29 13:42
+step 51600 ep 27 loss 0.1564 2.01s/step 牆鐘 3.4 分 11-29 13:45
+step 51700 ep 27 loss 0.1617 2.03s/step 牆鐘 3.4 分 11-29 13:49
+step 51800 ep 27 loss 0.1663 2.02s/step 牆鐘 3.4 分 11-29 13:52
+step 51900 ep 27 loss 0.1665 2.01s/step 牆鐘 3.4 分 11-29 13:56
+step 52000 ep 27 loss 0.1633 2.02s/step 牆鐘 3.4 分 11-29 13:59
+step 52100 ep 27 loss 0.1608 2.02s/step 牆鐘 3.4 分 11-29 14:02
+step 52200 ep 27 loss 0.1610 2.02s/step 牆鐘 3.4 分 11-29 14:06
+step 52300 ep 27 loss 0.1623 2.02s/step 牆鐘 3.4 分 11-29 14:09
+step 52400 ep 27 loss 0.1587 2.02s/step 牆鐘 3.4 分 11-29 14:13
+step 52500 ep 27 loss 0.1599 2.02s/step 牆鐘 3.4 分 11-29 14:16
+EPOCH 28 step 52500 train 0.1616 val_ssvep 0.1896 val_sim 0.1829 運算累計 30.7h 11-29 14:16
+step 52600 ep 28 loss 0.1558 2.02s/step 牆鐘 3.4 分 11-29 14:20
+step 52700 ep 28 loss 0.1591 2.02s/step 牆鐘 3.4 分 11-29 14:23
+step 52800 ep 28 loss 0.1584 2.02s/step 牆鐘 3.4 分 11-29 14:26
+step 52900 ep 28 loss 0.1554 2.02s/step 牆鐘 3.4 分 11-29 14:30
+step 53000 ep 28 loss 0.1572 2.02s/step 牆鐘 3.4 分 11-29 14:33
+step 53100 ep 28 loss 0.1630 2.02s/step 牆鐘 3.4 分 11-29 14:36
+step 53200 ep 28 loss 0.1608 2.03s/step 牆鐘 3.4 分 11-29 14:40
+step 53300 ep 28 loss 0.1614 2.15s/step 牆鐘 3.5 分 11-29 14:43
+step 53400 ep 28 loss 0.1644 2.02s/step 牆鐘 3.4 分 11-29 14:47
+step 53500 ep 28 loss 0.1554 2.02s/step 牆鐘 3.4 分 11-29 14:50
+step 53600 ep 28 loss 0.1622 2.02s/step 牆鐘 3.4 分 11-29 14:53
+step 53700 ep 28 loss 0.1600 2.02s/step 牆鐘 3.4 分 11-29 14:57
+step 53800 ep 28 loss 0.1617 2.02s/step 牆鐘 3.4 分 11-29 15:00
+step 53900 ep 28 loss 0.1622 2.02s/step 牆鐘 3.4 分 11-29 15:04
+step 54000 ep 28 loss 0.1606 2.02s/step 牆鐘 3.4 分 11-29 15:07
+step 54100 ep 28 loss 0.1552 2.03s/step 牆鐘 3.4 分 11-29 15:10
+step 54200 ep 28 loss 0.1598 2.02s/step 牆鐘 3.4 分 11-29 15:14
+step 54300 ep 28 loss 0.1600 2.03s/step 牆鐘 3.4 分 11-29 15:17
+EPOCH 29 step 54375 train 0.1594 val_ssvep 0.1886 val_sim 0.1814 運算累計 31.7h 11-29 15:20
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 54375、epoch 29
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 54375） 11-29 15:20
+step 54400 ep 29 loss 0.1541 1.95s/step 牆鐘 0.8 分 11-29 15:21
+step 54500 ep 29 loss 0.1556 2.00s/step 牆鐘 3.3 分 11-29 15:24
+step 54600 ep 29 loss 0.1629 2.01s/step 牆鐘 3.4 分 11-29 15:28
+step 54700 ep 29 loss 0.1577 2.01s/step 牆鐘 3.4 分 11-29 15:31
+step 54800 ep 29 loss 0.1572 2.01s/step 牆鐘 3.4 分 11-29 15:35
+step 54900 ep 29 loss 0.1615 2.01s/step 牆鐘 3.3 分 11-29 15:38
+step 55000 ep 29 loss 0.1521 2.01s/step 牆鐘 3.4 分 11-29 15:41
+step 55100 ep 29 loss 0.1605 2.01s/step 牆鐘 3.4 分 11-29 15:45
+step 55200 ep 29 loss 0.1546 2.01s/step 牆鐘 3.4 分 11-29 15:48
+step 55300 ep 29 loss 0.1548 2.06s/step 牆鐘 3.5 分 11-29 15:51
+step 55400 ep 29 loss 0.1528 2.02s/step 牆鐘 3.4 分 11-29 15:55
+step 55500 ep 29 loss 0.1598 2.01s/step 牆鐘 3.4 分 11-29 15:58
+step 55600 ep 29 loss 0.1631 2.01s/step 牆鐘 3.3 分 11-29 16:01
+step 55700 ep 29 loss 0.1584 2.00s/step 牆鐘 3.3 分 11-29 16:05
+step 55800 ep 29 loss 0.1571 2.01s/step 牆鐘 3.4 分 11-29 16:08
+step 55900 ep 29 loss 0.1611 2.01s/step 牆鐘 3.4 分 11-29 16:12
+step 56000 ep 29 loss 0.1549 2.01s/step 牆鐘 3.4 分 11-29 16:15
+step 56100 ep 29 loss 0.1509 2.01s/step 牆鐘 3.4 分 11-29 16:18
+step 56200 ep 29 loss 0.1630 2.01s/step 牆鐘 3.4 分 11-29 16:22
+EPOCH 30 step 56250 train 0.1575 val_ssvep 0.1850 val_sim 0.1806 運算累計 32.8h 11-29 16:24
+step 56300 ep 30 loss 0.1555 2.02s/step 牆鐘 1.7 分 11-29 16:25
+step 56400 ep 30 loss 0.1553 2.02s/step 牆鐘 3.4 分 11-29 16:29
+step 56500 ep 30 loss 0.1499 2.02s/step 牆鐘 3.4 分 11-29 16:32
+step 56600 ep 30 loss 0.1536 2.02s/step 牆鐘 3.4 分 11-29 16:35
+step 56700 ep 30 loss 0.1537 2.02s/step 牆鐘 3.4 分 11-29 16:39
+step 56800 ep 30 loss 0.1626 2.03s/step 牆鐘 3.4 分 11-29 16:42
+step 56900 ep 30 loss 0.1547 2.02s/step 牆鐘 3.4 分 11-29 16:46
+step 57000 ep 30 loss 0.1542 2.02s/step 牆鐘 3.4 分 11-29 16:49
+step 57100 ep 30 loss 0.1538 2.03s/step 牆鐘 3.4 分 11-29 16:52
+step 57200 ep 30 loss 0.1583 2.02s/step 牆鐘 3.4 分 11-29 16:56
+step 57300 ep 30 loss 0.1580 2.03s/step 牆鐘 3.4 分 11-29 16:59
+step 57400 ep 30 loss 0.1573 2.02s/step 牆鐘 3.4 分 11-29 17:02
+step 57500 ep 30 loss 0.1536 2.03s/step 牆鐘 3.4 分 11-29 17:06
+step 57600 ep 30 loss 0.1564 2.03s/step 牆鐘 3.4 分 11-29 17:09
+step 57700 ep 30 loss 0.1604 2.03s/step 牆鐘 3.4 分 11-29 17:13
+step 57800 ep 30 loss 0.1563 2.02s/step 牆鐘 3.4 分 11-29 17:16
+step 57900 ep 30 loss 0.1572 2.03s/step 牆鐘 3.4 分 11-29 17:19
+step 58000 ep 30 loss 0.1588 2.03s/step 牆鐘 3.4 分 11-29 17:23
+step 58100 ep 30 loss 0.1529 2.03s/step 牆鐘 3.4 分 11-29 17:26
+EPOCH 31 step 58125 train 0.1557 val_ssvep 0.1839 val_sim 0.1782 運算累計 33.8h 11-29 17:27
+step 58200 ep 31 loss 0.1565 2.04s/step 牆鐘 2.6 分 11-29 17:30
+step 58300 ep 31 loss 0.1525 2.03s/step 牆鐘 3.4 分 11-29 17:33
+step 58400 ep 31 loss 0.1521 2.03s/step 牆鐘 3.4 分 11-29 17:37
+step 58500 ep 31 loss 0.1559 2.05s/step 牆鐘 3.4 分 11-29 17:40
+step 58600 ep 31 loss 0.1530 2.12s/step 牆鐘 3.5 分 11-29 17:44
+step 58700 ep 31 loss 0.1601 2.03s/step 牆鐘 3.4 分 11-29 17:47
+step 58800 ep 31 loss 0.1546 2.03s/step 牆鐘 3.4 分 11-29 17:50
+step 58900 ep 31 loss 0.1536 2.03s/step 牆鐘 3.4 分 11-29 17:54
+step 59000 ep 31 loss 0.1518 2.03s/step 牆鐘 3.4 分 11-29 17:57
+step 59100 ep 31 loss 0.1520 2.04s/step 牆鐘 3.4 分 11-29 18:01
+step 59200 ep 31 loss 0.1522 2.04s/step 牆鐘 3.4 分 11-29 18:04
+step 59300 ep 31 loss 0.1504 2.03s/step 牆鐘 3.4 分 11-29 18:07
+step 59400 ep 31 loss 0.1533 2.04s/step 牆鐘 3.4 分 11-29 18:11
+step 59500 ep 31 loss 0.1545 2.03s/step 牆鐘 3.4 分 11-29 18:14
+step 59600 ep 31 loss 0.1559 2.03s/step 牆鐘 3.4 分 11-29 18:18
+step 59700 ep 31 loss 0.1540 2.03s/step 牆鐘 3.4 分 11-29 18:21
+step 59800 ep 31 loss 0.1531 2.03s/step 牆鐘 3.4 分 11-29 18:24
+step 59900 ep 31 loss 0.1574 2.04s/step 牆鐘 3.4 分 11-29 18:28
+step 60000 ep 31 loss 0.1513 2.04s/step 牆鐘 3.4 分 11-29 18:31
+EPOCH 32 step 60000 train 0.1539 val_ssvep 0.1811 val_sim 0.1771 運算累計 34.9h 11-29 18:32
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 60000、epoch 32
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 60000） 11-29 18:32
+step 60100 ep 32 loss 0.1562 2.00s/step 牆鐘 3.3 分 11-29 18:35
+step 60200 ep 32 loss 0.1499 2.02s/step 牆鐘 3.4 分 11-29 18:39
+step 60300 ep 32 loss 0.1550 2.01s/step 牆鐘 3.4 分 11-29 18:42
+step 60400 ep 32 loss 0.1544 2.01s/step 牆鐘 3.4 分 11-29 18:45
+step 60500 ep 32 loss 0.1488 2.01s/step 牆鐘 3.3 分 11-29 18:49
+step 60600 ep 32 loss 0.1499 2.01s/step 牆鐘 3.4 分 11-29 18:52
+step 60700 ep 32 loss 0.1509 2.01s/step 牆鐘 3.4 分 11-29 18:55
+step 60800 ep 32 loss 0.1574 2.12s/step 牆鐘 3.5 分 11-29 18:59
+step 60900 ep 32 loss 0.1542 2.02s/step 牆鐘 3.4 分 11-29 19:02
+step 61000 ep 32 loss 0.1539 2.01s/step 牆鐘 3.4 分 11-29 19:06
+step 61100 ep 32 loss 0.1508 2.01s/step 牆鐘 3.4 分 11-29 19:09
+step 61200 ep 32 loss 0.1494 2.01s/step 牆鐘 3.4 分 11-29 19:12
+step 61300 ep 32 loss 0.1517 2.01s/step 牆鐘 3.3 分 11-29 19:16
+step 61400 ep 32 loss 0.1501 2.01s/step 牆鐘 3.4 分 11-29 19:19
+step 61500 ep 32 loss 0.1505 2.01s/step 牆鐘 3.4 分 11-29 19:22
+step 61600 ep 32 loss 0.1538 2.01s/step 牆鐘 3.4 分 11-29 19:26
+step 61700 ep 32 loss 0.1443 2.01s/step 牆鐘 3.4 分 11-29 19:29
+step 61800 ep 32 loss 0.1557 2.01s/step 牆鐘 3.4 分 11-29 19:32
+EPOCH 33 step 61875 train 0.1522 val_ssvep 0.1801 val_sim 0.1754 運算累計 36.0h 11-29 19:35
+step 61900 ep 33 loss 0.1510 2.02s/step 牆鐘 0.9 分 11-29 19:36
+step 62000 ep 33 loss 0.1538 2.02s/step 牆鐘 3.4 分 11-29 19:40
+step 62100 ep 33 loss 0.1434 2.02s/step 牆鐘 3.4 分 11-29 19:43
+step 62200 ep 33 loss 0.1562 2.02s/step 牆鐘 3.4 分 11-29 19:46
+step 62300 ep 33 loss 0.1514 2.02s/step 牆鐘 3.4 分 11-29 19:50
+step 62400 ep 33 loss 0.1517 2.02s/step 牆鐘 3.4 分 11-29 19:53
+step 62500 ep 33 loss 0.1517 2.02s/step 牆鐘 3.4 分 11-29 19:56
+step 62600 ep 33 loss 0.1524 2.02s/step 牆鐘 3.4 分 11-29 20:00
+step 62700 ep 33 loss 0.1541 2.02s/step 牆鐘 3.4 分 11-29 20:03
+step 62800 ep 33 loss 0.1457 2.02s/step 牆鐘 3.4 分 11-29 20:06
+step 62900 ep 33 loss 0.1555 2.03s/step 牆鐘 3.4 分 11-29 20:10
+step 63000 ep 33 loss 0.1504 2.03s/step 牆鐘 3.4 分 11-29 20:13
+step 63100 ep 33 loss 0.1534 2.03s/step 牆鐘 3.4 分 11-29 20:17
+step 63200 ep 33 loss 0.1535 2.03s/step 牆鐘 3.4 分 11-29 20:20
+step 63300 ep 33 loss 0.1473 2.02s/step 牆鐘 3.4 分 11-29 20:23
+step 63400 ep 33 loss 0.1510 2.02s/step 牆鐘 3.4 分 11-29 20:27
+step 63500 ep 33 loss 0.1521 2.03s/step 牆鐘 3.4 分 11-29 20:30
+step 63600 ep 33 loss 0.1407 2.03s/step 牆鐘 3.4 分 11-29 20:34
+step 63700 ep 33 loss 0.1484 2.03s/step 牆鐘 3.4 分 11-29 20:37
+EPOCH 34 step 63750 train 0.1505 val_ssvep 0.1799 val_sim 0.1751 運算累計 37.0h 11-29 20:39
+step 63800 ep 34 loss 0.1575 2.03s/step 牆鐘 1.7 分 11-29 20:41
+step 63900 ep 34 loss 0.1515 2.03s/step 牆鐘 3.4 分 11-29 20:44
+step 64000 ep 34 loss 0.1457 2.03s/step 牆鐘 3.4 分 11-29 20:47
+step 64100 ep 34 loss 0.1487 2.03s/step 牆鐘 3.4 分 11-29 20:51
+step 64200 ep 34 loss 0.1486 2.02s/step 牆鐘 3.4 分 11-29 20:54
+step 64300 ep 34 loss 0.1514 2.14s/step 牆鐘 3.5 分 11-29 20:58
+step 64400 ep 34 loss 0.1515 2.03s/step 牆鐘 3.4 分 11-29 21:01
+step 64500 ep 34 loss 0.1492 2.03s/step 牆鐘 3.4 分 11-29 21:05
+step 64600 ep 34 loss 0.1488 2.03s/step 牆鐘 3.4 分 11-29 21:08
+step 64700 ep 34 loss 0.1511 2.03s/step 牆鐘 3.4 分 11-29 21:11
+step 64800 ep 34 loss 0.1486 2.03s/step 牆鐘 3.4 分 11-29 21:15
+step 64900 ep 34 loss 0.1475 2.03s/step 牆鐘 3.4 分 11-29 21:18
+step 65000 ep 34 loss 0.1491 2.03s/step 牆鐘 3.4 分 11-29 21:21
+step 65100 ep 34 loss 0.1502 2.03s/step 牆鐘 3.4 分 11-29 21:25
+step 65200 ep 34 loss 0.1469 2.03s/step 牆鐘 3.4 分 11-29 21:28
+step 65300 ep 34 loss 0.1489 2.03s/step 牆鐘 3.4 分 11-29 21:32
+step 65400 ep 34 loss 0.1440 2.03s/step 牆鐘 3.4 分 11-29 21:35
+step 65500 ep 34 loss 0.1486 2.03s/step 牆鐘 3.4 分 11-29 21:38
+step 65600 ep 34 loss 0.1495 2.03s/step 牆鐘 3.4 分 11-29 21:42
+EPOCH 35 step 65625 train 0.1492 val_ssvep 0.1783 val_sim 0.1736 運算累計 38.1h 11-29 21:43
+參數：decay 15,207,360、不 decay 42,840
+續跑：step 65625、epoch 35
+開始：訓練 30000 窗，每 epoch 1875 步，預算 80000 步（現在 step 65625） 11-29 21:43
+step 65700 ep 35 loss 0.1475 1.99s/step 牆鐘 2.5 分 11-29 21:46
+step 65800 ep 35 loss 0.1422 2.02s/step 牆鐘 3.4 分 11-29 21:49
+step 65900 ep 35 loss 0.1529 2.01s/step 牆鐘 3.4 分 11-29 21:53
+step 66000 ep 35 loss 0.1444 2.02s/step 牆鐘 3.4 分 11-29 21:56
+step 66100 ep 35 loss 0.1529 2.01s/step 牆鐘 3.4 分 11-29 21:59
+step 66200 ep 35 loss 0.1498 2.01s/step 牆鐘 3.4 分 11-29 22:03
+step 66300 ep 35 loss 0.1506 2.01s/step 牆鐘 3.4 分 11-29 22:06
+step 66400 ep 35 loss 0.1436 2.02s/step 牆鐘 3.4 分 11-29 22:09
+step 66500 ep 35 loss 0.1471 2.01s/step 牆鐘 3.4 分 11-29 22:13
+step 66600 ep 35 loss 0.1490 2.08s/step 牆鐘 9.3 分 11-29 22:22 ⚠ 2 步超過 30 秒（Mac 睡眠？）
+step 66700 ep 35 loss 0.1450 5.76s/step 牆鐘 10.0 分 11-29 22:32
+step 66800 ep 35 loss 0.1519 3.41s/step 牆鐘 5.9 分 11-29 22:38
+step 66900 ep 35 loss 0.1479 3.44s/step 牆鐘 6.2 分 11-29 22:44
+step 67000 ep 35 loss 0.1472 3.68s/step 牆鐘 6.5 分 11-29 22:51
+step 67100 ep 35 loss 0.1453 3.52s/step 牆鐘 6.3 分 11-29 22:57
+step 67200 ep 35 loss 0.1483 3.62s/step 牆鐘 6.3 分 11-29 23:03
+step 67300 ep 35 loss 0.1413 2.03s/step 牆鐘 3.7 分 11-29 23:07
+step 67400 ep 35 loss 0.1525 2.13s/step 牆鐘 3.5 分 11-29 23:11
+step 67500 ep 35 loss 0.1490 2.03s/step 牆鐘 3.4 分 11-29 23:14
+EPOCH 36 step 67500 train 0.1478 val_ssvep 0.1765 val_sim 0.1728 運算累計 39.5h 11-29 23:14
+step 67600 ep 36 loss 0.1461 2.07s/step 牆鐘 3.5 分 11-29 23:18
+step 67700 ep 36 loss 0.1520 2.05s/step 牆鐘 3.5 分 11-29 23:21
+step 67800 ep 36 loss 0.1476 2.03s/step 牆鐘 3.5 分 11-29 23:25

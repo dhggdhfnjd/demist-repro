@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>DEMIST 重現實驗說明書（圖解版）</title>
+<!-- 原稿。不要直接改 manual.html：build_manual.py 會把 {{…}} 換成訓練進度，把 README:… 換成 README 的章節，再印成 PDF。 -->
+<style>
+@page {
+  size: A4;
+  margin: 15mm 14mm 16mm 14mm;
+  @bottom-left { content: "DEMIST 重現實驗說明書（圖解版）"; font-size: 7.5pt; color: #9ca3af; font-family: "PingFang TC", "Heiti TC", sans-serif; }
+  @bottom-right { content: counter(page) " / " counter(pages); font-size: 7.5pt; color: #6b7280; font-family: "PingFang TC", "Heiti TC", sans-serif; }
+}
+@page :first { @bottom-left { content: none; } @bottom-right { content: none; } }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: "PingFang TC", "Heiti TC", sans-serif; font-size: 10.2pt; line-height: 1.68; color: #1f2937; margin: 0; }
+h1 { font-size: 27pt; line-height: 1.25; margin: 0 0 6px; color: #111827; }
+h2.ch { break-before: page; font-size: 16pt; color: #111827; border-bottom: 2.5px solid #2563eb; padding-bottom: 4px; margin: 0 0 10px; }
+h2.ch .no { color: #2563eb; margin-right: 8px; }
+h3 { font-size: 12pt; color: #1e3a8a; margin: 16px 0 6px; break-after: avoid; }
+h4 { font-size: 10.5pt; color: #1e3a8a; margin: 12px 0 4px; break-after: avoid; }
+p { margin: 4px 0 6px; }
+ul, ol { margin: 4px 0 6px 1.3em; padding: 0; }
+li { margin: 1px 0; }
+code { font-family: "SF Mono", Menlo, Monaco, monospace; font-size: 0.86em; background: #eef2f7; padding: 0 3px; border-radius: 3px; }
+pre { background: #0f172a; color: #e2e8f0; font-size: 8.2pt; line-height: 1.5; padding: 8px 10px; border-radius: 6px; white-space: pre-wrap; word-break: break-all; break-inside: avoid; margin: 6px 0 8px; }
+pre code { background: none; padding: 0; color: inherit; font-size: inherit; }
+table { border-collapse: collapse; width: 100%; font-size: 8.7pt; line-height: 1.5; margin: 6px 0 10px; }
+th, td { border: 1px solid #d1d5db; padding: 3px 6px; vertical-align: top; text-align: left; }
+th { background: #eef2ff; color: #1e3a8a; }
+tr { break-inside: avoid; }
+figure { margin: 10px 0 12px; break-inside: avoid; text-align: center; }
+figure img { max-width: 100%; }
+figcaption { font-size: 8.6pt; color: #4b5563; text-align: left; margin-top: 4px; line-height: 1.55; }
+figcaption b { color: #1f2937; }
+.box { border-radius: 7px; padding: 7px 12px 7px 12px; margin: 10px 0; break-inside: avoid; }
+.box > .tag { display: inline-block; font-size: 8.2pt; font-weight: 600; border-radius: 10px; padding: 0 8px; margin-bottom: 2px; }
+.box ul { margin-bottom: 2px; }
+.meta { background: #fffbeb; border-left: 5px solid #f59e0b; }
+.meta > .tag { background: #f59e0b; color: #fff; }
+.tech { background: #f3f4f6; border-left: 5px solid #9ca3af; font-size: 8.8pt; color: #374151; }
+.tech > .tag { background: #6b7280; color: #fff; }
+.key { background: #eff6ff; border-left: 5px solid #2563eb; }
+.key > .tag { background: #2563eb; color: #fff; }
+.warn { background: #fef2f2; border-left: 5px solid #dc2626; }
+.warn > .tag { background: #dc2626; color: #fff; }
+.cover { padding-top: 40mm; }
+.kicker { font-size: 11pt; color: #2563eb; font-weight: 600; letter-spacing: 1px; }
+.sub { font-size: 14pt; color: #374151; margin-bottom: 14mm; }
+.covermeta { font-size: 9.5pt; color: #4b5563; line-height: 1.8; border-top: 1px solid #e5e7eb; padding-top: 8px; margin-top: 10mm; }
+.qa p.q { font-weight: 600; color: #1e3a8a; margin: 10px 0 2px; }
+.qa p.a { margin: 0 0 4px 1em; }
+.w80 { width: 80%; } .w85 { width: 85%; } .w90 { width: 90%; }
+svg.dia { width: 100%; height: auto; display: block; margin: 0 auto; }
+svg.dia text { font-family: "PingFang TC", "Heiti TC", sans-serif; fill: #1f2937; }
+.dia .h { font-size: 15px; font-weight: 600; }
+.dia .t { font-size: 12.5px; }
+.dia .b { font-size: 12.5px; font-weight: 600; }
+.dia .s { font-size: 11px; fill: #4b5563; }
+.dia .xs { font-size: 10px; fill: #6b7280; }
+.dia .m { font-family: Menlo, Monaco, monospace; font-size: 10.5px; }
+.dia .halo { paint-order: stroke; stroke: #ffffff; stroke-width: 4px; stroke-linejoin: round; }
+.appx h3 { font-size: 11.5pt; }
+.appx h4 { font-size: 10pt; }
+.appx table { font-size: 8.2pt; }
+</style>
+</head>
+<body>
+
+<!-- 共用的箭頭、漸層、圖樣、圖示 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d62728"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b7280"/></marker>
+    <radialGradient id="gBroad" cx="50%" cy="50%" r="75%"><stop offset="0" stop-color="#dc2626"/><stop offset="0.35" stop-color="#fb923c"/><stop offset="0.75" stop-color="#fed7aa"/><stop offset="1" stop-color="#fff7ed"/></radialGradient>
+    <radialGradient id="gFocus" cx="50%" cy="50%" r="28%"><stop offset="0" stop-color="#dc2626"/><stop offset="0.5" stop-color="#fb923c"/><stop offset="1" stop-color="#fff7ed"/></radialGradient>
+    <radialGradient id="gMetric" gradientUnits="userSpaceOnUse" cx="215" cy="120" r="170"><stop offset="0" stop-color="#dc2626"/><stop offset="0.25" stop-color="#fb923c"/><stop offset="0.6" stop-color="#fed7aa"/><stop offset="1" stop-color="#fff7ed"/></radialGradient>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0 H0 V15" fill="none" stroke="#ffffff" stroke-width="1.2"/></pattern>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2.6" fill="#475569"/></pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fef3c7"/><line x1="0" y1="0" x2="0" y2="6" stroke="#f59e0b" stroke-width="1.6"/></pattern>
+    <symbol id="det" viewBox="0 0 60 80"><path d="M14 22 h32 l-5 -14 h-22 z" fill="#1f2937"/><rect x="9" y="21" width="42" height="4" rx="2" fill="#1f2937"/><circle cx="30" cy="35" r="11" fill="#fde68a" stroke="#92400e" stroke-width="1"/><path d="M8 78 q22 -42 44 0 z" fill="currentColor"/></symbol>
+    <symbol id="star" viewBox="-10 -10 20 20"><path d="M0,-9 L2.6,-3 L9,-2.8 L4,1.6 L5.6,8 L0,4.4 L-5.6,8 L-4,1.6 L-9,-2.8 L-2.6,-3 Z" fill="#facc15" stroke="#1f2937" stroke-width="1"/></symbol>
+    <symbol id="mic" viewBox="-7 -7 14 14"><circle r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============ 封面 ============ -->
+<div class="cover">
+  <div class="kicker">源定位論文重現 · 縮小版</div>
+  <h1>DEMIST 重現實驗說明書</h1>
+  <div class="sub">圖解版：用比喻和圖看懂這個實驗</div>
+
+  <div class="box key"><span class="tag">這份說明書怎麼讀</span>
+    <ul>
+      <li>每一章先給一個比喻，再給圖，最後才講細節。</li>
+      <li>全書只用一套比喻：大樓、房間、麥克風、偵探。</li>
+      <li>比喻和真實名詞的對照表，在第 1 章。</li>
+      <li>灰色框是技術細節。第一次讀可以跳過。</li>
+      <li>數據圖都由程式直接算出（<code>code/manual_figs.py</code>）。</li>
+      <li>標「示意圖」的是比喻圖，不是資料。</li>
+    </ul>
+  </div>
+
+  <div class="covermeta">
+    論文：Chuang &amp; Chen, <i>DEMIST: Decoding EEG via montage-informed source transformer for brain source imaging</i>,
+    Advanced Engineering Informatics 77 (2027) 105412<br>
+    作者程式：github.com/CCHENYUCHI/DEMIST-EEG-Source-Localization（commit aa2092f）<br>
+    實驗資料夾：<code>claude_experiments/demist_repro_20261127</code><br>
+    這一版：{{BUILD}}　·　預訓練第 {{STEP}} 步（{{PCT}} %）
+  </div>
+</div>
+
+<!-- ============ 第 0 章 ============ -->
+<h2 class="ch"><span class="no">第 0 章</span>三十秒版</h2>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 120" role="img" aria-label="五個步驟的進度">
+  <line x1="72" y1="40" x2="648" y2="40" stroke="#d1d5db" stroke-width="4"/>
+  <line x1="72" y1="40" x2="360" y2="40" stroke="#16a34a" stroke-width="4"/>
+  <circle cx="72" cy="40" r="18" fill="#16a34a"/><text x="72" y="45" class="b" text-anchor="middle" style="fill:#fff">✓</text>
+  <circle cx="216" cy="40" r="18" fill="#16a34a"/><text x="216" y="45" class="b" text-anchor="middle" style="fill:#fff">✓</text>
+  <circle cx="360" cy="40" r="18" fill="#f59e0b"/><text x="360" y="45" class="b" text-anchor="middle" style="fill:#fff">▶</text>
+  <circle cx="504" cy="40" r="18" fill="#fff" stroke="#9ca3af" stroke-width="2"/><text x="504" y="45" class="b" text-anchor="middle" style="fill:#9ca3af">4</text>
+  <circle cx="648" cy="40" r="18" fill="#fff" stroke="#9ca3af" stroke-width="2"/><text x="648" y="45" class="b" text-anchor="middle" style="fill:#9ca3af">5</text>
+  <text x="72" y="80" class="b" text-anchor="middle">準備資料</text><text x="72" y="98" class="xs" text-anchor="middle">完成</text>
+  <text x="216" y="80" class="b" text-anchor="middle">基線方法</text><text x="216" y="98" class="xs" text-anchor="middle">完成</text>
+  <text x="360" y="80" class="b" text-anchor="middle">DEMIST 預訓練</text>
+  <rect x="310" y="90" width="100" height="7" rx="3" fill="#fde68a"/><rect x="310" y="90" width="{{PCT_W}}" height="7" rx="3" fill="#f59e0b"/>
+  <text x="360" y="113" class="xs" text-anchor="middle">{{PCT}} %（第 {{STEP}} 步）</text>
+  <text x="504" y="80" class="b" text-anchor="middle">DEMIST 考試</text><text x="504" y="98" class="xs" text-anchor="middle">等預訓練</text>
+  <text x="648" y="80" class="b" text-anchor="middle">判定 8 條標準</text><text x="648" y="98" class="xs" text-anchor="middle">等考試</text>
+</svg>
+<figcaption><b>圖 0-1</b>　整個實驗的五個步驟。現在在第 3 步。</figcaption>
+</figure>
+
+<ul>
+  <li>我們在這台 Mac 上重跑 DEMIST 論文。這是縮小版。</li>
+  <li>DEMIST 是一個 transformer。它從頭皮 EEG 找出大腦哪裡在放電。</li>
+  <li>作者沒公開訓練好的模型。所以我們自己訓練。</li>
+  <li>我們要重現論文的兩張圖：Fig 2B（模擬）和 Fig 6（真實刺激）。</li>
+  <li>成不成功，用事先寫好的 8 條標準判定（第 10 章）。</li>
+  <li>三個基線方法（MNE、dSPM、eLORETA）已經跑完。</li>
+  <li>DEMIST 正在預訓練：第 {{STEP}} 步，共 80,000 步。</li>
+  <li>預計 {{ETA}}練完。之後約半天，才有 DEMIST 的成績。</li>
+  <li>訓練期間 Mac 不能睡：螢幕要開著，或外接螢幕要亮著（第 5 章）。</li>
+</ul>
+
+<div class="box key"><span class="tag">目前最重要的發現</span>
+  <ul>
+    <li>基線方法比論文差。原因不是「還沒訓練完」：基線方法不用訓練。</li>
+    <li>主因是頭模型，也就是地圖（第 8 章）。</li>
+    <li>論文的基線數字，像是用每個人自己的頭模型算的。</li>
+    <li>論文的 DEMIST 卻用 Colin27 模板。兩邊的輸入可能不一樣。</li>
+    <li>所以我們的主要比較，讓所有方法用同一個頭模型。</li>
+  </ul>
+</div>
+
+<div class="box tech"><span class="tag">想找什麼，看哪一章</span>
+  <ul>
+    <li>問題和方法：第 1–3 章。</li>
+    <li>訓練和進度：第 4、5、11 章。</li>
+    <li>評分和基線成績：第 6–8 章。</li>
+    <li>怎麼判定成不成功：第 10 章。</li>
+    <li>自己跑一次、參數對照：附錄 A、B。</li>
+  </ul>
+</div>
+
+<!-- ============ 第 1 章 ============ -->
+<h2 class="ch"><span class="no">第 1 章</span>問題：從頭皮猜大腦哪裡在放電</h2>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>大腦像一棟大樓，裡面有 5,003 個房間。</li>
+    <li>頭皮上的電極，像貼在外牆的麥克風。</li>
+    <li>某個房間有人講話，就是那個源點在放電。</li>
+    <li>我們只聽得到麥克風，看不到房間裡面。</li>
+    <li>任務：聽麥克風，猜出哪個房間在講話。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 300" role="img" aria-label="正問題和逆問題">
+  <text x="180" y="22" class="h" text-anchor="middle">正問題：知道誰在講話</text>
+  <text x="540" y="22" class="h" text-anchor="middle">逆問題：只聽得到麥克風</text>
+  <line x1="360" y1="8" x2="360" y2="292" stroke="#d1d5db" stroke-dasharray="4 4"/>
+  <!-- 左：大樓 -->
+  <rect x="20" y="50" width="160" height="170" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <g fill="#e2e8f0" stroke="#94a3b8">
+    <rect x="35" y="62" width="40" height="32" rx="3"/><rect x="80" y="62" width="40" height="32" rx="3"/><rect x="125" y="62" width="40" height="32" rx="3"/>
+    <rect x="35" y="100" width="40" height="32" rx="3"/><rect x="125" y="100" width="40" height="32" rx="3"/>
+    <rect x="35" y="138" width="40" height="32" rx="3"/><rect x="80" y="138" width="40" height="32" rx="3"/><rect x="125" y="138" width="40" height="32" rx="3"/>
+    <rect x="35" y="176" width="40" height="32" rx="3"/><rect x="80" y="176" width="40" height="32" rx="3"/><rect x="125" y="176" width="40" height="32" rx="3"/>
+  </g>
+  <rect x="80" y="100" width="40" height="32" rx="3" fill="#fb923c" stroke="#c2410c"/>
+  <circle cx="96" cy="111" r="4.5" fill="#7c2d12"/><path d="M89 127 q7 -11 14 0 z" fill="#7c2d12"/>
+  <path d="M106 108 q4 4 0 8" fill="none" stroke="#7c2d12" stroke-width="1.4"/><path d="M110 105 q6 7 0 14" fill="none" stroke="#7c2d12" stroke-width="1.4"/>
+  <g stroke="#fb923c" stroke-linecap="round">
+    <line x1="100" y1="116" x2="55" y2="50" stroke-width="1.6" opacity="0.7"/>
+    <line x1="100" y1="116" x2="100" y2="50" stroke-width="3.2"/>
+    <line x1="100" y1="116" x2="145" y2="50" stroke-width="2.2" opacity="0.85"/>
+    <line x1="100" y1="116" x2="180" y2="95" stroke-width="2.4" opacity="0.85"/>
+    <line x1="100" y1="116" x2="180" y2="140" stroke-width="2" opacity="0.8"/>
+    <line x1="100" y1="116" x2="180" y2="185" stroke-width="1.3" opacity="0.6"/>
+  </g>
+  <use href="#mic" x="49" y="44" width="12" height="12"/><use href="#mic" x="94" y="44" width="12" height="12"/><use href="#mic" x="139" y="44" width="12" height="12"/>
+  <use href="#mic" x="174" y="89" width="12" height="12"/><use href="#mic" x="174" y="134" width="12" height="12"/><use href="#mic" x="174" y="179" width="12" height="12"/>
+  <text x="100" y="238" class="s" text-anchor="middle">大樓 = 大腦，紅點 = 麥克風</text>
+  <line x1="192" y1="135" x2="230" y2="135" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+  <line x1="236" y1="200" x2="342" y2="200" stroke="#9ca3af"/>
+  <g fill="#dc2626" opacity="0.85">
+    <rect x="240" y="150" width="12" height="50"/><rect x="257" y="101" width="12" height="99"/><rect x="274" y="134" width="12" height="66"/>
+    <rect x="291" y="123" width="12" height="77"/><rect x="308" y="140" width="12" height="60"/><rect x="325" y="167" width="12" height="33"/>
+  </g>
+  <text x="289" y="218" class="s" text-anchor="middle">6 支麥克風的讀數</text>
+  <text x="180" y="264" class="t" text-anchor="middle">從房間算麥克風：答案只有一個</text>
+  <text x="180" y="284" class="s" text-anchor="middle">「房間 → 麥克風」這張表，就是 leadfield（音量表）</text>
+  <!-- 右：反過來 -->
+  <line x1="376" y1="200" x2="482" y2="200" stroke="#9ca3af"/>
+  <g fill="#dc2626" opacity="0.85">
+    <rect x="380" y="150" width="12" height="50"/><rect x="397" y="101" width="12" height="99"/><rect x="414" y="134" width="12" height="66"/>
+    <rect x="431" y="123" width="12" height="77"/><rect x="448" y="140" width="12" height="60"/><rect x="465" y="167" width="12" height="33"/>
+  </g>
+  <text x="429" y="218" class="s" text-anchor="middle">只聽到這些讀數</text>
+  <line x1="488" y1="135" x2="524" y2="135" stroke="#374151" stroke-width="1.6" marker-end="url(#ah)"/>
+  <text x="506" y="126" class="h" text-anchor="middle">?</text>
+  <rect x="532" y="50" width="160" height="170" rx="12" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+  <g fill="#e2e8f0" stroke="#94a3b8">
+    <rect x="547" y="62" width="40" height="32" rx="3"/><rect x="592" y="62" width="40" height="32" rx="3"/><rect x="637" y="62" width="40" height="32" rx="3"/>
+    <rect x="547" y="100" width="40" height="32" rx="3"/><rect x="637" y="100" width="40" height="32" rx="3"/>
+    <rect x="592" y="138" width="40" height="32" rx="3"/><rect x="637" y="138" width="40" height="32" rx="3"/>
+    <rect x="547" y="176" width="40" height="32" rx="3"/><rect x="592" y="176" width="40" height="32" rx="3"/>
+  </g>
+  <g fill="#fed7aa" stroke="#f97316"><rect x="592" y="100" width="40" height="32" rx="3"/><rect x="547" y="138" width="40" height="32" rx="3"/><rect x="637" y="176" width="40" height="32" rx="3"/></g>
+  <text x="612" y="122" class="b" text-anchor="middle" style="fill:#c2410c">?</text>
+  <text x="567" y="160" class="b" text-anchor="middle" style="fill:#c2410c">?</text>
+  <text x="657" y="198" class="b" text-anchor="middle" style="fill:#c2410c">?</text>
+  <use href="#mic" x="561" y="44" width="12" height="12"/><use href="#mic" x="606" y="44" width="12" height="12"/><use href="#mic" x="651" y="44" width="12" height="12"/>
+  <use href="#mic" x="686" y="89" width="12" height="12"/><use href="#mic" x="686" y="134" width="12" height="12"/><use href="#mic" x="686" y="179" width="12" height="12"/>
+  <text x="540" y="264" class="t" text-anchor="middle">從麥克風猜房間：很多答案都說得通</text>
+  <text x="540" y="284" class="s" text-anchor="middle">要加一條規則，或靠經驗，才選得出一個答案</text>
+</svg>
+<figcaption><b>圖 1-1</b>　正問題和逆問題（示意圖）。左：知道哪個房間在講話，就算得出麥克風聽到什麼。右：反過來從麥克風猜房間，很多種答案都說得通。</figcaption>
+</figure>
+
+<h3>為什麼逆問題難</h3>
+<ul>
+  <li>正問題：從房間算麥克風。答案只有一個。</li>
+  <li>逆問題：從麥克風猜房間。這是我們要做的事。</li>
+  <li>麥克風只有幾十支，房間有幾千個。</li>
+  <li>所以很多種房間組合，麥克風聽起來都一樣。</li>
+  <li>每個方法都要加規則或經驗，才選得出一個答案。</li>
+</ul>
+
+<h3>比喻對照表</h3>
+<table>
+  <thead><tr><th style="width:24%">真實的東西</th><th style="width:30%">比喻</th><th>數量或說明</th></tr></thead>
+  <tbody>
+    <tr><td>大腦皮質</td><td>大樓</td><td>—</td></tr>
+    <tr><td>源點</td><td>房間</td><td>5,003 個（Colin27 頭模型）</td></tr>
+    <tr><td>源的電流</td><td>房間裡的講話聲</td><td>每個源點 3 個方向</td></tr>
+    <tr><td>電極</td><td>貼在外牆的麥克風</td><td>62 支（模擬、預訓練）；256 支（Localize-MI）</td></tr>
+    <tr><td>頭模型</td><td>大樓的平面圖</td><td>Colin27 = 樣品屋；個人頭模型 = 自己家</td></tr>
+    <tr><td>leadfield</td><td>音量表</td><td>每個房間講話時，每支麥克風聽到多少</td></tr>
+    <tr><td>雜訊</td><td>背景噪音</td><td>—</td></tr>
+    <tr><td>SNR</td><td>講話聲是噪音的幾倍（功率）</td><td>0.2–16</td></tr>
+    <tr><td>源估計（功率 P）</td><td>嫌疑地圖</td><td>每個房間一個嫌疑分數</td></tr>
+    <tr><td>MNE、dSPM、eLORETA</td><td>公式派偵探</td><td>不用練習</td></tr>
+    <tr><td>DEMIST</td><td>經驗派偵探</td><td>要先練習</td></tr>
+    <tr><td>預訓練</td><td>寫練習題</td><td>80,000 步</td></tr>
+    <tr><td>微調</td><td>到現場再練習</td><td>用 Localize-MI 的錄音</td></tr>
+    <tr><td>zero-shot</td><td>沒去現場，直接考</td><td>—</td></tr>
+    <tr><td>真值</td><td>解答本上的房間</td><td>只在考試（評估）時用</td></tr>
+  </tbody>
+</table>
+
+<h3>真的大樓長什麼樣子</h3>
+<figure>
+<img src="figs/fig_head.png" class="w90" alt="Colin27 頭模型">
+<figcaption><b>圖 1-2</b>　Colin27 頭模型。灰點是 5,003 個源點（房間），紅點是 62 個電極（麥克風）。Colin27 是某一個人的大腦，當作模板。資料：<code>data/assets/</code>。</figcaption>
+</figure>
+
+<h3>音量表（leadfield）</h3>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>音量表記下：每個房間講話時，每支麥克風聽到多少。</li>
+    <li>音量表從平面圖算出來。平面圖就是頭模型。</li>
+    <li>有了音量表，正問題就只是查表、加總。</li>
+  </ul>
+</div>
+<figure>
+<img src="figs/fig_leadfield.png" alt="leadfield 的兩欄">
+<figcaption><b>圖 1-3</b>　音量表的兩欄。左：增益最大的源點，離最近的電極 20 mm。中：增益最小的源點，離最近的電極 63 mm，增益只有左邊的 0.13 倍。右：同一個源點，色階放大 8 倍才看得到，圖案又寬又糊。顏色的正負是電位方向。</figcaption>
+</figure>
+<ul>
+  <li>深處的房間講話，麥克風幾乎聽不到。</li>
+  <li>它的聲音散到很多麥克風，所以圖案很糊。</li>
+  <li>所以深處的房間最難找。</li>
+</ul>
+<div class="box tech"><span class="tag">技術細節</span>
+  <ul>
+    <li>形狀：62 個電極 × 5,003 個源點 × 3 個方向。</li>
+    <li><code>a0_assets.py</code> 用 MNE-Python 在 Colin27 上算 3 層 BEM。導電率：腦 0.3、頭骨 0.006、頭皮 0.3 S/m。</li>
+    <li>跟頭模型內附的 leadfield 比，相關中位 0.967。</li>
+    <li>EEG 和 leadfield 都做平均參考。</li>
+  </ul>
+</div>
+
+<!-- ============ 第 2 章 ============ -->
+<h2 class="ch"><span class="no">第 2 章</span>兩種偵探：公式派和經驗派</h2>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>猜房間的方法，就像偵探。</li>
+    <li>公式派偵探每次用同一條規則。不用練習。</li>
+    <li>經驗派偵探先做大量練習，再靠經驗判斷。</li>
+    <li>MNE、dSPM、eLORETA 是公式派。DEMIST 是經驗派。</li>
+    <li>每位偵探都交出一張嫌疑地圖：每個房間一個嫌疑分數。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 292" role="img" aria-label="兩種偵探">
+  <rect x="8" y="8" width="344" height="276" rx="12" fill="#f8fafc" stroke="#1f77b4" stroke-width="1.5"/>
+  <text x="180" y="34" class="h" text-anchor="middle" style="fill:#1f77b4">公式派偵探</text>
+  <text x="180" y="52" class="s" text-anchor="middle">MNE、dSPM、eLORETA</text>
+  <use href="#det" x="22" y="64" width="60" height="80" style="color:#1f77b4"/>
+  <rect x="92" y="70" width="246" height="58" rx="8" fill="#eff6ff" stroke="#1f77b4"/>
+  <text x="215" y="94" class="t" text-anchor="middle">規則卡：選「總講話量最小」</text>
+  <text x="215" y="114" class="t" text-anchor="middle">的解釋（最小範數）</text>
+  <rect x="92" y="142" width="150" height="90" rx="6" fill="url(#gBroad)"/><rect x="92" y="142" width="150" height="90" rx="6" fill="url(#grid)"/>
+  <text x="252" y="176" class="s">嫌疑地圖：</text><text x="252" y="194" class="s">糊成一大片</text>
+  <text x="24" y="256" class="t">✓ 不用練習，馬上能用</text>
+  <text x="24" y="276" class="t">✗ 偏好淺處的房間，答案常常很糊</text>
+
+  <rect x="368" y="8" width="344" height="276" rx="12" fill="#fff7f7" stroke="#d62728" stroke-width="1.5"/>
+  <text x="540" y="34" class="h" text-anchor="middle" style="fill:#d62728">經驗派偵探</text>
+  <text x="540" y="52" class="s" text-anchor="middle">DEMIST</text>
+  <use href="#det" x="382" y="64" width="60" height="80" style="color:#d62728"/>
+  <rect x="464" y="82" width="90" height="50" rx="4" fill="#fff" stroke="#9ca3af"/>
+  <rect x="458" y="76" width="90" height="50" rx="4" fill="#fff" stroke="#9ca3af"/>
+  <rect x="452" y="70" width="90" height="50" rx="4" fill="#fff" stroke="#6b7280"/>
+  <text x="497" y="92" class="s" text-anchor="middle">練習題</text><text x="497" y="110" class="xs" text-anchor="middle">很多很多</text>
+  <rect x="580" y="70" width="120" height="26" rx="5" fill="#fff" stroke="#9ca3af"/><text x="640" y="88" class="s" text-anchor="middle">讀錄音（EEG）</text>
+  <rect x="580" y="104" width="120" height="26" rx="5" fill="#fff" stroke="#9ca3af"/><text x="640" y="122" class="s" text-anchor="middle">讀音量表</text>
+  <rect x="452" y="142" width="150" height="90" rx="6" fill="url(#gFocus)"/><rect x="452" y="142" width="150" height="90" rx="6" fill="url(#grid)"/>
+  <text x="612" y="176" class="s">嫌疑地圖：</text><text x="612" y="194" class="s">目標是更集中</text>
+  <text x="384" y="256" class="t">✗ 要先練習很久（80,000 步）</text>
+  <text x="384" y="276" class="t">✓ 目標：嫌疑更集中（SD 更小）</text>
+</svg>
+<figcaption><b>圖 2-1</b>　兩種偵探（示意圖）。右邊的「更集中」是論文的主張，還要我們驗證。</figcaption>
+</figure>
+
+<h3>三位公式派偵探</h3>
+<ul>
+  <li>MNE：選「總講話量最小」的解釋。</li>
+  <li>這條規則偏好淺處的房間。深處的房間容易被漏掉。</li>
+  <li>dSPM：把每個房間的分數，除以它受雜訊影響的程度。</li>
+  <li>eLORETA：替每個房間調權重，讓深淺房間的機會一樣。</li>
+  <li>公式派不用訓練。它們的成績跟「訓練完了沒」無關。</li>
+</ul>
+
+<h3>嫌疑地圖長什麼樣子</h3>
+<figure>
+<img src="figs/fig_suspect.png" alt="同一筆模擬的嫌疑地圖">
+<figcaption><b>圖 2-2</b>　同一筆模擬案件（SNR 4）的嫌疑地圖，從上面看。星號是真正的房間，× 是最可疑的房間。這一筆的 DLE 接近 S1 在 SNR 4 的中位數。計算跟 <code>s1_baselines.py</code> 完全相同。</figcaption>
+</figure>
+<ul>
+  <li>MNE 的 × 偏了 22 mm。嫌疑散成一大片。</li>
+  <li>eLORETA 的 × 只偏 5 mm。</li>
+  <li>但 eLORETA 全腦都有一點亮，所以 SD 還是很大。</li>
+  <li>DLE 看「最可疑的房間準不準」。SD 看「嫌疑散多開」。</li>
+  <li>兩個指標量的是不同的事（第 6 章）。</li>
+</ul>
+<div class="box tech"><span class="tag">技術細節</span>
+  <ul>
+    <li>MNE、dSPM：λ² = 1/9、depth 0.8（MNE-Python 預設）。</li>
+    <li>eLORETA：λ² = 0.05（相對 trace）。權重 W 用迭代算，23 次收斂。</li>
+    <li>S1 用已知的白雜訊變異。Localize-MI 用刺激前 −250 到 −50 ms 估雜訊共變異。</li>
+  </ul>
+</div>
+
+<!-- ============ 第 3 章 ============ -->
+<h2 class="ch"><span class="no">第 3 章</span>DEMIST 的內部</h2>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>DEMIST 裡面有三個角色。</li>
+    <li>第一位讀錄音：每支麥克風的聲音，和麥克風的位置。</li>
+    <li>第二位讀音量表：替每個房間做一張卡片。</li>
+    <li>第三位寫答案：一次寫 150 個房間，34 輪寫完。</li>
+    <li>寫下一輪時，它會參考前面寫好的部分。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 320" role="img" aria-label="DEMIST 的三個角色">
+  <rect x="8" y="30" width="150" height="76" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="83" y="52" class="b" text-anchor="middle">錄音（EEG）</text>
+  <text x="83" y="70" class="s" text-anchor="middle">62 個電極 × 200 點</text>
+  <path d="M22 90 q8 -10 16 0 t16 0 t16 0 t16 0 t16 0 t16 0 t16 0" fill="none" stroke="#1f77b4" stroke-width="1.5"/>
+  <rect x="8" y="118" width="150" height="44" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="83" y="145" class="t" text-anchor="middle">電極的 3D 位置</text>
+  <rect x="8" y="200" width="150" height="76" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="83" y="224" class="b" text-anchor="middle">音量表（leadfield）</text>
+  <text x="83" y="244" class="s m" text-anchor="middle">62 × 5,003 × 3</text>
+  <text x="83" y="264" class="xs" text-anchor="middle">一欄 = 一個房間</text>
+
+  <rect x="205" y="50" width="170" height="96" rx="10" fill="#eff6ff" stroke="#1f77b4" stroke-width="1.5"/>
+  <text x="290" y="76" class="b" text-anchor="middle">① 讀錄音的人</text>
+  <text x="290" y="95" class="s" text-anchor="middle">EEG encoder</text>
+  <text x="290" y="114" class="s" text-anchor="middle">每支麥克風一張卡</text>
+  <text x="290" y="132" class="xs" text-anchor="middle">（聲音＋位置）</text>
+  <rect x="205" y="190" width="170" height="96" rx="10" fill="#f0fdf4" stroke="#2ca02c" stroke-width="1.5"/>
+  <text x="290" y="216" class="b" text-anchor="middle">② 讀音量表的人</text>
+  <text x="290" y="235" class="s" text-anchor="middle">Leadfield encoder</text>
+  <text x="290" y="254" class="s" text-anchor="middle">每個房間一張卡</text>
+  <text x="290" y="272" class="xs" text-anchor="middle">（5,003 張）</text>
+
+  <rect x="425" y="110" width="170" height="116" rx="10" fill="#fef2f2" stroke="#d62728" stroke-width="1.5"/>
+  <text x="510" y="136" class="b" text-anchor="middle">③ 寫答案的人</text>
+  <text x="510" y="155" class="s" text-anchor="middle">自迴歸 decoder</text>
+  <text x="510" y="176" class="s" text-anchor="middle">一次寫 150 個房間</text>
+  <text x="510" y="195" class="s" text-anchor="middle">共 34 輪寫完</text>
+  <text x="510" y="214" class="xs" text-anchor="middle">下一輪參考前面寫的</text>
+  <path d="M480 108 q30 -40 60 0" fill="none" stroke="#d62728" stroke-width="1.5" marker-end="url(#ahr)"/>
+  <text x="510" y="80" class="s" text-anchor="middle" style="fill:#d62728">一輪接一輪</text>
+
+  <rect x="625" y="120" width="90" height="96" rx="10" fill="#fff" stroke="#9ca3af"/>
+  <text x="670" y="144" class="b" text-anchor="middle">答案 J</text>
+  <text x="670" y="164" class="s" text-anchor="middle">每個房間</text>
+  <text x="670" y="182" class="s" text-anchor="middle">的電流</text>
+  <text x="670" y="202" class="xs" text-anchor="middle">3 方向 × 200 點</text>
+
+  <g stroke="#374151" stroke-width="1.5">
+    <line x1="158" y1="68" x2="203" y2="84" marker-end="url(#ah)"/>
+    <line x1="158" y1="140" x2="203" y2="118" marker-end="url(#ah)"/>
+    <line x1="158" y1="238" x2="203" y2="238" marker-end="url(#ah)"/>
+    <line x1="375" y1="100" x2="423" y2="140" marker-end="url(#ah)"/>
+    <line x1="375" y1="236" x2="423" y2="196" marker-end="url(#ah)"/>
+    <line x1="595" y1="168" x2="623" y2="168" marker-end="url(#ah)"/>
+  </g>
+  <text x="360" y="308" class="s" text-anchor="middle">大小：寬度 256、6 層、8 個注意力頭，共 15.25 M 個參數。我們直接用作者的模型程式。</text>
+</svg>
+<figcaption><b>圖 3-1</b>　DEMIST 的三個角色（示意圖）。英文名稱是作者程式裡的模組。</figcaption>
+</figure>
+
+<ul>
+  <li>麥克風的位置也是輸入。所以換一頂電極帽，模型也能用。</li>
+  <li>音量表也是輸入。所以換一個頭模型，模型也能用。</li>
+  <li>這就是論文標題裡的「montage-informed」。</li>
+</ul>
+<div class="box tech"><span class="tag">技術細節</span>
+  <ul>
+    <li>寬度 256、前饋 1,024、8 個注意力頭、6 層、K = 150，共 15.25 M 個參數。</li>
+    <li>電極位置嵌入：3D 座標經過一個 MLP（作者的 <code>Learned</code>）。</li>
+    <li>我們直接 import 作者的模型程式（commit aa2092f），沒有改寫。</li>
+    <li>輸出：每個源點 3 個方向 × 200 個時間點的電流。</li>
+  </ul>
+</div>
+
+<h3>練習時沒有解答本：用重播對答案</h3>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>DEMIST 練習時，沒有解答本。</li>
+    <li>它先猜每個房間的講話聲。</li>
+    <li>再用音量表「重播」，算出麥克風應該聽到什麼。</li>
+    <li>重播的聲音跟真的錄音比。差越多，扣分越多。</li>
+    <li>另外還有誇張罰分：答案太誇張，也扣分。</li>
+  </ul>
+</div>
+<figure>
+<svg class="dia" viewBox="0 0 720 262" role="img" aria-label="自監督的流程">
+  <rect x="10" y="30" width="120" height="60" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="70" y="56" class="b" text-anchor="middle">錄音 Φ</text><text x="70" y="76" class="xs" text-anchor="middle">真的麥克風讀數</text>
+  <rect x="175" y="30" width="120" height="60" rx="8" fill="#fef2f2" stroke="#d62728" stroke-width="1.5"/>
+  <text x="235" y="56" class="b" text-anchor="middle">DEMIST</text><text x="235" y="76" class="xs" text-anchor="middle">猜每個房間</text>
+  <rect x="340" y="30" width="130" height="60" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="405" y="56" class="b" text-anchor="middle">猜的電流 J</text><text x="405" y="76" class="xs" text-anchor="middle">5,003 個房間</text>
+  <rect x="515" y="30" width="195" height="60" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="612" y="56" class="b" text-anchor="middle">用音量表重播：L·J</text><text x="612" y="76" class="xs" text-anchor="middle">麥克風「應該」聽到的</text>
+
+  <rect x="175" y="150" width="120" height="60" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="235" y="176" class="b" text-anchor="middle">loss</text><text x="235" y="196" class="xs" text-anchor="middle">兩項相加</text>
+  <rect x="340" y="150" width="130" height="60" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="405" y="176" class="b" text-anchor="middle">誇張罰分 × 0.1</text><text x="405" y="196" class="xs" text-anchor="middle">JᵀWJ（eLORETA 權重）</text>
+  <rect x="515" y="150" width="195" height="60" rx="8" fill="#fff" stroke="#9ca3af"/>
+  <text x="612" y="176" class="b" text-anchor="middle">重播誤差</text><text x="612" y="196" class="xs" text-anchor="middle">L·J 跟錄音 Φ 差多少（平方）</text>
+
+  <g stroke="#374151" stroke-width="1.5" fill="none">
+    <line x1="130" y1="60" x2="173" y2="60" marker-end="url(#ah)"/>
+    <line x1="295" y1="60" x2="338" y2="60" marker-end="url(#ah)"/>
+    <line x1="470" y1="60" x2="513" y2="60" marker-end="url(#ah)"/>
+    <line x1="612" y1="90" x2="612" y2="148" marker-end="url(#ah)"/>
+    <line x1="405" y1="90" x2="405" y2="148" marker-end="url(#ah)"/>
+    <line x1="340" y1="180" x2="297" y2="180" marker-end="url(#ah)"/>
+    <path d="M612 210 V232 H235 V212" marker-end="url(#ah)"/>
+  </g>
+  <line x1="235" y1="150" x2="235" y2="92" stroke="#d62728" stroke-width="2" marker-end="url(#ahr)"/>
+  <text x="225" y="126" class="s" text-anchor="end" style="fill:#d62728">調整 DEMIST，讓 loss 變小</text>
+  <text x="360" y="254" class="s" text-anchor="middle">整個過程都不需要「正確的房間」。這叫自監督。</text>
+</svg>
+<figcaption><b>圖 3-2</b>　自監督：用重播對答案（示意圖）。</figcaption>
+</figure>
+<div class="box tech"><span class="tag">技術細節</span>
+  <ul>
+    <li>loss = mean((L·J − Φ)²) + 0.1 × mean(JᵀWJ)。J 是 DEMIST 猜的電流。由作者的模型程式計算。</li>
+    <li>W 是 eLORETA 的權重。0.1 跟作者程式一樣。</li>
+    <li>考試時才用正確答案。模擬知道放了哪個源點；Localize-MI 用刺激接點的中點。</li>
+  </ul>
+</div>
+
+<h3>最大的未知數：音量表的單位</h3>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>罰則寫「罰 0.1」，卻沒寫單位。</li>
+    <li>單位是元還是千元，罰的力道差很多。</li>
+    <li>音量表放大 c 倍，誇張罰分的影響就變小 c² 倍。</li>
+    <li>作者沒公開音量表檔案，所以單位不知道。</li>
+  </ul>
+</div>
+<figure>
+<svg class="dia" viewBox="0 0 720 150" role="img" aria-label="三種單位的罰分力道">
+  <text x="360" y="20" class="t" text-anchor="middle">規則都是「罰 0.1」。音量表的單位不同，罰分的力道就不同。</text>
+  <line x1="40" y1="80" x2="680" y2="80" stroke="#9ca3af" stroke-width="2" marker-end="url(#ahg)"/>
+  <text x="40" y="100" class="xs">弱</text><text x="668" y="100" class="xs" text-anchor="end">強</text>
+  <circle cx="100" cy="80" r="8" fill="#9ca3af"/>
+  <text x="100" y="60" class="b" text-anchor="middle">SI 單位</text>
+  <text x="100" y="120" class="s" text-anchor="middle">罰分幾乎沒作用</text>
+  <circle cx="360" cy="80" r="10" fill="#d62728"/>
+  <text x="360" y="60" class="b" text-anchor="middle" style="fill:#d62728">我們</text>
+  <text x="360" y="120" class="s" text-anchor="middle">62 通道 trace = 1</text>
+  <text x="360" y="138" class="xs" text-anchor="middle">在兩者之間</text>
+  <circle cx="600" cy="80" r="8" fill="#9ca3af"/>
+  <text x="600" y="60" class="b" text-anchor="middle">FieldTrip 毫米</text>
+  <text x="600" y="120" class="s" text-anchor="middle">約是我們的 53 倍</text>
+  <text x="600" y="138" class="xs" text-anchor="middle">接近標準 eLORETA</text>
+</svg>
+<figcaption><b>圖 3-3</b>　三種可能的單位（示意圖；只看順序，不是比例尺）。細節見 <code>PLAN.md</code> 修訂 2 第 6 點。</figcaption>
+</figure>
+<ul>
+  <li>SI 單位：罰分幾乎沒作用。</li>
+  <li>FieldTrip 毫米單位：罰分約是我們的 53 倍，接近標準 eLORETA。</li>
+  <li>我們選中間：整份音量表除以同一個常數，讓 62 通道的 trace(LW⁻¹Lᵀ)/C = 1。</li>
+  <li>這個選擇會影響 DEMIST 的成績。判讀時要記得。</li>
+</ul>
+
+<!-- ============ 第 4 章 ============ -->
+<h2 class="ch"><span class="no">第 4 章</span>練習：預訓練和微調</h2>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>預訓練像寫大量練習題。題目是 SSVEP 錄音和模擬案件。</li>
+    <li>微調像到真實案件的現場，再練一陣子。</li>
+    <li>現場的外牆有 256 支麥克風，環境也不同。</li>
+    <li>兩種練習都沒有解答本，都靠重播對答案。</li>
+    <li>考試時才拿出解答本，對照真正的房間。</li>
+    <li>zero-shot：沒去現場練習，就直接考。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 262" role="img" aria-label="練習和考試的順序">
+  <rect x="8" y="30" width="215" height="170" rx="10" fill="#fff7ed" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="115" y="54" class="b" text-anchor="middle">① 練習題（預訓練）</text>
+  <text x="22" y="82" class="s">SSVEP 錄音：35 人</text>
+  <text x="22" y="102" class="s">模擬案件：6,960 窗</text>
+  <text x="22" y="122" class="s">每輪 1,875 步（3 萬窗）</text>
+  <text x="22" y="142" class="s">共 80,000 步，約 42.7 輪</text>
+  <text x="22" y="170" class="t" style="fill:#b45309">沒有解答本：重播對答案</text>
+  <rect x="252" y="30" width="215" height="170" rx="10" fill="#f0fdf4" stroke="#2ca02c" stroke-width="1.5"/>
+  <text x="359" y="54" class="b" text-anchor="middle">② 現場練習（微調）</text>
+  <text x="266" y="82" class="s">Localize-MI 的錄音</text>
+  <text x="266" y="102" class="s">256 支麥克風（新環境）</text>
+  <text x="266" y="122" class="s">fold A：sub-01–04 練</text>
+  <text x="266" y="142" class="s">fold B：sub-05–07 練</text>
+  <text x="266" y="170" class="t" style="fill:#15803d">還是沒有解答本</text>
+  <rect x="496" y="30" width="216" height="170" rx="10" fill="#eff6ff" stroke="#1f77b4" stroke-width="1.5"/>
+  <text x="604" y="54" class="b" text-anchor="middle">③ 正式考試（評估）</text>
+  <text x="510" y="82" class="s">模擬考 S1：4,732 題</text>
+  <text x="510" y="102" class="s">真實考：7 人、61 場</text>
+  <text x="510" y="122" class="s">現場練第 10、50 輪各考一次</text>
+  <text x="510" y="142" class="s">對照 8 條標準</text>
+  <text x="510" y="170" class="t" style="fill:#1d4ed8">這時才拿出解答本</text>
+  <g stroke="#374151" stroke-width="1.6"><line x1="223" y1="115" x2="250" y2="115" marker-end="url(#ah)"/><line x1="467" y1="115" x2="494" y2="115" marker-end="url(#ah)"/></g>
+  <path d="M115 200 V232 H604 V204" fill="none" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ahg)"/>
+  <text x="359" y="252" class="s" text-anchor="middle">zero-shot：沒去現場練習，直接考</text>
+</svg>
+<figcaption><b>圖 4-1</b>　練習和考試的順序（示意圖）。</figcaption>
+</figure>
+
+<h3>練習題（預訓練）</h3>
+<ul>
+  <li>真實錄音：Tsinghua SSVEP Benchmark，35 人。S1–S32 練習，S33–S35 驗證。</li>
+  <li>模擬案件：6,960 窗。每窗有 1–10 個房間在講話。</li>
+  <li>每窗 2 秒、100 Hz、200 點。每窗做一次全域 z-score。</li>
+  <li>每輪（epoch）練 30,000 窗，等於 1,875 步。</li>
+  <li>我們練 80,000 步，約 42.7 輪。</li>
+</ul>
+
+<h3>現場練習（微調）</h3>
+<ul>
+  <li>資料：Localize-MI 的錄音。</li>
+  <li>fold A：用 sub-01–04 練，7 個人都考。這是論文的做法。</li>
+  <li>fold B：用 sub-05–07 練，考 sub-01–04。這樣能看「沒練過的人」。</li>
+  <li>排程 50 輪。第 10 輪（論文正文）和第 50 輪（作者設定檔）各考一次。</li>
+  <li>設定照作者程式：batch 6、lr 5e-5、weight decay 0、線性遞減、跨受試者混批、bf16。</li>
+</ul>
+
+<h3>我們練得夠不夠</h3>
+<figure>
+<svg class="dia" viewBox="0 0 720 122" role="img" aria-label="練習量比較">
+  <text x="70" y="40" class="b" text-anchor="end">作者</text>
+  <rect x="80" y="22" width="560" height="24" rx="3" fill="#9ca3af"/>
+  <text x="646" y="39" class="t">467,568 步</text>
+  <text x="70" y="80" class="b" text-anchor="end" style="fill:#d62728">我們</text>
+  <rect x="80" y="62" width="96" height="24" rx="3" fill="#d62728"/>
+  <text x="184" y="79" class="t">80,000 步（約 17 %）</text>
+  <text x="80" y="112" class="xs">作者還多了 resting 與癲癇資料（沒公開）。作者每輪約 14.7 萬窗，我們每輪 3 萬窗。</text>
+</svg>
+<figcaption><b>圖 4-2</b>　練習量。長條長度照步數的比例畫。</figcaption>
+</figure>
+<ul>
+  <li>作者練了 467,568 步。我們練 80,000 步，約 17 %。</li>
+  <li>作者每輪約 14.7 萬窗。我們每輪 3 萬窗，約 1/5。</li>
+  <li>作者還有 resting 和癲癇資料。這兩組沒公開。</li>
+  <li>所以 DEMIST 成績不如論文時，要先想到「練得不夠」。</li>
+</ul>
+
+<h3>現在練到哪裡</h3>
+<figure>
+<img src="figs/fig_training.png" style="width:70%" alt="訓練進度">
+<figcaption><b>圖 4-3</b>　上：loss 還在下降，灰色區是還沒跑的步數。下：每 100 步花的時間，紅點是 Mac 睡著的時段。資料：<code>logs/pretrain.log</code>（截至 {{FIGTIME}}）。</figcaption>
+</figure>
+<ul>
+  <li>loss = 重播誤差 + 罰分。這個數字不能換成 mm。</li>
+  <li>看趨勢就好：loss 還在下降，代表模型還在學。</li>
+  <li>驗證 loss 也還在下降，代表還沒有過度擬合。</li>
+</ul>
+<div class="box tech"><span class="tag">技術細節（照作者的 scripts/train.py）</span>
+  <ul>
+    <li>AdamW：lr 1e-4 固定、β 0.9/0.999、eps 1e-8、weight decay 0.01（名字含 bias 的參數不 decay）。</li>
+    <li>batch 16、bf16、梯度裁切 1.0、Xavier 初始化、種子 42。</li>
+    <li>每輪結束存 <code>ckpt/pretrain/latest.pt</code>；每 5 輪另存一份 <code>epXXX_stepYYYY.pt</code>。</li>
+  </ul>
+</div>
+
+<!-- ============ 第 5 章 ============ -->
+<h2 class="ch"><span class="no">第 5 章</span>Mac 的兩個麻煩：會睡、會漏記憶體</h2>
+
+<h3>第一個麻煩：闔上螢幕就睡</h3>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>闔上螢幕，Mac 就下班睡覺。訓練也跟著停。</li>
+    <li>caffeinate 像門上的「請勿打擾」牌。</li>
+    <li>這張牌擋得住閒置睡眠，擋不住闔上螢幕。</li>
+    <li>外接螢幕亮著，就像有人在值班。Mac 不會睡。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 222" role="img" aria-label="三種狀態">
+  <line x1="240" y1="10" x2="240" y2="185" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <line x1="480" y1="10" x2="480" y2="185" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <rect x="70" y="40" width="100" height="66" rx="4" fill="#1e3a8a"/>
+  <text x="120" y="78" class="s" text-anchor="middle" style="fill:#fff">訓練中</text>
+  <path d="M55 108 h130 l10 10 h-150 z" fill="#9ca3af"/>
+  <text x="120" y="150" class="b" text-anchor="middle">螢幕打開</text>
+  <text x="120" y="172" class="t" text-anchor="middle" style="fill:#15803d">✓ 訓練繼續</text>
+
+  <rect x="250" y="112" width="100" height="8" rx="3" fill="#9ca3af"/>
+  <rect x="330" y="30" width="120" height="74" rx="4" fill="#1e3a8a"/>
+  <text x="390" y="72" class="xs" text-anchor="middle" style="fill:#fff">外接螢幕亮著</text>
+  <rect x="384" y="104" width="12" height="12" fill="#6b7280"/><rect x="366" y="116" width="48" height="5" rx="2" fill="#6b7280"/>
+  <text x="360" y="150" class="b" text-anchor="middle">闔上＋外接螢幕亮著</text>
+  <text x="360" y="172" class="t" text-anchor="middle" style="fill:#15803d">✓ 訓練繼續</text>
+
+  <rect x="490" y="112" width="100" height="8" rx="3" fill="#9ca3af"/>
+  <text x="540" y="100" class="b" text-anchor="middle" style="fill:#6b7280">Zzz</text>
+  <rect x="570" y="30" width="120" height="74" rx="4" fill="#374151"/>
+  <text x="630" y="72" class="xs" text-anchor="middle" style="fill:#9ca3af">關掉或待機</text>
+  <rect x="624" y="104" width="12" height="12" fill="#6b7280"/><rect x="606" y="116" width="48" height="5" rx="2" fill="#6b7280"/>
+  <text x="600" y="150" class="b" text-anchor="middle">闔上＋外接螢幕關掉</text>
+  <text x="600" y="172" class="t" text-anchor="middle" style="fill:#b91c1c">✗ Mac 睡著，訓練停</text>
+  <text x="360" y="210" class="s" text-anchor="middle">caffeinate 像「請勿打擾」牌：擋得住閒置睡眠，擋不住闔上螢幕</text>
+</svg>
+<figcaption><b>圖 5-1</b>　三種狀態（示意圖）。</figcaption>
+</figure>
+
+<ul>
+  <li>11-27 23:32 螢幕闔上後，Mac 一直睡睡醒醒。</li>
+  <li>睡著時，每 100 步要 19–36 分鐘。醒著只要約 3.3 分鐘（圖 4-3 下）。</li>
+  <li>11-28 08:16 外接螢幕打開後，速度就恢復了。</li>
+  <li>預算是步數。睡眠不會少練，只會晚一點練完。</li>
+  <li>中斷也沒關係。重跑同一個指令，就從 <code>latest.pt</code> 接著跑。</li>
+  <li>不要用軟體強制關掉睡眠。系統是因為過熱才睡的。</li>
+</ul>
+
+<h3>怎麼檢查訓練有沒有在跑</h3>
+<pre><code>tail -f claude_experiments/demist_repro_20261127/logs/pretrain.log</code></pre>
+<ul>
+  <li>每 100 步一行：step、epoch、loss、每步秒數、牆鐘分鐘、時間。</li>
+  <li>行尾有 ⚠，代表有一步超過 30 秒。多半是 Mac 睡著了。</li>
+  <li>每輪結束有一行 EPOCH：驗證 loss 和運算累計時數。</li>
+</ul>
+<pre><code>pmset -g log | grep -E "Entering Sleep|DarkWake from" | tail</code></pre>
+<ul>
+  <li>這行列出 Mac 最近幾次睡眠。</li>
+</ul>
+
+<h3>第二個麻煩：記憶體一直漏</h3>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>記憶體像書桌，swap 像倉庫。倉庫蓋在磁碟上。</li>
+    <li>程式每練一步，就在桌上丟一張廢紙，從來不收。</li>
+    <li>桌子滿了，廢紙就搬去倉庫。倉庫的地也會用完。</li>
+    <li>看守每隔幾輪叫學生起來，把桌子清空。</li>
+    <li>學生從上次存檔的地方接著練。練過的不會忘。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 214" role="img" aria-label="記憶體洩漏和看守">
+  <line x1="240" y1="10" x2="240" y2="178" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <line x1="480" y1="10" x2="480" y2="178" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <!-- 1. 書桌上的廢紙 -->
+  <rect x="40" y="92" width="160" height="12" rx="2" fill="#92400e"/>
+  <rect x="50" y="104" width="8" height="40" fill="#92400e"/><rect x="182" y="104" width="8" height="40" fill="#92400e"/>
+  <g fill="#fff" stroke="#9ca3af">
+    <rect x="58" y="70" width="22" height="16" transform="rotate(-8 69 78)"/><rect x="86" y="64" width="22" height="16" transform="rotate(6 97 72)"/>
+    <rect x="112" y="72" width="22" height="16" transform="rotate(-3 123 80)"/><rect x="138" y="62" width="22" height="16" transform="rotate(10 149 70)"/>
+    <rect x="160" y="74" width="22" height="16" transform="rotate(-6 171 82)"/><rect x="98" y="48" width="22" height="16" transform="rotate(4 109 56)"/>
+  </g>
+  <text x="120" y="30" class="b" text-anchor="middle">書桌＝記憶體（51.5 GB）</text>
+  <text x="120" y="162" class="t" text-anchor="middle">每練一步，丟一張廢紙</text>
+  <text x="120" y="180" class="s" text-anchor="middle">（約 2.5 MB，從來不收）</text>
+  <!-- 2. 倉庫 -->
+  <path d="M290 96 L360 52 L430 96 Z" fill="#d1d5db"/>
+  <rect x="298" y="96" width="124" height="52" fill="#e5e7eb" stroke="#9ca3af"/>
+  <g fill="#fff" stroke="#9ca3af">
+    <rect x="306" y="124" width="30" height="20"/><rect x="340" y="124" width="30" height="20"/><rect x="374" y="124" width="30" height="20"/>
+    <rect x="322" y="104" width="30" height="20"/><rect x="356" y="104" width="30" height="20"/>
+  </g>
+  <path d="M206 78 C 240 60, 262 70, 286 92" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="360" y="30" class="b" text-anchor="middle">倉庫＝swap（在磁碟上）</text>
+  <text x="360" y="162" class="t" text-anchor="middle">桌子滿了，廢紙搬去倉庫</text>
+  <text x="360" y="180" class="s" text-anchor="middle">磁碟只剩 67 GB，倉庫也會滿</text>
+  <!-- 3. 看守清空、接著練 -->
+  <rect x="520" y="92" width="160" height="12" rx="2" fill="#92400e"/>
+  <rect x="530" y="104" width="8" height="40" fill="#92400e"/><rect x="662" y="104" width="8" height="40" fill="#92400e"/>
+  <rect x="566" y="52" width="68" height="30" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="600" y="72" class="m" text-anchor="middle">latest.pt</text>
+  <path d="M640 64 C 690 56, 690 92, 646 84" fill="none" stroke="#15803d" stroke-width="2" marker-end="url(#ahg)"/>
+  <text x="600" y="30" class="b" text-anchor="middle">看守：清空桌子，接著練</text>
+  <text x="600" y="162" class="t" text-anchor="middle">每輪存檔後量一次，超過 40 GB 就重啟</text>
+  <text x="600" y="180" class="s" text-anchor="middle">從存檔接回來；每次多花約 2 分鐘</text>
+  <text x="360" y="206" class="s" text-anchor="middle">漏掉的是很多很小的配置，在 PyTorch 的 MPS 底層；我們的程式沒有累積東西</text>
+</svg>
+<figcaption><b>圖 5-2</b>　記憶體洩漏和看守（示意圖）。</figcaption>
+</figure>
+
+<ul>
+  <li>11-28 15:24，第 14,000 步：訓練程式佔 65.6 GB。這台 Mac 的記憶體只有 51.5 GB。</li>
+  <li>每步約漏 2.5 MB。速度沒變慢，因為廢紙都搬到倉庫了。</li>
+  <li>不處理的話，到 80,000 步要再多約 165 GB。磁碟只剩 67 GB。</li>
+  <li>看守是 <code>code/run_guard.sh</code>。它在每輪存檔後量一次記憶體。</li>
+  <li>超過 40 GB，就停掉訓練，再從 <code>latest.pt</code> 接著練。</li>
+  <li>模型、優化器、步數都在存檔裡。只丟掉存檔後幾秒的練習。</li>
+</ul>
+
+<figure>
+<img src="figs/fig_memory.png" style="width:88%" alt="訓練程式佔的記憶體">
+<figcaption><b>圖 5-3</b>　訓練程式佔的記憶體（footprint）。每段顏色是一個行程；段和段之間是看守重啟。灰虛線是不重啟的推算。資料：<code>logs/footprint.csv</code>。</figcaption>
+</figure>
+
+<div class="box tech"><span class="tag">技術細節</span>
+  <ul>
+    <li>量法：macOS 的 <code>footprint</code> 指令。15:24 時，小配置（MALLOC_TINY）30.0 GB、28,656 個區塊；GPU 29.3 GB。</li>
+    <li>約 100 步之後，MALLOC_TINY 多 214 MB，MALLOC_SMALL 多 42 MB。所以每步約 2.5 MB。</li>
+    <li>續跑時，資料順序的種子改成 42 + epoch。不改的話，每次續跑都重複第 0 輪的順序。這是唯一的程式改動。</li>
+    <li>微調（r2）也會漏，所以 fold A、fold B 分成兩個行程跑。</li>
+    <li>教訓：不要跟預訓練同時跑別的 GPU 工作。兩個行程擠在一起時，微調一步要 110 秒。</li>
+  </ul>
+</div>
+
+<!-- ============ 第 6 章 ============ -->
+<h2 class="ch"><span class="no">第 6 章</span>考試怎麼評分</h2>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>每位偵探交出一張嫌疑地圖。</li>
+    <li>DLE：最可疑的房間，離真正的房間多遠。</li>
+    <li>SD：嫌疑散得多開。</li>
+    <li>AUC：照嫌疑排序時，真正附近的房間有沒有排在前面。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 292" role="img" aria-label="三個指標">
+  <text x="180" y="22" class="h" text-anchor="middle">DLE 和 SD：看地圖</text>
+  <rect x="20" y="36" width="320" height="200" rx="8" fill="url(#gMetric)"/><rect x="20" y="36" width="320" height="200" rx="8" fill="url(#grid)"/>
+  <circle cx="215" cy="120" r="80" fill="none" stroke="#1f2937" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <line x1="208" y1="127" x2="157" y2="160" stroke="#1f2937" stroke-width="2" marker-start="url(#ah)" marker-end="url(#ah)"/>
+  <use href="#star" x="138" y="153" width="24" height="24"/>
+  <path d="M207 112 L223 128 M223 112 L207 128" stroke="#111827" stroke-width="3.2"/>
+  <text x="170" y="134" class="b halo" text-anchor="middle">DLE</text>
+  <text x="296" y="62" class="b halo" text-anchor="middle">SD</text>
+  <text x="180" y="256" class="s" text-anchor="middle">★ 真正的房間　× 最可疑的房間　虛線圈：嫌疑散開的範圍</text>
+  <text x="180" y="276" class="s" text-anchor="middle">DLE、SD 都是越小越好（單位 mm）</text>
+
+  <text x="545" y="22" class="h" text-anchor="middle">AUC：看排名</text>
+  <g class="xs">
+    <text x="420" y="53" class="xs" text-anchor="end">第 1</text><text x="420" y="77" class="xs" text-anchor="end">第 2</text>
+    <text x="420" y="101" class="xs" text-anchor="end">第 3</text><text x="420" y="125" class="xs" text-anchor="end">第 4</text>
+    <text x="420" y="149" class="xs" text-anchor="end">第 5</text><text x="420" y="173" class="xs" text-anchor="end">第 6</text>
+    <text x="420" y="197" class="xs" text-anchor="end">第 7</text><text x="420" y="221" class="xs" text-anchor="end">第 8</text>
+  </g>
+  <rect x="430" y="40" width="200" height="16" rx="2" fill="#16a34a"/><text x="636" y="53" class="s">近</text>
+  <rect x="430" y="64" width="170" height="16" rx="2" fill="#16a34a"/><text x="606" y="77" class="s">近</text>
+  <rect x="430" y="88" width="144" height="16" rx="2" fill="#16a34a"/><text x="580" y="101" class="s">近</text>
+  <rect x="430" y="112" width="120" height="16" rx="2" fill="#9ca3af"/><text x="556" y="125" class="s">遠</text>
+  <rect x="430" y="136" width="100" height="16" rx="2" fill="#16a34a"/><text x="536" y="149" class="s">近</text>
+  <rect x="430" y="160" width="76" height="16" rx="2" fill="#9ca3af"/><text x="512" y="173" class="s">遠</text>
+  <rect x="430" y="184" width="54" height="16" rx="2" fill="#9ca3af"/><text x="490" y="197" class="s">遠</text>
+  <rect x="430" y="208" width="30" height="16" rx="2" fill="#9ca3af"/><text x="466" y="221" class="s">遠</text>
+  <text x="545" y="256" class="s" text-anchor="middle">長條 = 嫌疑分數；「近」= 真值 20 mm 以內</text>
+  <text x="545" y="276" class="s" text-anchor="middle">「近」全排在前面 → AUC = 1；亂排 → 0.5</text>
+</svg>
+<figcaption><b>圖 6-1</b>　三個指標（示意圖）。</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:12%">指標</th><th style="width:24%">問的問題</th><th style="width:16%">好的方向</th><th>怎麼算</th></tr></thead>
+  <tbody>
+    <tr><td>DLE</td><td>最可疑的房間準不準？</td><td>越小越好（mm）</td><td>功率 P 最大的源點，到真值的距離。</td></tr>
+    <tr><td>SD</td><td>嫌疑散多開？</td><td>越小越好（mm）</td><td>每個源點到真值的距離平方，用 P² 加權平均，再開根號。</td></tr>
+    <tr><td>AUC</td><td>排名對不對？</td><td>越接近 1 越好</td><td>真值 20 mm 內的源點當「近」，算 ROC 曲線下面積。</td></tr>
+    <tr><td>DLE 下限</td><td>地圖上最近的房間多遠？</td><td>—</td><td>真值到最近源點的距離。地圖上沒有更近的房間。</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>嫌疑分數 = 源功率 P = 每個源點的電流平方，加總所有時間點。</li>
+  <li>SD 有兩種算法。作者的評估程式用 P² 加權，論文 Table 1 寫 P 加權。</li>
+  <li>我們主要用 P²（欄位 <code>sd</code>），也存 P 的版本（欄位 <code>sd_p</code>）。</li>
+  <li>P² 加權更看重最亮的房間，所以 SD 會比 P 加權小。</li>
+  <li>DLE 下限：偵探再好，DLE 也很難低於它。</li>
+</ul>
+
+<h3>SNR：講話聲和背景噪音</h3>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>SNR 是講話聲的功率，除以背景噪音的功率。</li>
+    <li>SNR 0.2：噪音是講話的 5 倍。SNR 16：講話是噪音的 16 倍。</li>
+  </ul>
+</div>
+<figure>
+<img src="figs/fig_snr.png" class="w85" alt="三種 SNR 的波形">
+<figcaption><b>圖 6-2</b>　同一個房間、同一支麥克風（C1）、三種 SNR。講話聲一樣大，只有噪音不同。資料：S1 測試集。</figcaption>
+</figure>
+<ul>
+  <li>論文寫「SNR（dB）」，但數字其實是功率比（<code>PLAN.md</code> 修訂 1）。</li>
+  <li>證據：用功率比算，MNE 和 eLORETA 的曲線才跟論文一樣（第 7 章）。</li>
+</ul>
+
+<!-- ============ 第 7 章 ============ -->
+<h2 class="ch"><span class="no">第 7 章</span>兩場考試和基線的成績</h2>
+
+<h3>模擬考（S1，論文 Fig 2B）</h3>
+<ul>
+  <li>68 個腦區，每區 10 個房間（有 2 區只有 8 個）。</li>
+  <li>每個房間考 7 種 SNR：0.2、0.5、1、2、4、8、16。</li>
+  <li>每個 SNR 676 題，共 4,732 題。</li>
+  <li>每題只有一個房間在講話（單源）。</li>
+</ul>
+<figure>
+<img src="figs/fig_s1_baselines.png" class="w85" alt="S1 基線成績">
+<figcaption><b>圖 7-1</b>　S1 的基線成績：DLE 中位數和四分位距。資料：<code>results/s1_baselines.csv</code>。</figcaption>
+</figure>
+<ul>
+  <li>MNE 從 90.2 mm 降到 21.2 mm。論文約 94 → 22 mm，吻合。</li>
+  <li>eLORETA 在 SNR 8、16 是 0 mm。論文也是約 0 mm。</li>
+  <li>這兩點支持「SNR 是功率比」。</li>
+  <li>噪音大時，兩位偵探都很差。eLORETA 一直比 MNE 好。</li>
+</ul>
+
+<h3>真實考（Localize-MI，論文 Fig 6）</h3>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>Localize-MI 是醫院在腦內真的放電的資料。</li>
+    <li>就像在大樓裡，放一個已知位置的喇叭。</li>
+    <li>真正的房間 = 兩個刺激接點的中點。</li>
+    <li>7 個人，共 61 場。外牆有 256 支麥克風。</li>
+  </ul>
+</div>
+<ul>
+  <li>論文用 Colin27 模板當 DEMIST 的地圖。</li>
+  <li>所以每個人的電極，要先「搬」到 Colin27 的頭上（對齊，第 8 章）。</li>
+  <li>DEMIST 的輸入：重取樣到 1000 Hz，取最後 200 點（−190 到 +10 ms）。</li>
+  <li>論文寫 −300 到 +50 ms。但公開資料只到 +10 ms，作者程式取最後 200 點。</li>
+  <li>基線的成績跟頭模型有很大的關係。下一章專門講。</li>
+</ul>
+
+<!-- ============ 第 8 章 ============ -->
+<h2 class="ch"><span class="no">第 8 章</span>為什麼基線比論文差：地圖的問題</h2>
+
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>公式派偵探不用練習。所以落差跟「還沒訓練完」無關。</li>
+    <li>落差主要來自地圖，也就是頭模型。</li>
+    <li>Colin27 是某一個人的大腦。</li>
+    <li>拿它找別人的源，就像拿樣品屋的平面圖，找你家的房間。</li>
+    <li>個人頭模型來自這個人自己的 MRI，就像你家自己的平面圖。</li>
+  </ul>
+</div>
+
+<figure>
+<svg class="dia" style="width:90%" viewBox="0 0 720 296" role="img" aria-label="自己家和樣品屋的平面圖">
+  <text x="180" y="22" class="h" text-anchor="middle">自己家的平面圖（個人頭模型）</text>
+  <text x="540" y="22" class="h" text-anchor="middle">樣品屋的平面圖（Colin27）</text>
+  <line x1="360" y1="8" x2="360" y2="290" stroke="#e5e7eb" stroke-dasharray="4 4"/>
+  <path d="M50 85 C 90 40, 260 40, 300 85 C 340 125, 335 190, 290 222 C 220 255, 110 245, 60 205 C 25 170, 25 120, 50 85 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M50 85 C 90 40, 260 40, 300 85 C 340 125, 335 190, 290 222 C 220 255, 110 245, 60 205 C 25 170, 25 120, 50 85 Z" fill="url(#dots)"/>
+  <line x1="303" y1="150" x2="297" y2="143" stroke="#111827" stroke-width="1.5"/>
+  <use href="#star" x="294" y="141" width="18" height="18"/>
+  <path d="M410 85 C 450 45, 590 45, 630 90 C 655 120, 650 185, 610 215 C 550 250, 450 240, 415 200 C 385 165, 385 120, 410 85 Z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M410 85 C 450 45, 590 45, 630 90 C 655 120, 650 185, 610 215 C 550 250, 450 240, 415 200 C 385 165, 385 120, 410 85 Z" fill="url(#dots)"/>
+  <path d="M410 85 C 450 40, 620 40, 660 85 C 700 125, 695 190, 650 222 C 580 255, 470 245, 420 205 C 385 170, 385 120, 410 85 Z" fill="none" stroke="#d62728" stroke-width="1.4" stroke-dasharray="6 4"/>
+  <line x1="663" y1="150" x2="627" y2="143" stroke="#111827" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <use href="#star" x="654" y="141" width="18" height="18"/>
+  <text x="180" y="268" class="t" text-anchor="middle">★ 旁邊就有房間：DLE 下限 2.2 mm</text>
+  <text x="540" y="268" class="t" text-anchor="middle">★ 落在樣品屋外面：最近的房間 8.8 mm</text>
+  <text x="180" y="287" class="xs" text-anchor="middle">灰點 = 房間（源點）；★ = 真正放電的位置</text>
+  <text x="540" y="287" class="xs" text-anchor="middle">紅虛線 = 你家真正的形狀</text>
+</svg>
+<figcaption><b>圖 8-1</b>　平面圖決定了下限（示意圖）。2.2 mm 和 8.8 mm 是 61 場的實測中位數。</figcaption>
+</figure>
+
+<figure>
+<svg class="dia" style="width:90%" viewBox="0 0 720 258" role="img" aria-label="時間窗和電極對齊">
+  <text x="180" y="22" class="h" text-anchor="middle">時間窗：聽多久</text>
+  <rect x="30" y="48" width="300" height="128" fill="#1f77b4" opacity="0.08"/>
+  <rect x="312" y="44" width="6" height="134" fill="#f59e0b" opacity="0.55"/>
+  <polyline fill="none" stroke="#374151" stroke-width="1.3" points="30,150 42,146 54,153 66,147 78,152 90,145 102,151 114,148 126,154 138,146 150,150 162,147 174,153 186,145 198,151 210,148 222,152 234,146 246,151 258,147 270,153 282,146 294,150 306,148 312,150 315,58 318,166 322,150 330,149"/>
+  <line x1="30" y1="178" x2="330" y2="178" stroke="#9ca3af"/>
+  <text x="30" y="194" class="xs" text-anchor="middle">−190 ms</text><text x="315" y="194" class="xs" text-anchor="middle">0</text>
+  <text x="170" y="72" class="s" text-anchor="middle" style="fill:#1f77b4">200 點窗：−190 到 +10 ms</text>
+  <text x="300" y="40" class="s" text-anchor="end" style="fill:#b45309">峰值窗：刺激峰值 ±2 ms →</text>
+  <text x="180" y="216" class="t" text-anchor="middle">比喻：整段錄音一起聽，或只聽最大聲那一下</text>
+  <text x="180" y="236" class="s" text-anchor="middle">只聽峰值，DLE 少 1–3 mm（9 參數和個人頭模型）</text>
+
+  <text x="540" y="22" class="h" text-anchor="middle">電極對齊：把麥克風搬到樣品屋</text>
+  <ellipse cx="457" cy="110" rx="62" ry="48" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <g fill="#dc2626"><circle cx="402" cy="110" r="4"/><circle cx="406.2" cy="89" r="4"/><circle cx="418.1" cy="71.1" r="4"/><circle cx="436" cy="59.2" r="4"/><circle cx="457" cy="55" r="4"/><circle cx="478" cy="59.2" r="4"/><circle cx="495.9" cy="71.1" r="4"/><circle cx="507.8" cy="89" r="4"/><circle cx="512" cy="110" r="4"/></g>
+  <text x="457" y="182" class="b" text-anchor="middle">7 參數</text>
+  <text x="457" y="200" class="xs" text-anchor="middle">轉 3＋移 3＋等比縮放 1</text>
+  <ellipse cx="632" cy="110" rx="62" ry="48" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+  <g fill="#dc2626"><circle cx="570" cy="110" r="4"/><circle cx="574.7" cy="91.6" r="4"/><circle cx="588.2" cy="76.1" r="4"/><circle cx="608.3" cy="65.7" r="4"/><circle cx="632" cy="62" r="4"/><circle cx="655.7" cy="65.7" r="4"/><circle cx="675.8" cy="76.1" r="4"/><circle cx="689.3" cy="91.6" r="4"/><circle cx="694" cy="110" r="4"/></g>
+  <text x="632" y="182" class="b" text-anchor="middle">9 參數（traditional）</text>
+  <text x="632" y="200" class="xs" text-anchor="middle">轉 3＋移 3＋三軸各自縮放 3</text>
+  <text x="540" y="226" class="t" text-anchor="middle">比喻：改衣服。整件等比放大，或長寬高各自改。</text>
+  <text x="540" y="246" class="s" text-anchor="middle">影響很小：DLE 只差 0.3–1.8 mm</text>
+</svg>
+<figcaption><b>圖 8-2</b>　另外兩個因素：時間窗和電極對齊（示意圖）。紅點是電極，灰色是 Colin27 的頭。</figcaption>
+</figure>
+
+<figure>
+<img src="figs/fig_lmi_baselines.png" style="width:84%" alt="Localize-MI 基線 DLE">
+<figcaption><b>圖 8-3</b>　六種組合的基線 DLE（左）和 DLE 下限（右）。虛線是論文 Fig 6 的約略值。資料：<code>results/r1_baselines*.csv</code>。</figcaption>
+</figure>
+
+<h3>結論</h3>
+<ul>
+  <li>頭模型是主因：同樣用 200 點窗，Colin27 比個人頭模型差 2–11 mm。</li>
+  <li>原因：個人頭模型裡，真值離最近的房間 2.2 mm；Colin27 是 8.8 mm。</li>
+  <li>時間窗是次要的：只聽峰值，DLE 再少 1–3 mm（9 參數和個人頭模型）。</li>
+  <li>對齊方式影響很小：7 參數換成 9 參數，DLE 只差 0.3–1.8 mm。</li>
+  <li>SD 的落差來自公式：改用 P² 加權，SD 從 67–78 mm 降到 41–51 mm，接近論文的 49–51 mm。</li>
+  <li>論文的基線數字，最像用個人頭模型算的。</li>
+</ul>
+
+<table>
+  <thead><tr><th>頭模型</th><th>時間窗</th><th>DLE（mm）</th><th>SD（mm）</th><th>AUC</th><th>DLE 下限</th></tr></thead>
+  <tbody>
+    <tr><td><b>論文 Fig 6</b></td><td>沒寫</td><td><b>~27／~19／~25</b></td><td><b>~49／~49／~51</b></td><td><b>~0.94／~0.93／~0.91</b></td><td>—</td></tr>
+    <tr><td>Colin27（7 參數）</td><td>200 點</td><td>39.1／25.5／35.9</td><td>52.1／41.8／50.8</td><td>0.73／0.98／0.86</td><td>8.7</td></tr>
+    <tr><td>Colin27（7 參數）</td><td>峰值 ±2 ms</td><td>33.7／21.8／32.7</td><td>38.6／31.6／37.9</td><td>0.87／0.98／0.94</td><td>8.7</td></tr>
+    <tr><td><b>Colin27（9 參數，主要）</b></td><td><b>200 點</b></td><td><b>38.1／25.2／35.6</b></td><td><b>50.8／41.5／50.2</b></td><td><b>0.73／0.98／0.87</b></td><td><b>8.8</b></td></tr>
+    <tr><td>Colin27（9 參數）</td><td>峰值 ±2 ms</td><td>35.5／22.6／33.4</td><td>37.7／31.4／37.9</td><td>0.87／0.98／0.94</td><td>8.8</td></tr>
+    <tr><td>個人頭模型（8,196 點）</td><td>200 點</td><td>27.4／23.2／28.1</td><td>47.8／33.8／45.1</td><td>0.83／0.92／0.92</td><td>2.2</td></tr>
+    <tr><td>個人頭模型（8,196 點）</td><td>峰值 ±2 ms</td><td>26.1／21.2／26.4</td><td>31.0／27.0／29.0</td><td>0.92／0.94／0.95</td><td>2.2</td></tr>
+  </tbody>
+</table>
+<p style="font-size:8.6pt;color:#4b5563">每格是 61 場的中位數，依序是 MNE／dSPM／eLORETA。SD 用 P² 加權。<br><span style="color:#b91c1c">程式錯誤紀錄：第一次算個人頭模型時，座標框弄錯（源點在 head 框，真值在 MRI 框），DLE 被高估。已經修正。錯的結果在 <code>results/_wrong_frame/</code>，不要用。</span></p>
+
+<div class="box key"><span class="tag">這代表什麼</span>
+  <ul>
+    <li>論文的 DEMIST 用 Colin27（樣品屋）。</li>
+    <li>如果論文的基線用個人頭模型（自己家），兩邊拿到的地圖就不一樣。</li>
+    <li>這跟論文寫的「All methods received identical input」不一致。</li>
+    <li>這種不一致對 DEMIST 不利：樣品屋本身就有約 9 mm 的下限。</li>
+  </ul>
+</div>
+<div class="box key"><span class="tag">我們怎麼比</span>
+  <ul>
+    <li>主要比較：大家都用 Colin27、200 點窗、同一組電極、同一個真值。這才公平。</li>
+    <li>另外報「論文式」比較：DEMIST 對個人頭模型的基線。用來對照論文的數字。</li>
+  </ul>
+</div>
+
+<!-- ============ 第 9 章 ============ -->
+<h2 class="ch"><span class="no">第 9 章</span>一定對不齊的地方</h2>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>重現論文，像照食譜做菜。</li>
+    <li>有些食材買不到，有些步驟食譜沒寫。</li>
+    <li>這一章列出每個「買不到」和「沒寫」的地方。</li>
+  </ul>
+</div>
+<table>
+  <thead><tr><th style="width:15%">項目</th><th style="width:22%">比喻</th><th>說明</th></tr></thead>
+  <tbody>
+    <tr><td>1. 預訓練資料</td><td>練習題的種類少</td><td>論文用三組真實資料。resting 與 epilepsy 沒公開，我們只有 SSVEP。作者每輪約 14.7 萬窗，我們 3 萬窗。</td></tr>
+    <tr><td>2. 預訓練長度</td><td>練習量只有 17 %</td><td>論文的圖用 step 467,568。我們跑 80,000 步。</td></tr>
+    <tr><td>3. leadfield 單位</td><td>罰則沒寫單位</td><td>決定誇張罰分的力道（第 3 章）。這是最大的未知數。</td></tr>
+    <tr><td>4. 頭模型軟體</td><td>同一份平面圖，換人算音量表</td><td>論文用 FieldTrip。我們沒有 MATLAB，用 MNE-Python。跟頭模型內附的 leadfield 相關中位 0.967。</td></tr>
+    <tr><td>5. 參考</td><td>麥克風怎麼歸零</td><td>我們把 EEG 和 leadfield 都做平均參考，讓兩邊一致。作者的參考方式不明。</td></tr>
+    <tr><td>6. 電極對齊</td><td>改衣服的手法</td><td>作者的對齊程式沒公開。我們自己實作同一種 9 參數轉換。</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>論文和作者程式自己也有不一致的地方。完整清單在附錄 C。</li>
+  <li>例子：論文說微調 10 輪，程式設定 50 輪。我們兩種都考。</li>
+  <li>例子：論文的 SD 寫 P 加權，評估程式用 P² 加權。我們兩種都存。</li>
+</ul>
+
+<!-- ============ 第 10 章 ============ -->
+<h2 class="ch"><span class="no">第 10 章</span>怎麼判定：8 條標準</h2>
+<div class="box meta"><span class="tag">比喻</span>
+  <ul>
+    <li>8 條標準，像 8 道過關題。</li>
+    <li>題目在考試前就寫好（<code>PLAN.md</code>），之後不改文字。</li>
+  </ul>
+</div>
+<table>
+  <thead><tr><th style="width:5%">#</th><th style="width:40%">標準</th><th style="width:37%">白話</th><th>資料</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td>DEMIST 各 SNR 的 DLE 中位在 8–10 ± 5 mm，而且持平</td><td>不管噪音大小，都準而且穩</td><td>S1</td></tr>
+    <tr><td>2</td><td>SNR ≤ 4：DEMIST 顯著低於 eLORETA</td><td>噪音大時，經驗派贏 eLORETA</td><td>S1</td></tr>
+    <tr><td>3</td><td>SNR 8、16：eLORETA 顯著低於 DEMIST</td><td>噪音小時，eLORETA 贏經驗派</td><td>S1</td></tr>
+    <tr><td>4</td><td>每個 SNR：DEMIST 顯著低於 MNE</td><td>每種噪音都贏 MNE</td><td>S1</td></tr>
+    <tr><td>5</td><td>DLE 中位 21 ± 5 mm，跟三個基線沒有顯著差別</td><td>真實考：最可疑房間的準度，跟公式派差不多</td><td>Localize-MI</td></tr>
+    <tr><td>6</td><td>SD 顯著低於三個基線（P² 權重）</td><td>真實考：嫌疑比公式派集中</td><td>Localize-MI</td></tr>
+    <tr><td>7</td><td>AUC 顯著高於三個基線</td><td>真實考：排名比公式派準</td><td>Localize-MI</td></tr>
+    <tr><td>8</td><td>zero-shot 的 DLE 比 MNE、eLORETA 差</td><td>沒去現場練習就考，會輸公式派</td><td>Localize-MI</td></tr>
+  </tbody>
+</table>
+<ul>
+  <li>主要比較用同一種輸入：Colin27、200 點窗、同一組電極、同一個真值。</li>
+  <li>另外報「論文式」比較：個人頭模型的基線，200 點窗與峰值窗各一組。</li>
+  <li>每條寫「成立」、「不成立」或「無法判定」。</li>
+  <li>不成立時，如果可能是練得不夠，就寫「可能是訓練不足」，不寫「論文錯」。</li>
+  <li>統計：S1 每個 SNR 配對 Wilcoxon，Holm 校正跨 7 個 SNR。Localize-MI 以場為單位，Holm 校正跨 3 個基線。</li>
+</ul>
+
+<!-- ============ 第 11 章 ============ -->
+<h2 class="ch"><span class="no">第 11 章</span>現在進度和接下來</h2>
+
+<figure>
+<svg class="dia" viewBox="0 0 720 206" role="img" aria-label="時間線">
+  <line x1="60" y1="160" x2="708" y2="160" stroke="#9ca3af"/>
+  <g stroke="#9ca3af"><line x1="114" y1="155" x2="114" y2="165"/><line x1="330" y1="155" x2="330" y2="165"/><line x1="546" y1="155" x2="546" y2="165"/></g>
+  <text x="114" y="180" class="xs" text-anchor="middle">11-28 00:00</text>
+  <text x="330" y="180" class="xs" text-anchor="middle">11-29 00:00</text>
+  <text x="546" y="180" class="xs" text-anchor="middle">11-30 00:00</text>
+  <rect x="61.5" y="34" width="44" height="18" rx="3" fill="#9ca3af"/>
+  <text x="112" y="48" class="s">v1：跑 5 小時後停掉（少了 Xavier 初始化）</text>
+  <rect x="106.6" y="64" width="33.6" height="18" rx="3" fill="#fca5a5"/>
+  <text x="146" y="78" class="s">v2 第一次：Mac 睡著，作廢</text>
+  <rect x="141.6" y="94" width="{{V2_DONE_W}}" height="18" rx="3" fill="#f59e0b"/>
+  <rect x="{{NOW_X}}" y="94" width="{{V2_LEFT_W}}" height="18" rx="3" fill="url(#hatch)" stroke="#f59e0b"/>
+  <text x="{{V2_LABEL_X}}" y="108" class="s halo" style="fill:#92400e">v2：80,000 步，預計 {{ETA}}練完</text>
+  <rect x="{{ETA_X}}" y="124" width="{{EVAL_W}}" height="18" rx="3" fill="#dbeafe" stroke="#1f77b4" stroke-dasharray="4 3"/>
+  <text x="{{EVAL_LABEL_X}}" y="138" class="s" text-anchor="end" style="fill:#1d4ed8">評估：S1、Localize-MI（約半天）</text>
+  <line x1="{{NOW_X}}" y1="88" x2="{{NOW_X}}" y2="166" stroke="#d62728" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="{{NOW_X}}" y="198" class="xs" text-anchor="middle" style="fill:#d62728">▲ 現在（{{LOGTIME}}）</text>
+  <text x="708" y="198" class="xs" text-anchor="end">左端 = 11-27 18:00；斜線 = 預估</text>
+</svg>
+<figcaption><b>圖 11-1</b>　時間線。紅虛線是現在；斜線和虛線框是預估，Mac 一直醒著才準。</figcaption>
+</figure>
+
+<table>
+  <thead><tr><th style="width:28%">步驟</th><th style="width:16%">狀態</th><th>備註</th></tr></thead>
+  <tbody>
+    <tr><td>A0 leadfield、eLORETA W</td><td>完成</td><td>跟頭模型內附 leadfield 的相關中位 0.967</td></tr>
+    <tr><td>A1 模擬資料</td><td>完成</td><td>S1 測試集每個 SNR 676 筆</td></tr>
+    <tr><td>A2 SSVEP</td><td>完成</td><td>S1–S32 練習、S33–S35 驗證</td></tr>
+    <tr><td>S1 基線</td><td>完成</td><td>第 7 章</td></tr>
+    <tr><td>R0 Localize-MI 準備</td><td>完成</td><td>9 參數對齊；真值到最近源點中位 8.8 mm</td></tr>
+    <tr><td>R1 Localize-MI 基線</td><td>完成</td><td>6 種組合，第 8 章</td></tr>
+    <tr><td>P 預訓練 v1</td><td>停掉（留存）</td><td>少了 Xavier 初始化；跑 5 小時；<code>ckpt/pretrain_v1/</code></td></tr>
+    <tr><td>P 預訓練 v2（第一次）</td><td>作廢</td><td>Mac 睡著，3.5 小時只跑 900 步</td></tr>
+    <tr><td><b>P 預訓練 v2</b></td><td><b>進行中</b></td><td>第 {{STEP}} 步（{{PCT}} %）；醒著時每步約 {{SPS}} 秒；預計 {{ETA}}練完</td></tr>
+    <tr><td>S1 DEMIST 評估</td><td>等預訓練</td><td>約 30 分鐘</td></tr>
+    <tr><td>R2 DEMIST zero-shot＋微調</td><td>等預訓練</td><td>估 8–12 小時，要實測</td></tr>
+    <tr><td>stats、RESULTS.md</td><td>等上面</td><td>—</td></tr>
+  </tbody>
+</table>
+
+<h3>接下來</h3>
+<ol>
+  <li>預訓練練完（預計 {{ETA}}）。最後一份存檔：<code>ckpt/pretrain/ep042_step80000.pt</code>。</li>
+  <li><code>s1_eval.py</code>：DEMIST 考模擬考。約 30 分鐘。</li>
+  <li><code>r2_demist_lmi.py</code>：zero-shot、現場練習、真實考。估 8–12 小時。</li>
+  <li><code>stats.py</code>：判定 8 條標準、畫圖。約 1 分鐘。</li>
+  <li>寫 <code>RESULTS.md</code>，再更新這份說明書。</li>
+</ol>
+<pre><code>cd ~/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code
+../.venv/bin/python s1_eval.py ../ckpt/pretrain/ep042_step80000.pt
+../.venv/bin/python r2_demist_lmi.py ../ckpt/pretrain/ep042_step80000.pt
+../.venv/bin/python stats.py ../results/s1_demist_&lt;ckpt 名稱&gt;.csv ../results/r2_demist_lmi.csv</code></pre>
+
+<!-- ============ 第 12 章 ============ -->
+<h2 class="ch"><span class="no">第 12 章</span>常見問題</h2>
+<div class="qa">
+  <p class="q">Q：基線比論文差那麼多，是還沒訓練完嗎？</p>
+  <p class="a">不是。公式派偵探不用練習。落差來自地圖（頭模型）和 SD 的公式。見第 8 章。</p>
+  <p class="q">Q：為什麼重跑預訓練？</p>
+  <p class="a">我們逐行比對作者的 <code>scripts/train.py</code>，找到兩個差別。作者用 Xavier 初始化。作者讓名字含 bias 的參數不做 weight decay。v1 兩個都沒有。v1 只跑了 5 小時，那時重跑損失最小。v1 留在 <code>ckpt/pretrain_v1/</code>。</p>
+  <p class="q">Q：DEMIST 的成績會受練習量影響嗎？</p>
+  <p class="a">會，影響可能很大。練習量約是作者的 17 %，每輪資料約 1/5。成績不如論文時，要先想到練得不夠。</p>
+  <p class="q">Q：v1 的快速檢查是什麼結果？</p>
+  <p class="a">v1 練到第 4 輪時，DLE 中位 40–57 mm，AUC 0.90–0.92。還不會定位。那時只練了作者步數的約 1.5 %。這不代表最後的成績。</p>
+  <p class="q">Q：loss 0.4 是好還是壞？</p>
+  <p class="a">loss 是重播誤差加罰分。它不能直接換成 mm。只看趨勢：還在下降，就代表還在學。</p>
+  <p class="q">Q：訓練中途停了怎麼辦？</p>
+  <p class="a">重跑 <code>p_pretrain.py</code>。它會從 <code>ckpt/pretrain/latest.pt</code> 接著跑，累計時間也接著算。</p>
+  <p class="q">Q：可以把作者的程式或 fx_bids.py 傳給別人嗎？</p>
+  <p class="a">不行。兩者都沒有授權檔，只在本機使用。<code>claude_experiments/</code> 不進 git。</p>
+  <p class="q">Q：這份 PDF 怎麼更新？</p>
+  <p class="a">先跑 <code>code/manual_figs.py</code>，再跑 <code>manual/build_manual.py</code>。進度數字會從訓練紀錄自動更新。附錄 A–D 直接取自 <code>README.md</code>。</p>
+</div>
+
+<!-- ============ 附錄 ============ -->
+<div class="appx">
+<h2 class="ch"><span class="no">附錄 A</span>操作手冊</h2>
+<figure>
+<svg class="dia" viewBox="0 0 720 410" role="img" aria-label="全流程圖">
+  <text x="80" y="18" class="b" text-anchor="middle">原始資料</text>
+  <text x="250" y="18" class="b" text-anchor="middle">準備（只跑一次）</text>
+  <text x="420" y="18" class="b" text-anchor="middle">訓練</text>
+  <text x="615" y="18" class="b" text-anchor="middle">評估與判定</text>
+  <g fill="#f8fafc" stroke="#64748b">
+    <rect x="8" y="40" width="144" height="44" rx="6"/><rect x="8" y="150" width="144" height="44" rx="6"/><rect x="8" y="300" width="144" height="44" rx="6"/>
+  </g>
+  <text x="80" y="58" class="s" text-anchor="middle">Colin27 頭模型</text><text x="80" y="76" class="xs" text-anchor="middle">EEGLAB</text>
+  <text x="80" y="168" class="s" text-anchor="middle">Tsinghua SSVEP</text><text x="80" y="186" class="xs" text-anchor="middle">35 人</text>
+  <text x="80" y="318" class="s" text-anchor="middle">Localize-MI</text><text x="80" y="336" class="xs" text-anchor="middle">7 人、61 場</text>
+  <g fill="#f0fdf4" stroke="#16a34a">
+    <rect x="178" y="40" width="144" height="44" rx="6"/><rect x="178" y="95" width="144" height="44" rx="6"/><rect x="178" y="150" width="144" height="44" rx="6"/><rect x="178" y="300" width="144" height="44" rx="6"/>
+    <rect x="518" y="40" width="194" height="40" rx="6"/><rect x="518" y="245" width="194" height="40" rx="6"/>
+  </g>
+  <text x="250" y="58" class="s m" text-anchor="middle">a0_assets.py</text><text x="250" y="76" class="xs" text-anchor="middle">leadfield、eLORETA W</text>
+  <text x="250" y="113" class="s m" text-anchor="middle">a1_simulate.py</text><text x="250" y="131" class="xs" text-anchor="middle">模擬練習題＋S1 考題</text>
+  <text x="250" y="168" class="s m" text-anchor="middle">a2_ssvep.py</text><text x="250" y="186" class="xs" text-anchor="middle">SSVEP 切成 2 秒窗</text>
+  <text x="250" y="318" class="s m" text-anchor="middle">r0_lmi_prep.py</text><text x="250" y="336" class="xs" text-anchor="middle">對齊、256 通道 leadfield</text>
+  <rect x="348" y="110" width="144" height="50" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <text x="420" y="131" class="s m" text-anchor="middle">p_pretrain.py</text><text x="420" y="150" class="xs" text-anchor="middle">80,000 步（進行中）</text>
+  <text x="615" y="56" class="s m" text-anchor="middle">s1_baselines.py</text><text x="615" y="73" class="xs" text-anchor="middle">MNE、eLORETA 考 S1</text>
+  <text x="615" y="261" class="s m" text-anchor="middle">r1_baselines.py</text><text x="615" y="278" class="xs" text-anchor="middle">三個基線考 Localize-MI</text>
+  <g fill="#fff" stroke="#9ca3af" stroke-dasharray="4 3">
+    <rect x="518" y="95" width="194" height="40" rx="6"/><rect x="518" y="300" width="194" height="40" rx="6"/><rect x="518" y="355" width="194" height="40" rx="6"/>
+  </g>
+  <text x="615" y="111" class="s m" text-anchor="middle">s1_eval.py</text><text x="615" y="128" class="xs" text-anchor="middle">DEMIST 考 S1</text>
+  <text x="615" y="316" class="s m" text-anchor="middle">r2_demist_lmi.py</text><text x="615" y="333" class="xs" text-anchor="middle">zero-shot＋微調＋考試</text>
+  <text x="615" y="371" class="s m" text-anchor="middle">stats.py</text><text x="615" y="388" class="xs" text-anchor="middle">8 條標準、圖、RESULTS.md</text>
+  <g stroke="#374151" stroke-width="1.3" fill="none">
+    <line x1="152" y1="62" x2="176" y2="62" marker-end="url(#ah)"/>
+    <line x1="250" y1="84" x2="250" y2="93" marker-end="url(#ah)"/>
+    <line x1="152" y1="172" x2="176" y2="172" marker-end="url(#ah)"/>
+    <line x1="152" y1="322" x2="176" y2="322" marker-end="url(#ah)"/>
+    <line x1="322" y1="120" x2="346" y2="128" marker-end="url(#ah)"/>
+    <line x1="322" y1="170" x2="346" y2="148" marker-end="url(#ah)"/>
+    <path d="M322 106 C 420 100, 440 62, 516 60" marker-end="url(#ah)"/>
+    <line x1="492" y1="128" x2="516" y2="117" marker-end="url(#ah)"/>
+    <path d="M440 160 C 450 240, 470 300, 516 316" marker-end="url(#ah)"/>
+    <line x1="322" y1="312" x2="516" y2="268" marker-end="url(#ah)"/>
+    <line x1="322" y1="328" x2="516" y2="324" marker-end="url(#ah)"/>
+    <path d="M712 60 H716 V375 H714" stroke="#9ca3af" marker-end="url(#ahg)"/>
+    <line x1="712" y1="115" x2="716" y2="115" stroke="#9ca3af"/>
+    <line x1="712" y1="265" x2="716" y2="265" stroke="#9ca3af"/>
+    <line x1="712" y1="320" x2="716" y2="320" stroke="#9ca3af"/>
+  </g>
+  <rect x="8" y="372" width="14" height="10" fill="#f0fdf4" stroke="#16a34a"/><text x="28" y="381" class="xs">完成</text>
+  <rect x="70" y="372" width="14" height="10" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/><text x="90" y="381" class="xs">進行中</text>
+  <rect x="140" y="372" width="14" height="10" fill="#fff" stroke="#9ca3af" stroke-dasharray="3 2"/><text x="160" y="381" class="xs">等待</text>
+</svg>
+<figcaption><b>圖 A-1</b>　全流程。每個方框是一支程式，箭頭是資料往哪裡去。</figcaption>
+</figure>
+<!--README:4,5,6-->
+
+<h2 class="ch"><span class="no">附錄 B</span>參數對照表</h2>
+<!--README:7-->
+
+<h2 class="ch"><span class="no">附錄 C</span>論文和作者程式不一致的地方</h2>
+<!--README:9-->
+
+<h2 class="ch"><span class="no">附錄 D</span>資料來源與授權</h2>
+<!--README:13-->
+</div>
+
+</body>
+</html>

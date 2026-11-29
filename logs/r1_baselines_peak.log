@@ -1,0 +1,14 @@
+sub-01
+sub-02
+sub-03
+sub-04
+sub-05
+sub-06
+sub-07
+r1_baselines_peak.csv colin peak
+            dle      sd    sd_p    auc
+method                                
+MNE      35.528  37.727  48.909  0.865
+dSPM     22.584  31.438  44.443  0.982
+eLORETA  33.426  37.885  48.631  0.936
+floor 中位 8.8 mm

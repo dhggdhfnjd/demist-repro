@@ -1,0 +1,15 @@
+sub-01
+sub-02
+sub-03
+sub-04
+sub-05
+sub-06
+sub-07
+r1_baselines.csv colin w200
+            dle      sd    sd_p    auc
+method                                
+MNE      38.122  50.818  78.215  0.732
+dSPM     25.205  41.487  67.082  0.978
+eLORETA  35.604  50.151  75.617  0.873
+floor 中位 8.8 mm
+chainA done 0

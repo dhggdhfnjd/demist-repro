@@ -1,0 +1,596 @@
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-01
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-02
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 223-channel eeg covariance (rank=222) is over 10 orders of magnitude larger than the smallest (1.32e-09 > 1e10 * 4.59e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 216-channel eeg covariance (rank=215) is over 10 orders of magnitude larger than the smallest (1.84e-09 > 1e10 * -2.4e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 217-channel eeg covariance (rank=216) is over 10 orders of magnitude larger than the smallest (1.13e-09 > 1e10 * -3.72e-27), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.05 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0001 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.000162378 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.000263665 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.000428133 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.000695193 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.00112884 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.00183298 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.00297635 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.00483293 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0078476 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0127427 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0206914 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0335982 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0545559 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+  ⚠ LCMV reg 0.0885867 失敗：Matrix is not positive semi-definite
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: The largest eigenvalue of the 211-channel eeg covariance (rank=210) is over 10 orders of magnitude larger than the smallest (1.91e-09 > 1e10 * 6.28e-26), the resulting whitener will likely be unstable
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:73: RuntimeWarning: data covariance does not appear to be positive semidefinite, results will likely be incorrect
+  f = mne.beamformer.make_lcmv(evo.info, fwd, data_cov, reg=reg, noise_cov=cov, reduce_rank=True, verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-03
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-04
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-05
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-06
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/r1_baselines.py:69: RuntimeWarning: Epochs are not baseline corrected, covariance matrix may be inaccurate
+  data_cov = mne.compute_covariance(epo, method="empirical", verbose=False)
+sub-07
+LCMV 20 種 reg 的 session 中位：
+              dle      sd    auc
+reg                            
+0.000100  31.449  79.761  0.878
+0.000162  31.449  79.759  0.878
+0.000264  31.449  79.757  0.878
+0.000428  31.449  79.753  0.880
+0.000695  31.449  79.668  0.884
+0.001129  31.449  79.430  0.887
+0.001833  31.449  79.253  0.887
+0.002976  31.449  79.251  0.887
+0.004833  31.449  79.248  0.887
+0.007848  31.449  79.243  0.888
+0.012743  31.449  79.234  0.888
+0.020691  30.691  79.127  0.889
+0.033598  30.666  78.868  0.890
+0.054556  30.666  78.104  0.891
+0.088587  30.666  77.096  0.894
+0.143845  30.895  76.236  0.895
+0.233572  30.437  74.608  0.907
+0.379269  30.895  72.037  0.915
+0.615848  30.895  69.001  0.931
+1.000000  30.895  64.954  0.935
+r1_baselines.csv colin w200
+            dle      sd    sd_p    auc
+method                                
+LCMV     30.666  78.252  81.209  0.891
+MNE      38.122  50.818  78.215  0.732
+dSPM     25.205  41.487  67.082  0.978
+eLORETA  35.604  50.151  75.617  0.873
+floor 中位 8.8 mm

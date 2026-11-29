@@ -1,0 +1,15 @@
+sub-01
+sub-02
+sub-03
+sub-04
+sub-05
+sub-06
+sub-07
+r1_baselines_indiv.csv indiv w200
+            dle      sd    sd_p    auc
+method                                
+MNE      27.416  47.775  67.580  0.830
+dSPM     23.246  33.797  58.439  0.916
+eLORETA  28.108  45.051  65.224  0.918
+floor 中位 2.2 mm
+indiv chain done

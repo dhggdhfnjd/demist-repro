@@ -1,0 +1,14 @@
+sub-01
+sub-02
+sub-03
+sub-04
+sub-05
+sub-06
+sub-07
+r1_baselines_globalrescale.csv
+            dle      sd    sd_p    auc
+method                                
+MNE      39.148  52.072  78.251  0.733
+dSPM     25.493  41.840  67.430  0.980
+eLORETA  35.924  50.774  75.640  0.860
+floor 中位 8.7 mm

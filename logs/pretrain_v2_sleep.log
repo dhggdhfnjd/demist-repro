@@ -1,0 +1,13 @@
+參數：decay 15,207,360、不 decay 42,840
+開始：訓練 30000 窗，每 epoch 1875 步，預算 48.0 小時
+step 100 ep 0 loss 1.1232 2.34s/step
+step 200 ep 0 loss 0.9275 3.13s/step
+step 300 ep 0 loss 0.9030 2.85s/step
+step 400 ep 0 loss 0.8838 2.74s/step
+step 500 ep 0 loss 0.8592 6.32s/step
+step 600 ep 0 loss 0.8357 8.71s/step
+step 700 ep 0 loss 0.8115 10.63s/step
+step 800 ep 0 loss 0.7747 11.91s/step
+step 900 ep 0 loss 0.7675 11.85s/step
+step 1000 ep 0 loss 0.7453 12.85s/step
+11-28 02:5x 停掉：23:32 螢幕闔上後 Mac 睡眠，3.5 小時只跑到 step ~900。改成步數預算後從頭重跑（同種子、同設定）。

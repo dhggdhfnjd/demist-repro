@@ -1,0 +1,69 @@
+11-28 15:26:47 看守開始：pid 90694，門檻 40 GB
+11-28 15:26:47 狀態：PRETRAIN 預訓練中
+11-28 15:29:14 看守開始：pid 90694，門檻 40 GB
+11-28 15:29:14 狀態：PRETRAIN 預訓練中
+11-28 16:15:57 epoch 8（step 15000）存好；footprint 68 GB（門檻 40）
+11-28 16:15:57 重啟，放掉洩漏的記憶體
+11-28 16:15:58 暫停中：預訓練已停，等 ../logs/guard.pause 被刪掉再續跑
+11-28 16:15:58 狀態：PAUSED 預訓練暫停（epoch 8 後）
+11-28 16:27:01 看守開始：pid 90694，門檻 40 GB
+11-28 16:27:01 預訓練沒在跑，暫停檔存在：等它被刪掉
+11-28 16:27:01 狀態：PAUSED 預訓練暫停
+11-28 16:27:11 啟動預訓練 pid 35257
+11-28 16:27:11 狀態：PRETRAIN 預訓練中
+11-28 17:35:15 epoch 9（step 16875）存好；footprint 34 GB（門檻 40）
+11-28 18:42:42 epoch 10（step 18750）存好；footprint 39 GB（門檻 40）
+11-28 19:47:06 epoch 11（step 20625）存好；footprint 44 GB（門檻 40）
+11-28 19:47:06 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 48: 35257 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-28 19:47:12 啟動預訓練 pid 48079
+11-28 20:50:56 epoch 12（step 22500）存好；footprint 34 GB（門檻 40）
+11-28 21:55:19 epoch 13（step 24375）存好；footprint 39 GB（門檻 40）
+11-28 22:59:23 epoch 14（step 26250）存好；footprint 44 GB（門檻 40）
+11-28 22:59:23 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 48: 48079 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-28 22:59:29 啟動預訓練 pid 60154
+11-29 00:05:36 epoch 15（step 28125）存好；footprint 34 GB（門檻 40）
+11-29 00:06:55 看守開始：pid 60154，門檻 40 GB
+11-29 00:06:55 狀態：PRETRAIN 預訓練中
+11-29 01:16:19 epoch 16（step 30000）存好；footprint 39 GB（門檻 40）
+11-29 02:23:23 epoch 17（step 31875）存好；footprint 44 GB（門檻 40）
+11-29 02:23:23 重啟，放掉洩漏的記憶體
+11-29 02:23:29 啟動預訓練 pid 85045
+11-29 03:30:10 epoch 18（step 33750）存好；footprint 34 GB（門檻 40）
+11-29 04:34:36 epoch 19（step 35625）存好；footprint 39 GB（門檻 40）
+11-29 05:39:03 epoch 20（step 37500）存好；footprint 44 GB（門檻 40）
+11-29 05:39:03 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 85045 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-29 05:39:09 啟動預訓練 pid 7243
+11-29 06:42:54 epoch 21（step 39375）存好；footprint 34 GB（門檻 40）
+11-29 07:46:38 epoch 22（step 41250）存好；footprint 39 GB（門檻 40）
+11-29 08:52:21 epoch 23（step 43125）存好；footprint 44 GB（門檻 40）
+11-29 08:52:21 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50:  7243 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-29 08:52:27 啟動預訓練 pid 28710
+11-29 10:01:51 epoch 24（step 45000）存好；footprint 34 GB（門檻 40）
+11-29 11:05:58 epoch 25（step 46875）存好；footprint 39 GB（門檻 40）
+11-29 12:09:42 epoch 26（step 48750）存好；footprint 44 GB（門檻 40）
+11-29 12:09:42 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 28710 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-29 12:09:48 啟動預訓練 pid 50892
+11-29 13:13:11 epoch 27（step 50625）存好；footprint 34 GB（門檻 40）
+11-29 14:16:55 epoch 28（step 52500）存好；footprint 39 GB（門檻 40）
+11-29 15:20:39 epoch 29（step 54375）存好；footprint 43 GB（門檻 40）
+11-29 15:20:39 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 50892 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-29 15:20:45 啟動預訓練 pid 71582
+11-29 16:24:11 epoch 30（step 56250）存好；footprint 34 GB（門檻 40）
+11-29 17:27:55 epoch 31（step 58125）存好；footprint 39 GB（門檻 40）
+11-29 18:32:19 epoch 32（step 60000）存好；footprint 44 GB（門檻 40）
+11-29 18:32:19 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 71582 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-29 18:32:25 啟動預訓練 pid 92025
+11-29 19:35:48 epoch 33（step 61875）存好；footprint 34 GB（門檻 40）
+11-29 20:39:32 epoch 34（step 63750）存好；footprint 39 GB（門檻 40）
+11-29 21:43:38 epoch 35（step 65625）存好；footprint 44 GB（門檻 40）
+11-29 21:43:38 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 92025 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-29 21:43:44 啟動預訓練 pid 12510
+11-29 23:14:51 epoch 36（step 67500）存好；footprint 34 GB（門檻 40）

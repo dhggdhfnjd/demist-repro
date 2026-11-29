@@ -1,0 +1,14 @@
+sub-01
+sub-02
+sub-03
+sub-04
+sub-05
+sub-06
+sub-07
+r1_baselines_indiv_peak.csv indiv peak
+            dle      sd    sd_p    auc
+method                                
+MNE      26.119  30.957  42.266  0.918
+dSPM     21.190  27.045  38.886  0.939
+eLORETA  26.385  28.960  42.737  0.955
+floor 中位 2.2 mm
