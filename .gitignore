@@ -18,6 +18,7 @@ __pycache__/
 .DS_Store
 
 # 執行中的狀態檔、可以重產的檔
+data_cache/
 logs/pretrain.pid
 manual/manual.html
 results/_pre_lcmv/

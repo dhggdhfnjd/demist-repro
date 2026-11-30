@@ -1,0 +1,148 @@
+DEMIST_zeroshot none sub-01
+DEMIST_zeroshot none sub-02
+DEMIST_zeroshot none sub-03
+DEMIST_zeroshot none sub-04
+DEMIST_zeroshot none sub-05
+DEMIST_zeroshot none sub-06
+DEMIST_zeroshot none sub-07
+finetune fold A：1289 trial、每 epoch 215 步、共 10750 步
+finetune fold A ep 1 loss 0.4735 lr 4.90e-05 6.2 分
+finetune fold A ep 2 loss 0.3856 lr 4.80e-05 6.2 分
+finetune fold A ep 3 loss 0.3610 lr 4.70e-05 6.3 分
+finetune fold A ep 4 loss 0.3420 lr 4.60e-05 6.3 分
+finetune fold A ep 5 loss 0.3135 lr 4.50e-05 6.3 分
+finetune fold A ep 6 loss 0.2962 lr 4.40e-05 6.4 分
+finetune fold A ep 7 loss 0.2876 lr 4.30e-05 6.3 分
+finetune fold A ep 8 loss 0.2826 lr 4.20e-05 6.5 分
+finetune fold A ep 9 loss 0.2787 lr 4.10e-05 6.3 分
+finetune fold A ep 10 loss 0.2751 lr 4.00e-05 6.3 分
+DEMIST_ft_ep10 A_sub01-04 sub-01
+DEMIST_ft_ep10 A_sub01-04 sub-02
+DEMIST_ft_ep10 A_sub01-04 sub-03
+DEMIST_ft_ep10 A_sub01-04 sub-04
+DEMIST_ft_ep10 A_sub01-04 sub-05
+DEMIST_ft_ep10 A_sub01-04 sub-06
+DEMIST_ft_ep10 A_sub01-04 sub-07
+finetune fold A ep 11 loss 0.2716 lr 3.90e-05 6.4 分
+finetune fold A ep 12 loss 0.2687 lr 3.80e-05 6.4 分
+finetune fold A ep 13 loss 0.2660 lr 3.70e-05 6.4 分
+finetune fold A ep 14 loss 0.2638 lr 3.60e-05 6.3 分
+finetune fold A ep 15 loss 0.2619 lr 3.50e-05 6.3 分
+finetune fold A ep 16 loss 0.2601 lr 3.40e-05 6.3 分
+finetune fold A ep 17 loss 0.2582 lr 3.30e-05 6.4 分
+finetune fold A ep 18 loss 0.2573 lr 3.20e-05 6.4 分
+finetune fold A ep 19 loss 0.2557 lr 3.10e-05 6.4 分
+finetune fold A ep 20 loss 0.2545 lr 3.00e-05 6.3 分
+finetune fold A ep 21 loss 0.2534 lr 2.90e-05 6.4 分
+finetune fold A ep 22 loss 0.2525 lr 2.80e-05 6.4 分
+finetune fold A ep 23 loss 0.2513 lr 2.70e-05 6.4 分
+finetune fold A ep 24 loss 0.2504 lr 2.60e-05 6.4 分
+finetune fold A ep 25 loss 0.2497 lr 2.50e-05 6.4 分
+finetune fold A ep 26 loss 0.2490 lr 2.40e-05 6.3 分
+finetune fold A ep 27 loss 0.2482 lr 2.30e-05 6.3 分
+finetune fold A ep 28 loss 0.2474 lr 2.20e-05 6.3 分
+finetune fold A ep 29 loss 0.2467 lr 2.10e-05 6.3 分
+finetune fold A ep 30 loss 0.2462 lr 2.00e-05 6.3 分
+finetune fold A ep 31 loss 0.2454 lr 1.90e-05 6.3 分
+finetune fold A ep 32 loss 0.2449 lr 1.80e-05 6.3 分
+finetune fold A ep 33 loss 0.2444 lr 1.70e-05 6.4 分
+finetune fold A ep 34 loss 0.2439 lr 1.60e-05 6.3 分
+finetune fold A ep 35 loss 0.2434 lr 1.50e-05 6.4 分
+finetune fold A ep 36 loss 0.2428 lr 1.40e-05 6.4 分
+finetune fold A ep 37 loss 0.2425 lr 1.30e-05 6.4 分
+finetune fold A ep 38 loss 0.2420 lr 1.20e-05 6.4 分
+finetune fold A ep 39 loss 0.2416 lr 1.10e-05 6.3 分
+finetune fold A ep 40 loss 0.2412 lr 1.00e-05 6.3 分
+finetune fold A ep 41 loss 0.2411 lr 9.00e-06 6.3 分
+finetune fold A ep 42 loss 0.2406 lr 8.00e-06 6.4 分
+finetune fold A ep 43 loss 0.2404 lr 7.00e-06 6.3 分
+finetune fold A ep 44 loss 0.2401 lr 6.00e-06 6.3 分
+finetune fold A ep 45 loss 0.2398 lr 5.00e-06 6.4 分
+finetune fold A ep 46 loss 0.2396 lr 4.00e-06 6.4 分
+finetune fold A ep 47 loss 0.2395 lr 3.00e-06 6.3 分
+finetune fold A ep 48 loss 0.2393 lr 2.00e-06 6.3 分
+finetune fold A ep 49 loss 0.2391 lr 1.00e-06 6.3 分
+finetune fold A ep 50 loss 0.2389 lr 0.00e+00 6.4 分
+DEMIST_ft_ep50 A_sub01-04 sub-01
+DEMIST_ft_ep50 A_sub01-04 sub-02
+DEMIST_ft_ep50 A_sub01-04 sub-03
+DEMIST_ft_ep50 A_sub01-04 sub-04
+DEMIST_ft_ep50 A_sub01-04 sub-05
+DEMIST_ft_ep50 A_sub01-04 sub-06
+DEMIST_ft_ep50 A_sub01-04 sub-07
+完成
+DEMIST_zeroshot none sub-01
+DEMIST_zeroshot none sub-02
+DEMIST_zeroshot none sub-03
+DEMIST_zeroshot none sub-04
+DEMIST_zeroshot none sub-05
+DEMIST_zeroshot none sub-06
+DEMIST_zeroshot none sub-07
+finetune fold B：1104 trial、每 epoch 184 步、共 9200 步
+finetune fold B ep 1 loss 0.3167 lr 4.90e-05 5.3 分
+finetune fold B ep 2 loss 0.3029 lr 4.80e-05 5.3 分
+finetune fold B ep 3 loss 0.2977 lr 4.70e-05 5.3 分
+finetune fold B ep 4 loss 0.2939 lr 4.60e-05 5.3 分
+finetune fold B ep 5 loss 0.2892 lr 4.50e-05 5.3 分
+finetune fold B ep 6 loss 0.2845 lr 4.40e-05 5.3 分
+finetune fold B ep 7 loss 0.2806 lr 4.30e-05 5.3 分
+finetune fold B ep 8 loss 0.2771 lr 4.20e-05 5.3 分
+finetune fold B ep 9 loss 0.2749 lr 4.10e-05 5.3 分
+finetune fold B ep 10 loss 0.2726 lr 4.00e-05 5.4 分
+DEMIST_ft_ep10 B_sub05-07 sub-01
+DEMIST_ft_ep10 B_sub05-07 sub-02
+DEMIST_ft_ep10 B_sub05-07 sub-03
+DEMIST_ft_ep10 B_sub05-07 sub-04
+finetune fold B ep 11 loss 0.2701 lr 3.90e-05 5.5 分
+finetune fold B ep 12 loss 0.2670 lr 3.80e-05 5.4 分
+finetune fold B ep 13 loss 0.2645 lr 3.70e-05 5.4 分
+finetune fold B ep 14 loss 0.2620 lr 3.60e-05 5.4 分
+finetune fold B ep 15 loss 0.2603 lr 3.50e-05 5.4 分
+finetune fold B ep 16 loss 0.2589 lr 3.40e-05 5.4 分
+finetune fold B ep 17 loss 0.2579 lr 3.30e-05 5.4 分
+finetune fold B ep 18 loss 0.2570 lr 3.20e-05 5.4 分
+finetune fold B ep 19 loss 0.2561 lr 3.10e-05 5.4 分
+finetune fold B ep 20 loss 0.2555 lr 3.00e-05 5.4 分
+finetune fold B ep 21 loss 0.2546 lr 2.90e-05 5.4 分
+finetune fold B ep 22 loss 0.2540 lr 2.80e-05 5.4 分
+finetune fold B ep 23 loss 0.2534 lr 2.70e-05 5.4 分
+finetune fold B ep 24 loss 0.2528 lr 2.60e-05 5.4 分
+finetune fold B ep 25 loss 0.2523 lr 2.50e-05 5.4 分
+finetune fold B ep 26 loss 0.2519 lr 2.40e-05 5.4 分
+finetune fold B ep 27 loss 0.2513 lr 2.30e-05 5.4 分
+finetune fold B ep 28 loss 0.2508 lr 2.20e-05 5.4 分
+finetune fold B ep 29 loss 0.2504 lr 2.10e-05 5.4 分
+finetune fold B ep 30 loss 0.2500 lr 2.00e-05 5.4 分
+finetune fold B ep 31 loss 0.2496 lr 1.90e-05 5.4 分
+finetune fold B ep 32 loss 0.2492 lr 1.80e-05 5.4 分
+finetune fold B ep 33 loss 0.2489 lr 1.70e-05 5.4 分
+finetune fold B ep 34 loss 0.2486 lr 1.60e-05 5.4 分
+finetune fold B ep 35 loss 0.2483 lr 1.50e-05 5.4 分
+finetune fold B ep 36 loss 0.2479 lr 1.40e-05 5.4 分
+finetune fold B ep 37 loss 0.2477 lr 1.30e-05 5.4 分
+finetune fold B ep 38 loss 0.2474 lr 1.20e-05 5.4 分
+finetune fold B ep 39 loss 0.2472 lr 1.10e-05 5.3 分
+finetune fold B ep 40 loss 0.2469 lr 1.00e-05 5.4 分
+finetune fold B ep 41 loss 0.2467 lr 9.00e-06 5.4 分
+finetune fold B ep 42 loss 0.2465 lr 8.00e-06 5.4 分
+finetune fold B ep 43 loss 0.2463 lr 7.00e-06 5.4 分
+finetune fold B ep 44 loss 0.2461 lr 6.00e-06 5.4 分
+finetune fold B ep 45 loss 0.2459 lr 5.00e-06 5.4 分
+finetune fold B ep 46 loss 0.2458 lr 4.00e-06 5.4 分
+finetune fold B ep 47 loss 0.2456 lr 3.00e-06 5.4 分
+finetune fold B ep 48 loss 0.2455 lr 2.00e-06 5.4 分
+finetune fold B ep 49 loss 0.2454 lr 1.00e-06 5.4 分
+finetune fold B ep 50 loss 0.2453 lr 0.00e+00 5.4 分
+DEMIST_ft_ep50 B_sub05-07 sub-01
+DEMIST_ft_ep50 B_sub05-07 sub-02
+DEMIST_ft_ep50 B_sub05-07 sub-03
+DEMIST_ft_ep50 B_sub05-07 sub-04
+完成
+DEMIST_zeroshot none sub-01
+DEMIST_zeroshot none sub-02
+DEMIST_zeroshot none sub-03
+DEMIST_zeroshot none sub-04
+DEMIST_zeroshot none sub-05
+DEMIST_zeroshot none sub-06
+DEMIST_zeroshot none sub-07
+完成

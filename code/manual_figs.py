@@ -464,6 +464,223 @@ def fig_memory():
                    f"{t[t.pid != pids[0]].footprint_gb.max() if len(pids) > 1 else float('nan'):.0f} GB）")
 
 
+def right(xyz):
+    """從右邊看、鼻子朝右：橫軸 = x，縱軸 = z。單位 mm。"""
+    return xyz[:, 0] * 1000, xyz[:, 2] * 1000
+
+
+def bottom(xyz):
+    """從下面看、鼻子朝上：橫軸 = y（從下面看，左腦在右），縱軸 = x。單位 mm。"""
+    return xyz[:, 1] * 1000, xyz[:, 0] * 1000
+
+
+def draw_map(ax, p, view, truth, title, src=None, note=None):
+    """源功率地圖：每個源點一點，顏色 = P ÷ 最大值；P 大的畫在上面。星號 = 真值，× = 峰值。note 寫在圖下方。"""
+    src = pos if src is None else src
+    p = np.asarray(p, float) / np.max(p)
+    o = np.argsort(p)
+    h, v = view(src[o])
+    sc = ax.scatter(h, v, c=p[o], cmap="YlOrRd", vmin=0, vmax=1, s=2.5, lw=0, rasterized=True)
+    th, tv = view(np.atleast_2d(truth))
+    ax.scatter(th, tv, marker="*", s=260, c="gold", edgecolors="k", lw=0.8, zorder=4)
+    ph, pv = view(src[[int(np.argmax(p))]])
+    ax.scatter(ph, pv, marker="x", s=80, c="k", lw=2, zorder=5)
+    ax.set_aspect("equal")
+    ax.set_axis_off()
+    if title:
+        ax.set_title(title, fontsize=10, fontweight="bold")
+    if note:
+        ax.text(0.5, -0.01, note, transform=ax.transAxes, ha="center", va="top", fontsize=8.2)
+    return sc
+
+
+def fig_maps_s1():
+    """論文 Fig 4：淺（bankssts L）與深（entorhinal R）的單源，SNR 16 與 1。源功率由 f1_maps.py 算。"""
+    z = np.load(f"{RES}/f1_maps.npz")
+    rows = [("bankssts L", 16, left, "從左邊看"), ("bankssts L", 1, left, "從左邊看"),
+            ("entorhinal R", 16, bottom, "從下面看"), ("entorhinal R", 1, bottom, "從下面看")]
+    fig, axs = plt.subplots(4, 3, figsize=(9.6, 10.8))
+    out = []
+    for i, (roi, snr, view, vname) in enumerate(rows):
+        v = int(z[f"s1|{roi}|{snr}|vertex"])
+        for j, m in enumerate(("MNE", "eLORETA", "DEMIST")):
+            p = z[f"s1|{roi}|{snr}|{m}"]
+            dle, sd, _, auc = metrics(p, pos, pos[v])
+            out.append((roi, snr, m, v, dle, sd, auc))
+            sc = draw_map(axs[i, j], p, view, pos[v], m if i == 0 else None,
+                          note=f"DLE {dle:.1f} mm、SD {sd:.1f} mm\nAUC {auc:.2f}")
+        axs[i, 0].text(-0.08, 0.5, f"{roi}\nSNR {snr}\n（{vname}）", transform=axs[i, 0].transAxes, ha="right", va="center", fontsize=9)
+    pd.DataFrame(out, columns=["roi", "snr", "method", "vertex", "dle", "sd", "auc"]).to_csv(f"{OUT}/fig_maps_s1.csv", index=False)
+    fig.subplots_adjust(top=0.93, bottom=0.04, hspace=0.22, wspace=0.04)
+    fig.colorbar(sc, ax=axs, shrink=0.35, label="源功率 P（除以最大值）")
+    fig.suptitle("單源模擬的源圖（同論文 Fig 4）：星號 = 真值，× = 估計的峰值\n每個 ROI 選 DEMIST 誤差最接近該 ROI 中位數的一點", fontsize=10.5)
+    fig.savefig(f"{OUT}/fig_maps_s1.png", bbox_inches="tight")
+    plt.close(fig)
+    summary.append("Fig 4 源圖：" + "；".join(f"{r} SNR {s} {m} DLE {d:.1f}" for r, s, m, _, d, _, _ in out))
+
+
+def fig_maps_lmi():
+    """論文 Fig 7：sub-01、sub-05 各一個 session（DEMIST 微調 10 輪的 DLE 最接近這個人的中位數）。"""
+    z = np.load(f"{RES}/f1_maps.npz")
+    src = pos
+    cols = [("dSPM", "dSPM"), ("eLORETA", "eLORETA"), ("DEMIST_zeroshot", "DEMIST 沒微調"), ("DEMIST_ft10", "DEMIST 微調 10 輪")]
+    fig, axs = plt.subplots(2, 4, figsize=(12, 6.4))
+    out = []
+    for i, sub in enumerate(("sub-01", "sub-05")):
+        truth = z[f"lmi|{sub}|truth"]
+        for j, (k, lab) in enumerate(cols):
+            p = z[f"lmi|{sub}|{k}"]
+            dle, sd, _, auc = metrics(p, src, truth)
+            out.append((sub, str(z[f"lmi|{sub}|run"]), k, dle, sd, auc))
+            sc = draw_map(axs[i, j], p, top, truth, lab if i == 0 else None, src,
+                          note=f"DLE {dle:.1f} mm、SD {sd:.1f} mm\nAUC {auc:.2f}")
+        axs[i, 0].text(-0.08, 0.5, f"{sub}\n{z[f'lmi|{sub}|run']}\n{z[f'lmi|{sub}|label']}", transform=axs[i, 0].transAxes,
+                       ha="right", va="center", fontsize=9)
+    pd.DataFrame(out, columns=["sub", "run", "method", "dle", "sd", "auc"]).to_csv(f"{OUT}/fig_maps_lmi.csv", index=False)
+    fig.subplots_adjust(top=0.86, bottom=0.08, hspace=0.3, wspace=0.04)
+    fig.colorbar(sc, ax=axs, shrink=0.5, label="源功率 P（除以最大值）")
+    fig.suptitle("Localize-MI 的源圖（同論文 Fig 7，從上面看）：星號 = 刺激點，× = 估計的峰值\n"
+                 "基線用跟 DEMIST 一樣的輸入（Colin27、200 點窗）；每人選 DEMIST 誤差最接近這個人中位數的 session", fontsize=10)
+    fig.savefig(f"{OUT}/fig_maps_lmi.png", bbox_inches="tight")
+    plt.close(fig)
+    summary.append("Fig 7 源圖：" + "；".join(f"{s} {r} {m} DLE {d:.1f} AUC {a:.2f}" for s, r, m, d, _, a in out))
+
+
+D1_LAB = {"eLORETA": "eLORETA（同一組 leadfield、W）", "DEMIST_zeroshot": "DEMIST 沒微調", "DEMIST_ftA_ep10": "DEMIST 微調 10 輪（fold A）"}
+D1_COL = {"eLORETA": COL["eLORETA"], "DEMIST_zeroshot": "#f4a3a3", "DEMIST_ftA_ep10": COL["DEMIST"]}
+
+
+def fig_d1():
+    """診斷 D1：答案已知的輸入走 Localize-MI 同一條流程。左 = 模擬式正弦（逐窗）；右 = 真背景＋假脈衝、只有背景、真資料（逐 session）。"""
+    t = pd.read_csv(f"{RES}/d1_lmi_sanity.csv")
+    models = [m for m in D1_LAB if (t.model == m).any()]
+    left_g = [("A62", 1.0, "62 通道\nSNR 1"), ("A62", 4.0, "62 通道\nSNR 4"), ("A256", 1.0, "256 通道\nSNR 1"), ("A256", 4.0, "256 通道\nSNR 4")]
+    right_g = [("B", "真背景\n＋假脈衝"), ("B0", "只有真背景\n（沒有脈衝）"), ("C", "真資料")]
+    med = t.groupby(["cond", "snr", "model"], dropna=False)[["dle", "auc"]].median().reset_index()
+    med.to_csv(f"{OUT}/fig_d1.csv", index=False)
+    fig, axs = plt.subplots(2, 2, figsize=(11, 6.6), gridspec_kw=dict(width_ratios=[4, 3]))
+    w = 0.8 / len(models)
+    for row, met, ylab in ((0, "dle", "DLE 中位（mm）"), (1, "auc", "AUC 中位")):
+        for col, groups in ((0, left_g), (1, right_g)):
+            ax = axs[row, col]
+            for k, mdl in enumerate(models):
+                ys = []
+                for g in groups:
+                    q = t[(t.cond == g[0]) & (t.model == mdl)]
+                    if len(g) == 3:
+                        q = q[q.snr == g[1]]
+                    ys.append(q[met].median())
+                xs = np.arange(len(groups)) + (k - (len(models) - 1) / 2) * w
+                ax.bar(xs, ys, w * 0.92, color=D1_COL[mdl], label=D1_LAB[mdl])
+                for x_, y_ in zip(xs, ys):
+                    ax.annotate(f"{y_:.2f}" if met == "auc" else f"{y_:.0f}", (x_, y_), textcoords="offset points", xytext=(0, 2),
+                                ha="center", fontsize=6.8)
+            ax.set_xticks(range(len(groups)))
+            ax.set_xticklabels([g[-1] for g in groups], fontsize=8)
+            ax.set_ylabel(ylab)
+            if met == "auc":
+                ax.axhline(0.5, color="0.5", ls=":", lw=1)
+                ax.set_ylim(0, 1.05)
+            else:
+                ax.set_ylim(0, ax.get_ylim()[1] * 1.3)
+        axs[0, 0].set_title("A：S1 式模擬（10 Hz 正弦、白雜訊），源點 = 刺激點；每窗算", fontsize=9.5)
+        axs[0, 1].set_title("B：Localize-MI 的時間結構（−190 到 +10 ms）；每 session 算", fontsize=9.5)
+    axs[0, 0].legend(fontsize=7.5, loc="upper right", ncol=1)
+    fig.suptitle("診斷 D1：自己造答案已知的輸入，走 DEMIST 在 Localize-MI 的同一條流程（虛線 = AUC 0.5，亂猜）", fontsize=10.5)
+    fig.tight_layout()
+    fig.savefig(f"{OUT}/fig_d1.png")
+    plt.close(fig)
+    summary.append("D1：" + "；".join(f"{r.cond} {'' if np.isnan(r.snr) else r.snr} {r.model} DLE {r.dle:.1f} AUC {r.auc:.2f}"
+                                      for r in med.itertuples()))
+
+
+def fig_d1b():
+    """診斷 D1b：eLORETA 的四條評估路徑（真資料、真背景＋假脈衝），對照 DEMIST 先平均。"""
+    b = pd.read_csv(f"{RES}/d1b_paths.csv")
+    r3 = pd.read_csv(f"{RES}/r3_variants.csv")
+    r1 = pd.read_csv(f"{RES}/r1_baselines.csv")
+    rows = []
+    for cond, lab in (("C", "真資料"), ("B", "真背景＋假脈衝")):
+        for path, plab in (("P1", "eLORETA\n每 trial 算功率"), ("P2", "eLORETA\n先平均"), ("P3", "eLORETA\n先平均＋\n丟壞通道")):
+            q = b[(b.cond == cond) & (b.model == "eLORETA") & (b.path == path)]
+            rows.append((lab, plab, COL["eLORETA"], q.dle.median(), q.auc.median()))
+        if cond == "C":
+            q = r1[r1.method == "eLORETA"]
+            rows.append((lab, "eLORETA\n＋白化\n（= r1）", COL["eLORETA"], q.dle.median(), q.auc.median()))
+            for mdl, plab, c in (("DEMIST_zeroshot", "DEMIST 先平均\n沒微調", "#f4a3a3"), ("DEMIST_ft_ep10", "DEMIST 先平均\n微調 10 輪", COL["DEMIST"])):
+                q = r3[(r3.model == mdl) & (r3["agg"] == "evoked") & r3.fold.astype(str).str.startswith(("A", "n"))]
+                rows.append((lab, plab, c, q.dle.median(), q.auc.median()))
+        else:
+            for mdl, plab, c in (("DEMIST_zeroshot", "DEMIST 先平均\n沒微調", "#f4a3a3"), ("DEMIST_ftA_ep10", "DEMIST 先平均\n微調 10 輪", COL["DEMIST"])):
+                q = b[(b.cond == "B") & (b.model == mdl)]
+                rows.append((lab, plab, c, q.dle.median(), q.auc.median()))
+    t = pd.DataFrame(rows, columns=["cond", "path", "color", "dle", "auc"])
+    t.drop(columns="color").to_csv(f"{OUT}/fig_d1b.csv", index=False)
+    fig, axs = plt.subplots(2, 2, figsize=(11.5, 6.4), gridspec_kw=dict(width_ratios=[6, 5]))
+    for col, cond in enumerate(("真資料", "真背景＋假脈衝")):
+        q = t[t.cond == cond].reset_index(drop=True)
+        for row, met, ylab in ((0, "dle", "DLE 中位（mm）"), (1, "auc", "AUC 中位")):
+            ax = axs[row, col]
+            ax.bar(range(len(q)), q[met], color=q.color, width=0.7)
+            for k, y in enumerate(q[met]):
+                ax.annotate(f"{y:.2f}" if met == "auc" else f"{y:.0f}", (k, y), textcoords="offset points", xytext=(0, 2), ha="center", fontsize=7.5)
+            ax.set_xticks(range(len(q)))
+            ax.set_xticklabels(q.path, fontsize=7.3)
+            ax.set_ylabel(ylab)
+            if met == "auc":
+                ax.axhline(0.5, color="0.5", ls=":", lw=1)
+                ax.set_ylim(0, 1.08)
+            else:
+                ax.set_ylim(0, 105)
+        axs[0, col].set_title(f"{cond}（{'61 場' if cond == '真資料' else '61 場，每場 20 個 trial'}）", fontsize=10)
+    fig.suptitle("診斷 D1b：基線成功靠「先平均 trial」；先平均之後，DEMIST 還是找不到刺激點（虛線 = AUC 0.5）", fontsize=10.5)
+    fig.tight_layout()
+    fig.savefig(f"{OUT}/fig_d1b.png")
+    plt.close(fig)
+    summary.append("D1b：" + "；".join(f"{r.cond} {r.path.replace(chr(10), '')} DLE {r.dle:.1f} AUC {r.auc:.2f}" for r in t.itertuples()))
+
+
+def fig_d2():
+    """診斷 D2：DEMIST 訓練目標的最佳解（公式解）在 S1 的 DLE，三種 leadfield 單位讀法；對照 DEMIST 與標準 eLORETA。"""
+    o = pd.read_csv(f"{RES}/d2_optimum_s1.csv")
+    b = pd.read_csv(f"{RES}/s1_baselines.csv")
+    d = pd.read_csv(f"{RES}/s1_demist_{final_name()}.csv")
+    med = o.groupby(["lam", "snr"]).dle.median().unstack(0)
+    med["DEMIST（80,000 步）"] = d.groupby("snr").dle.median()
+    med["eLORETA（標準）"] = b[b.method == "eLORETA"].groupby("snr").dle.median()
+    med.to_csv(f"{OUT}/fig_d2.csv")
+    sty = {"我們": ("C3", "--", "o", "訓練目標的最佳解：我們的單位（λ = 0.0012）"),
+           "FieldTrip mm（×53）": ("C9", "--", "s", "最佳解：FieldTrip mm 讀法（λ 大 53 倍）"),
+           "SI（≈0）": ("0.5", "--", "^", "最佳解：SI 讀法（λ ≈ 0）"),
+           "DEMIST（80,000 步）": ("C3", "-", "o", "DEMIST 實際（80,000 步）"),
+           "eLORETA（標準）": (COL["eLORETA"], "-", "o", "eLORETA（標準，λ = 0.05）")}
+    fig, ax = plt.subplots(figsize=(9.6, 4.0))
+    ax.axhspan(*PAPER_S1, color=COL["DEMIST"], alpha=0.12, label=f"論文 DEMIST（{PAPER_S1[0]}–{PAPER_S1[1]} mm）")
+    for k, (c, ls, mk, lab) in sty.items():
+        ax.plot(med.index, med[k], ls=ls, marker=mk, color=c, ms=4, lw=2 if k.startswith("DEMIST") else 1.3, label=lab)
+    ax.set_xscale("log")
+    ax.set_xticks(med.index)
+    ax.set_xticklabels([f"{s:g}" for s in med.index])
+    ax.minorticks_off()
+    ax.set_xlabel("SNR（訊號功率 ÷ 雜訊功率）")
+    ax.set_ylabel("DLE 中位（mm）")
+    ax.set_ylim(-3, 118)
+    ax.set_title("診斷 D2：DEMIST 的訓練目標「解到最好」時，在 S1 定位得多準（4,732 筆）", fontsize=10)
+    ax.legend(fontsize=7.6, loc="upper left", bbox_to_anchor=(1.01, 1.0))
+    fig.tight_layout()
+    fig.savefig(f"{OUT}/fig_d2.png")
+    plt.close(fig)
+    summary.append("D2 S1 DLE 中位：\n" + med.round(1).to_string())
+
+
+def copy_stats_figs():
+    """stats.py 畫的 Fig 3、Fig 5 原樣放進說明書。"""
+    import shutil
+    for f in ("fig_s1_roi.png", "fig_s2.png"):
+        if os.path.exists(f"{RES}/{f}"):
+            shutil.copy(f"{RES}/{f}", f"{OUT}/{f}")
+
+
 if __name__ == "__main__":
     fig_head()
     fig_leadfield()
@@ -479,5 +696,15 @@ if __name__ == "__main__":
         fig_learning_curve()
     if os.path.exists(f"{RES}/r2_demist_lmi.csv"):
         fig_lmi_demist()
+    if os.path.exists(f"{RES}/f1_maps.npz"):
+        fig_maps_s1()
+        fig_maps_lmi()
+    if os.path.exists(f"{RES}/d1_lmi_sanity.csv"):
+        fig_d1()
+    if os.path.exists(f"{RES}/d1b_paths.csv"):
+        fig_d1b()
+    if os.path.exists(f"{RES}/d2_optimum_s1.csv"):
+        fig_d2()
+    copy_stats_figs()
     print("\n".join(summary))
     print("輸出：", OUT)

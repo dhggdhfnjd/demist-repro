@@ -54,14 +54,14 @@
 
 | # | 論文的圖表 | 論文怎麼做 | 我們 | 狀態 |
 |---|---|---|---|---|
-| B1 | Fig 2B（p5、p8） | S1 的 DLE 中位與四分位距；配對 Wilcoxon，兩個方向分開，Holm 跨 7 個 SNR | `stats.py` 的 `s1()` | ✓ → 標準 1–4 |
-| B2 | Fig 3（p7） | 每個 ROI 合併 7 個 SNR；單尾兩方向，各自 Holm 跨 68 個 ROI；照深度排序 | `stats.py` 的 `s1_roi()`（11-28 加） | ✓ |
-| B3 | Fig 4（p8） | bankssts L（淺）與 entorhinal R（深），SNR 16 與 1 的源圖 | 結果出來後畫 | 計畫 |
-| B4 | Fig 5（p9） | 雙源：SD、AUC，平均 ± 95 % 信賴區間；單尾兩方向、Holm 跨 7 個 SNR；數 35 格裡誰顯著較好 | `s2_dual.py`＋`stats.py` 的 `s2()`（11-28 加） | ✓ |
+| B1 | Fig 2B（p5、p8） | S1 的 DLE 中位與四分位距；配對 Wilcoxon，兩個方向分開，Holm 跨 7 個 SNR | `stats.py` 的 `s1()` | ✓ 做了。DEMIST 24.5–29.0 mm（論文 8–10）；標準 3 成立，1、2、4 不成立 |
+| B2 | Fig 3（p7） | 每個 ROI 合併 7 個 SNR；單尾兩方向，各自 Holm 跨 68 個 ROI；照深度排序 | `stats.py` 的 `s1_roi()`（11-28 加） | ✓ 做了。DEMIST 贏 0、eLORETA 贏 48、沒差別 20（論文 29／18／21） |
+| B3 | Fig 4（p8） | bankssts L（淺）與 entorhinal R（深），SNR 16 與 1 的源圖 | `f1_maps.py`＋`manual_figs.fig_maps_s1`（11-30）；每個 ROI 選 DEMIST 誤差最接近中位數的一點 | ✓ 做了 |
+| B4 | Fig 5（p9） | 雙源：SD、AUC，平均 ± 95 % 信賴區間；單尾兩方向、Holm 跨 7 個 SNR；數 35 格裡誰顯著較好 | `s2_dual.py`＋`stats.py` 的 `s2()`（11-28 加） | ✓ 做了。SD 對 eLORETA 贏 27 格（論文 28）；AUC 對 eLORETA 贏 7、輸 26（論文 15／17） |
 | B5 | Table S3、Fig S2 | 波形相關、PLV | 沒做 | — |
-| B6 | Fig 6（p10） | Localize-MI 的 DLE、SD、AUC；配對 Wilcoxon，Holm 跨「5 個」基線 | `stats.py` 的 `real()`：標準 5–7 用 3 個基線（PLAN 事先定的）；另報加上 LCMV、Holm 跨 4 個；主要比「同輸入」基線，另比「論文式」基線 | ≈ → 標準 5–7；見 C6 |
-| B7 | Fig S4（p11 正文） | zero-shot | `r2` 的第一段 | ✓ → 標準 8 |
-| B8 | Fig 7（p10） | sub-01、sub-05 的源圖 | 結果出來後畫 | 計畫 |
+| B6 | Fig 6（p10） | Localize-MI 的 DLE、SD、AUC；配對 Wilcoxon，Holm 跨「5 個」基線 | `stats.py` 的 `real()`：標準 5–7 用 3 個基線（PLAN 事先定的）；另報加上 LCMV、Holm 跨 4 個；主要比「同輸入」基線，另比「論文式」基線 | ≈ 做了。DEMIST 90.5 mm、AUC 0.44（論文約 21、0.98）；標準 5–7 不成立；見 C6 |
+| B7 | Fig S4（p11 正文） | zero-shot | `r2` 的第一段 | ✓ 做了。80.9 mm，比 MNE、eLORETA 差；標準 8 成立 |
+| B8 | Fig 7（p10） | sub-01、sub-05 的源圖 | `f1_maps.py`＋`manual_figs.fig_maps_lmi`（11-30）；每人選 DEMIST 誤差最接近中位數的 session | ✓ 做了 |
 | B9 | Table 2（p11） | 消融：換掉位置嵌入、拿掉 leadfield 流 | 沒做 | — 每個變體要重新預訓練約 2 天 |
 | B10 | Table S1 | 參數量、訓練與推論時間 | 15.25 M；時間自己量 | ✓ |
 
@@ -78,11 +78,14 @@
 
 **C2 Localize-MI 的 DEMIST 輸入的參考。**
 - 論文說有平均參考，作者程式沒有。我們跟論文。
-- 檢查：結果出來後，加跑一次「不重新參考」的 zero-shot（約 5 分鐘），看結果差多少。
+- 檢查：加跑一次「不重新參考」的 zero-shot。
+- 結果（11-30）：DLE 77.3 mm（平均參考 80.9，p 0.18）、AUC 0.33（0.30，p 0.81）。參考方式不影響結論。
 
 **C3 預訓練長度。**
 - 80,000 步，約作者的 17 %。
 - 檢查：每 5 個 epoch 的存檔都跑一次 S1，畫學習曲線，看 DLE 到最後還有沒有在下降。
+- 結果（11-30）：48.4 mm（9,375 步）→ 25.6 mm（80,000 步），還在降，但越來越慢（最後 24,000 步少 1.9 mm）。
+  同時 SD 變大（44 → 59 mm）、AUC 變低（0.96 → 0.90）。
 
 **C4 微調的 epoch 數。**
 - 論文寫 10。`finetune.yaml` 寫 50，作者說這是從那次實際的 `training_args.bin` 讀回來的。
@@ -105,6 +108,7 @@
 - 檢查：結果出來後，用存好的微調模型另外算兩種讀法（不用重新微調）：
   1. 先把 trial 平均成一個窗，再送進 DEMIST（基線就是這樣做）。
   2. 先把每個 trial 的源活動平均，再算功率。
+- 結果（11-30）：第 2 種最好，但還是 55–78 mm，遠比基線差。算法不影響結論。
 
 **C8 Fig 3 的深度。**
 - 照字面：ROI 抽到的源點到最近電極的距離，取最小值。
@@ -140,3 +144,18 @@
 | DEMIST 用資料集的頭模型（管線 2） | 運算約 12 小時，還要處理座標框 | 論文沒有這條管線的 DEMIST 數字；作者程式這條路跑不起來 |
 | 補充指標 PR-AUC、top-k、F1-max（Table S2） | 約 30 分鐘 | 我們沒有論文的補充表可以比 |
 | 消融（Table 2） | 每個變體約 2 天 | Mac 上做不到 |
+
+---
+
+## E. 我們加的診斷（論文沒有）
+
+11-30 加。DEMIST 在 Localize-MI 的誤差 90 mm、AUC 0.44，比亂猜還低。寫結論前，先分清楚是流程錯、評估算法、還是模型本身。
+結果與解讀在 RESULTS.md 第 9、10 節。
+
+| # | 問題 | 做法 | 結果 |
+|---|---|---|---|
+| E1（D1） | 我們的流程有沒有錯？ | `d1_lmi_sanity.py`：答案已知的輸入（S1 式模擬、真背景＋假脈衝、只有背景、真資料）走 r2 同一條路；同一份輸入也跑 eLORETA | 流程沒錯：256 通道幾何的 S1 式模擬，DEMIST 27 mm（62 通道 29–31 mm）。這個評估算法讓 eLORETA 也失敗（86 mm）；DEMIST 的地圖跟著背景走（相關 0.98） |
+| E2（D1b） | 基線在 r1 成功，差在哪一步？ | `d1b_paths.py`：eLORETA 四條路徑；DEMIST 先平均 trial | 先平均 trial 最重要（86 → 44 mm），丟壞通道再到 36 mm。先平均之後，假脈衝 eLORETA 找得到（AUC 0.93–0.96），DEMIST 找不到（0.31–0.55） |
+| E3（D2） | DEMIST 的訓練目標「解到最好」會怎樣？ | `d2_objective_optimum.py`：loss 的公式解，三種 leadfield 單位讀法；DEMIST 的 loss 對最佳解的 loss | 我們的單位：S1 低 SNR 82–110 mm，真資料 88 mm。DEMIST 的 loss 高約 12 倍（S1）。FieldTrip mm 讀法：S1 接近 eLORETA |
+| E4（F1） | 論文 Fig 4、Fig 7 的源圖 | `f1_maps.py` 算源功率，`manual_figs.py` 畫 | 見說明書第 11 章 |
+

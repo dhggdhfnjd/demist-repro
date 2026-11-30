@@ -1,0 +1,161 @@
+sub-01 資料好了
+sub-02 資料好了
+sub-03 資料好了
+sub-04 資料好了
+sub-05 資料好了
+sub-06 資料好了
+sub-07 資料好了
+eLORETA 完成
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/model_io.py:18: UserWarning: SLTConfig: encoder_n=4 / decoder_n=4 are legacy fields and are IGNORED; the encoder and decoder are both N=6 layers deep. Set N to change depth.
+  return EEG2Source2EEG_autoregressive(SLTConfig(**{**CFG, **over}))
+DEMIST_zeroshot sub-01 run-01
+DEMIST_zeroshot sub-01 run-02
+DEMIST_zeroshot sub-01 run-03
+DEMIST_zeroshot sub-01 run-04
+DEMIST_zeroshot sub-01 run-05
+DEMIST_zeroshot sub-01 run-06
+DEMIST_zeroshot sub-01 run-07
+DEMIST_zeroshot sub-01 run-08
+DEMIST_zeroshot sub-01 run-09
+DEMIST_zeroshot sub-01 run-10
+DEMIST_zeroshot sub-01 run-11
+DEMIST_zeroshot sub-02 run-01
+DEMIST_zeroshot sub-02 run-02
+DEMIST_zeroshot sub-02 run-03
+DEMIST_zeroshot sub-02 run-04
+DEMIST_zeroshot sub-02 run-05
+DEMIST_zeroshot sub-02 run-06
+DEMIST_zeroshot sub-03 run-01
+DEMIST_zeroshot sub-03 run-02
+DEMIST_zeroshot sub-03 run-03
+DEMIST_zeroshot sub-03 run-04
+DEMIST_zeroshot sub-03 run-05
+DEMIST_zeroshot sub-03 run-06
+DEMIST_zeroshot sub-03 run-07
+DEMIST_zeroshot sub-04 run-01
+DEMIST_zeroshot sub-04 run-02
+DEMIST_zeroshot sub-04 run-03
+DEMIST_zeroshot sub-04 run-04
+DEMIST_zeroshot sub-04 run-05
+DEMIST_zeroshot sub-04 run-06
+DEMIST_zeroshot sub-04 run-07
+DEMIST_zeroshot sub-04 run-08
+DEMIST_zeroshot sub-04 run-09
+DEMIST_zeroshot sub-05 run-01
+DEMIST_zeroshot sub-05 run-02
+DEMIST_zeroshot sub-05 run-03
+DEMIST_zeroshot sub-05 run-04
+DEMIST_zeroshot sub-05 run-05
+DEMIST_zeroshot sub-05 run-06
+DEMIST_zeroshot sub-05 run-07
+DEMIST_zeroshot sub-05 run-08
+DEMIST_zeroshot sub-05 run-09
+DEMIST_zeroshot sub-05 run-10
+DEMIST_zeroshot sub-05 run-11
+DEMIST_zeroshot sub-05 run-12
+DEMIST_zeroshot sub-05 run-13
+DEMIST_zeroshot sub-05 run-14
+DEMIST_zeroshot sub-06 run-01
+DEMIST_zeroshot sub-06 run-02
+DEMIST_zeroshot sub-06 run-03
+DEMIST_zeroshot sub-06 run-04
+DEMIST_zeroshot sub-06 run-05
+DEMIST_zeroshot sub-06 run-06
+DEMIST_zeroshot sub-06 run-07
+DEMIST_zeroshot sub-07 run-01
+DEMIST_zeroshot sub-07 run-02
+DEMIST_zeroshot sub-07 run-03
+DEMIST_zeroshot sub-07 run-04
+DEMIST_zeroshot sub-07 run-05
+DEMIST_zeroshot sub-07 run-06
+DEMIST_zeroshot sub-07 run-07
+DEMIST_ftA_ep10 sub-01 run-01
+DEMIST_ftA_ep10 sub-01 run-02
+DEMIST_ftA_ep10 sub-01 run-03
+DEMIST_ftA_ep10 sub-01 run-04
+DEMIST_ftA_ep10 sub-01 run-05
+DEMIST_ftA_ep10 sub-01 run-06
+DEMIST_ftA_ep10 sub-01 run-07
+DEMIST_ftA_ep10 sub-01 run-08
+DEMIST_ftA_ep10 sub-01 run-09
+DEMIST_ftA_ep10 sub-01 run-10
+DEMIST_ftA_ep10 sub-01 run-11
+DEMIST_ftA_ep10 sub-02 run-01
+DEMIST_ftA_ep10 sub-02 run-02
+DEMIST_ftA_ep10 sub-02 run-03
+DEMIST_ftA_ep10 sub-02 run-04
+DEMIST_ftA_ep10 sub-02 run-05
+DEMIST_ftA_ep10 sub-02 run-06
+DEMIST_ftA_ep10 sub-03 run-01
+DEMIST_ftA_ep10 sub-03 run-02
+DEMIST_ftA_ep10 sub-03 run-03
+DEMIST_ftA_ep10 sub-03 run-04
+DEMIST_ftA_ep10 sub-03 run-05
+DEMIST_ftA_ep10 sub-03 run-06
+DEMIST_ftA_ep10 sub-03 run-07
+DEMIST_ftA_ep10 sub-04 run-01
+DEMIST_ftA_ep10 sub-04 run-02
+DEMIST_ftA_ep10 sub-04 run-03
+DEMIST_ftA_ep10 sub-04 run-04
+DEMIST_ftA_ep10 sub-04 run-05
+DEMIST_ftA_ep10 sub-04 run-06
+DEMIST_ftA_ep10 sub-04 run-07
+DEMIST_ftA_ep10 sub-04 run-08
+DEMIST_ftA_ep10 sub-04 run-09
+DEMIST_ftA_ep10 sub-05 run-01
+DEMIST_ftA_ep10 sub-05 run-02
+DEMIST_ftA_ep10 sub-05 run-03
+DEMIST_ftA_ep10 sub-05 run-04
+DEMIST_ftA_ep10 sub-05 run-05
+DEMIST_ftA_ep10 sub-05 run-06
+DEMIST_ftA_ep10 sub-05 run-07
+DEMIST_ftA_ep10 sub-05 run-08
+DEMIST_ftA_ep10 sub-05 run-09
+DEMIST_ftA_ep10 sub-05 run-10
+DEMIST_ftA_ep10 sub-05 run-11
+DEMIST_ftA_ep10 sub-05 run-12
+DEMIST_ftA_ep10 sub-05 run-13
+DEMIST_ftA_ep10 sub-05 run-14
+DEMIST_ftA_ep10 sub-06 run-01
+DEMIST_ftA_ep10 sub-06 run-02
+DEMIST_ftA_ep10 sub-06 run-03
+DEMIST_ftA_ep10 sub-06 run-04
+DEMIST_ftA_ep10 sub-06 run-05
+DEMIST_ftA_ep10 sub-06 run-06
+DEMIST_ftA_ep10 sub-06 run-07
+DEMIST_ftA_ep10 sub-07 run-01
+DEMIST_ftA_ep10 sub-07 run-02
+DEMIST_ftA_ep10 sub-07 run-03
+DEMIST_ftA_ep10 sub-07 run-04
+DEMIST_ftA_ep10 sub-07 run-05
+DEMIST_ftA_ep10 sub-07 run-06
+DEMIST_ftA_ep10 sub-07 run-07
+                             dle      sd    auc
+cond snr model                                 
+A256 1.0 DEMIST_ftA_ep10  28.914  68.164  0.512
+         DEMIST_zeroshot  27.056  69.949  0.422
+         eLORETA          25.105  84.214  0.697
+     4.0 DEMIST_ftA_ep10  26.434  42.236  0.814
+         DEMIST_zeroshot  26.867  46.051  0.594
+         eLORETA           3.364  68.458  0.999
+A62  1.0 DEMIST_ftA_ep10  35.575  75.668  0.475
+         DEMIST_zeroshot  30.610  75.617  0.426
+         eLORETA          27.514  83.397  0.769
+     4.0 DEMIST_ftA_ep10  34.817  58.519  0.645
+         DEMIST_zeroshot  29.021  58.232  0.581
+         eLORETA          10.040  66.449  0.996
+B    NaN DEMIST_ftA_ep10  81.000  88.877  0.381
+         DEMIST_zeroshot  85.551  89.664  0.271
+         eLORETA          87.413  82.532  0.561
+B0   NaN DEMIST_ftA_ep10  82.747  89.136  0.271
+         DEMIST_zeroshot  80.890  90.078  0.295
+         eLORETA          95.510  89.415  0.371
+C    NaN DEMIST_ftA_ep10  90.460  89.850  0.439
+         DEMIST_zeroshot  80.890  89.032  0.303
+         eLORETA          85.570  81.313  0.594
+model            vs
+DEMIST_ftA_ep10  B     0.982
+                 B0    0.980
+DEMIST_zeroshot  B     0.984
+                 B0    0.984
+完成

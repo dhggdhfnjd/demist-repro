@@ -3,6 +3,7 @@
 manual_src.html（手寫的比喻、圖、說明）
   + {{…}}：從 ../logs/pretrain.log 算的進度（步數、預計完成時間、時間線位置）
   + <!--README:n,…-->：README.md 的第 n 節（附錄 A–D，跟 README 同一份來源）
+  + <!--MD:檔名-->：整份 Markdown（附錄 E = STEPS.md、附錄 F = RESULTS.md）
   → manual.html → DEMIST重現實驗說明書_圖解版.pdf
 
 用法（先跑 ../code/manual_figs.py 更新數據圖）：
@@ -94,6 +95,7 @@ def inline(s):
     s = html.escape(s, quote=False)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r"\1", s)          # Markdown 連結：PDF 裡只留文字
     return s
 
 
@@ -111,6 +113,11 @@ def md_to_html(md):
             i = j + 1
         elif ln.startswith("### "):
             out.append(f"<h4>{inline(ln[4:])}</h4>")
+            i += 1
+        elif ln.startswith("## "):                     # STEPS.md、RESULTS.md 的節
+            out.append(f"<h3>{inline(ln[3:])}</h3>")
+            i += 1
+        elif ln.startswith("# "):                      # 檔案標題：附錄的 h2 已經有了
             i += 1
         elif ln.startswith("|"):
             rows = []
@@ -164,6 +171,12 @@ def main():
         return "\n".join(parts)
 
     doc = re.sub(r"<!--README:([\d,]+)-->", appendix, src)
+
+    def md_file(m):
+        body = open(os.path.join(EXP, m[1]), encoding="utf-8").read()
+        return f"<p style=\"font-size:8.4pt;color:#6b7280\">取自 {m[1]}。</p>\n" + md_to_html(body)
+
+    doc = re.sub(r"<!--MD:([\w.]+)-->", md_file, doc)
     ph = placeholders()
     doc = re.sub(r"\{\{(\w+)\}\}", lambda m: ph[m[1]], doc)
     assert not re.search(r"\{\{\w+\}\}", doc), "還有沒填的 {{…}}"

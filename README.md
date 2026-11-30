@@ -4,7 +4,7 @@
 > Advanced Engineering Informatics 77 (2027) 105412。PDF 在 `~/Downloads/1-s2.0-S1474034626011043-main.pdf`。
 > 作者程式：github.com/CCHENYUCHI/DEMIST-EEG-Source-Localization（commit aa2092f）。
 > 本機複本在 `data/ext_code/demist_repo`。
-> 最後更新：2026-11-28（修訂 2 之後）。
+> 最後更新：2026-11-30（全部評估跑完；結果在 [RESULTS.md](RESULTS.md)）。
 > 圖解版（比喻＋圖）：`manual/DEMIST重現實驗說明書_圖解版.pdf`。重產：先跑 `code/manual_figs.py`，再跑 `manual/build_manual.py`。
 > GitHub（私人）：github.com/dhggdhfnjd/demist-repro（2026-11-29 建立）。repo 裡沒有這些（見 `.gitignore`）：
 > `data/`（資料 3.9 GB，以及沒有授權、只能在本機用的作者程式與 `fx_bids.py`）、`ckpt/`（模型權重）、`paper.txt`（論文全文）。
@@ -20,9 +20,12 @@
   - **Fig 2B**：單源模擬，DEMIST vs MNE vs eLORETA。
   - **Fig 6**：Localize-MI 真實刺激資料，DEMIST vs MNE、dSPM、eLORETA。
 - 成功與否用 8 條事先寫好的標準判定，標準在 `PLAN.md`。
-- 現在狀態：預訓練 v2 在跑，預算 80,000 步（約 47 小時的運算）。DEMIST 還沒有正式結果。
-- **螢幕要打開**。闔上螢幕 Mac 會睡眠，訓練就停。
-- 基線方法（MNE、dSPM、eLORETA）不需要訓練，已經跑完。結果見第 10 節。
+- 現在狀態（11-30 全部跑完）：預訓練 80,000 步（作者步數的 17 %），評估全部做完。
+- 結果：8 條標準 2 條成立（3、8）、6 條不成立。細節在 [RESULTS.md](RESULTS.md)。
+  - 模擬：DEMIST 誤差 25–29 mm，跟 SNR 無關；論文是 8–10 mm。
+  - Localize-MI：DEMIST 誤差 90 mm，AUC 0.44；基線 25–38 mm。微調沒有幫助。
+- 重跑時，**螢幕要打開**。闔上螢幕 Mac 會睡眠，訓練就停。
+- 基線方法（MNE、dSPM、eLORETA、LCMV）不需要訓練。結果見第 10 節。
 
 ---
 
@@ -87,16 +90,18 @@ DEMIST 是一個 transformer。它從頭皮 EEG 估計大腦皮質上 5,003 個�
 | A2 SSVEP | 完成 | S1–S32 訓練、S33–S35 驗證 |
 | P 預訓練 v1 | 停掉（留存） | 少了 Xavier 初始化，跑了 5 小時，存在 `ckpt/pretrain_v1/` |
 | P 預訓練 v2（第一次） | 停掉 | 11-27 23:11 開始；23:32 螢幕闔上後 Mac 睡眠，3.5 小時只跑 900 步（`logs/pretrain_v2_sleep.log`） |
-| **P 預訓練 v2** | **進行中** | 11-28 03:04 重新開始，同設定，預算改成 80,000 步；醒著時每步約 2 秒，預計 11-30 凌晨 4–5 點跑完（含看守重啟）。11-28 15:27 起由 `run_guard.sh` 看守（記憶體洩漏，見下面）。全部評估預計 11-30 下午 4 點左右做完 |
+| **P 預訓練 v2** | **完成** | 11-28 03:04 → 11-30 06:23，80,000 步，運算 46.6 小時；看守重啟 12 次（記憶體洩漏，見下面）。最後驗證 loss：SSVEP 0.167、模擬 0.164 |
 | S1 基線 | 完成 | 修訂 2 重跑 |
 | R0 Localize-MI 準備 | 完成 | 9 參數「traditional」對齊；真值到最近源點中位 8.8 mm |
 | R1 Localize-MI 基線 | 完成 | 頭模型 × 時間窗的比較見第 10.2 節 |
 | R1 LCMV（11-28 加） | 完成 | reg 0.05：Colin27 DLE 30.7、SD 78.3、AUC 0.89；個人頭模型 26.5、69.7、0.89（論文約 39、68、0.92）；20 種 reg 的 DLE 中位都在 30.4–31.4 mm；sub-03 run-06 失敗（缺值） |
-| A3、S2 雙源模擬（11-28 加） | 測試集與基線完成；DEMIST 等預訓練（自動） | 5 種組合 × 100 對 × 7 個 SNR = 3,500 筆（論文 Fig 5） |
-| 對照檢查 C2、C7（11-28 加） | 等預訓練（自動，排在 Localize-MI 之後） | C2：zero-shot 輸入不重新參考；C7：session 源功率三種算法。見 STEPS.md |
-| S1 DEMIST 評估 | 等預訓練（自動接著跑） | 最後存檔約 5 分鐘；學習曲線（每 5 epoch 一個存檔）約 6 分鐘 |
-| R2 DEMIST zero-shot＋微調 | 等預訓練（自動接著跑） | fold A、fold B 分兩個行程跑；11-28 實測微調每步約 1.9 秒、評估每筆約 0.1 秒 → 約 11 小時（A 約 6、B 約 5） |
-| stats | 等上面（自動） | RESULTS.md 由 Claude 看完結果再寫 |
+| A3、S2 雙源模擬（11-28 加） | 完成 | 5 種組合 × 100 對 × 7 個 SNR = 3,500 筆（論文 Fig 5）。SD 對 eLORETA 贏 27/35 格（論文 28）；AUC 沒重現 |
+| 對照檢查 C2、C7（11-28 加） | 完成 | C2：不重新參考 77.3 mm（平均參考 80.9，p 0.18）；C7：最好的算法 55–78 mm。兩者都不是失敗的原因 |
+| S1 DEMIST 評估 | 完成 | DLE 24.5–29.0 mm（論文 8–10）；各 ROI：DEMIST 贏 0、eLORETA 贏 48、沒差別 20（論文 29／18／21）；學習曲線 48.4 → 25.6 mm |
+| R2 DEMIST zero-shot＋微調 | 完成 | zero-shot 80.9 mm；微調 10 輪 90.5 mm、AUC 0.44；50 輪 96.3 mm。fold A 5.4 小時、fold B 4.6 小時 |
+| stats、RESULTS.md | 完成 | 11-30 16:45 跑完；判定見 RESULTS.md |
+| D1、D1b、D2 診斷（11-30 加） | 完成 | 流程沒錯；評估算法讓 eLORETA 也失敗；先平均後 DEMIST 仍找不到短脈衝；訓練目標的最佳解在我們的單位下定位差。見 RESULTS.md 第 9 節 |
+| F1 源圖（11-30 加） | 完成 | 論文 Fig 4、Fig 7 的源圖；`manual/figs/fig_maps_*.png` |
 
 看進度：
 
@@ -165,6 +170,7 @@ demist_repro_20261127/            （在 claude_experiments/ 底下，整個不�
 ├── README.md                     這份說明書
 ├── PLAN.md                       事先定的標準 1–8、偏離表、修訂 1、修訂 2
 ├── STEPS.md                      照論文順序，每一步的對照表（論文／作者程式／我們）
+├── RESULTS.md                    結果：8 條標準的判定、每張圖的數字、對照檢查、診斷、解讀
 ├── .venv/                        Python 環境（transformers 4.46.1，MPS 版 PyTorch）
 ├── code/                         所有程式（見第 5 節）
 ├── data/
@@ -177,11 +183,12 @@ demist_repro_20261127/            （在 claude_experiments/ 底下，整個不�
 │   ├── sim_test_D2*.npy          雙源模擬測試集（Fig 5）
 │   └── lmi_globalrescale/        舊的 7 參數對齊（留著比較）
 ├── ckpt/
-│   ├── pretrain/                 v2 預訓練（進行中）
+│   ├── pretrain/                 v2 預訓練（每 5 epoch 一個存檔；最後一個 ep042_step80000.pt）
+│   ├── finetune_fold{A,B}_ep0{10,50}.pt  Localize-MI 微調後的模型
 │   └── pretrain_v1/              v1（停掉的那次）
 ├── logs/                         每個步驟的紀錄；guard.log、pipeline.status 是看守與自動評估的紀錄
 ├── manual/                       圖解版說明書：PDF、HTML 原稿、build_manual.py、figs/（數據圖）
-└── results/                      CSV、圖、stats_summary.md、之後的 RESULTS.md
+└── results/                      CSV、圖、stats_summary.md、d1_*、f1_maps.npz
 ```
 
 原始資料在 T7 外接碟：
@@ -214,6 +221,10 @@ T7 沒掛載時，`r0`、`r1`、`a2` 會找不到檔案。
 | `r3_variants.py` | — | 對照 C7：session 源功率的三種算法（用存好的微調模型） | `results/r3_variants.csv` | 約 20 分 |
 | `r2_demist_lmi.py` | Fig 6、Fig S4 | DEMIST zero-shot、微調、評估 | `results/r2_demist_lmi.csv` | 約 11 小時（每步 1.9 秒） |
 | `stats.py` | — | 統計檢定、判定標準 1–8、畫圖 | `results/stats_summary.md`、`fig_*.png` | 1 分 |
+| `d1_lmi_sanity.py` | —（論文沒有） | 診斷 D1：答案已知的輸入（模擬式正弦、真背景＋假脈衝、只有背景）走 Localize-MI 同一條流程，DEMIST 與 eLORETA 都跑 | `results/d1_lmi_sanity*.csv`、`d1_lmi_maps.npz` | 約 45 分（第一次要讀 8 kHz epoch；之後用 `data/d1_cache.pkl`） |
+| `d1b_paths.py` | —（論文沒有） | 診斷 D1b：eLORETA 四條評估路徑（每 trial 算功率／先平均／丟壞通道）；DEMIST 先平均 | `results/d1b_paths.csv` | 約 5 分（要先有 `data/d1_cache.pkl`） |
+| `d2_objective_optimum.py` | —（論文沒有） | 診斷 D2：DEMIST 的 loss 的公式解（三種 leadfield 單位讀法）在 S1、Localize-MI 的定位；`--loss` 比 DEMIST 與最佳解的 loss | `results/d2_*.csv` | CPU 約 10 分；`--loss` 約 10 分 |
+| `f1_maps.py` | Fig 4、Fig 7 | 源圖用的源功率（S1 的淺、深各一點；Localize-MI 的 sub-01、sub-05 各一個 session） | `results/f1_maps.npz` | 約 3 分 |
 | `s1_snr_probe.py` | — | 試四種 SNR 定義（修訂 1 的依據） | `results/s1_snr_probe.csv` | — |
 | `manual_figs.py` | — | 圖解版說明書的數據圖（頭模型、leadfield、嫌疑地圖、基線、訓練進度） | `manual/figs/` | 約 1 分 |
 
@@ -274,6 +285,11 @@ nohup caffeinate -i ./run_guard.sh >> ../logs/guard.log 2>&1 &
 ../.venv/bin/python r2_demist_lmi.py <ckpt> --folds B --out r2_demist_lmi_B.csv
 ../.venv/bin/python r2_demist_lmi.py <ckpt> --lmi ../data/lmi_noref --folds --out r2_demist_lmi_noref.csv
 ../.venv/bin/python r3_variants.py <ckpt>
+../.venv/bin/python d1_lmi_sanity.py <ckpt> ../ckpt/finetune_foldA_ep010.pt
+../.venv/bin/python f1_maps.py <ckpt> ../ckpt/finetune_foldA_ep010.pt
+../.venv/bin/python d1b_paths.py <ckpt> ../ckpt/finetune_foldA_ep010.pt
+../.venv/bin/python d2_objective_optimum.py
+../.venv/bin/python d2_objective_optimum.py --loss <ckpt> ../ckpt/finetune_foldA_ep010.pt
 ```
 
 兩個 r2 檔合併成 `results/r2_demist_lmi.csv`（zero-shot 用 fold A 那次；做法見 `run_guard.sh` 最後一段），再跑：
@@ -472,13 +488,21 @@ DLE 中位數（mm），SNR 當線性功率比：
 - 程式錯誤紀錄：個人頭模型第一次算錯座標框（源點在 head 框、真值在 MRI 框），DLE 被高估。
   已修正。錯的結果放在 `results/_wrong_frame/`，不要用。
 
-### 10.3 DEMIST
+### 10.3 DEMIST（11-30，完整結果在 [RESULTS.md](RESULTS.md)）
 
-- 還沒有正式結果。S1 預計 2026-11-30 清晨，Localize-MI 預計 11-30 下午 4 點左右。
-- v1 第 4 個 epoch 的快速檢查（每 ROI 2 個點）：DLE 中位 40–57 mm，AUC 0.90–0.92。還不會定位。
-  論文的完整模型是 8–10 mm。第 4 個 epoch 約是作者步數的 1.5 %，這個結果不代表最後的表現。
-- v2 第 5 個 epoch（9,375 步，約作者步數的 2 %）的快速檢查（每 ROI 2 個點）：DLE 中位 45–52 mm，AUC 0.87–0.93。
-  也還不會定位。預訓練結束後，看守會把每 5 個 epoch 的存檔都跑一次，畫成學習曲線。
+| | 我們 | 論文 |
+|---|---|---|
+| S1 DLE 中位（7 個 SNR） | 24.5–29.0 mm，跟 SNR 無關 | 約 8–10 mm，跟 SNR 無關 |
+| 各 ROI 對 eLORETA（贏／輸／沒差別） | 0／48／20 | 29／18／21 |
+| 雙源 SD 對 eLORETA（35 格中 DEMIST 贏） | 27 | 28 |
+| 雙源 AUC 對 eLORETA（贏／輸／沒差別） | 7／26／2 | 15／17／3 |
+| Localize-MI DLE（微調 10 輪） | 90.5 mm | 約 21 mm |
+| Localize-MI AUC（微調 10 輪） | 0.44 | 約 0.98 |
+| 8 條標準 | 成立 3、8；不成立 1、2、4、5、6、7 | — |
+
+- 學習曲線（S1 子集）：48.4 mm（9,375 步）→ 25.6 mm（80,000 步），還在降，但越來越慢。
+- 照事先的約定，判讀寫「可能是訓練不足」。Localize-MI 的失敗比 S1 嚴重得多，原因的檢查見 RESULTS.md 第 8–10 節。
+- 舊的快速檢查：v1 第 4 個 epoch DLE 40–57 mm；v2 第 5 個 epoch 45–52 mm（每 ROI 2 點）。
 
 ---
 
@@ -517,8 +541,15 @@ SD 公式（已改成作者用的 P²），以及頭模型（論文的基線數�
 v1 只跑了 48 小時中的 5 小時，這時重跑損失最小。v1 留在 `ckpt/pretrain_v1/`。
 
 **Q：DEMIST 的結果會受訓練長度影響嗎？**
-會，影響可能很大。我們的步數約是作者的 17 %，資料量約是作者每個 epoch 的 1/5。
-如果 DEMIST 表現不如論文，要先考慮訓練不足。
+會。我們的步數約是作者的 17 %，資料量約是作者每個 epoch 的 1/5。
+但診斷 D2 顯示，在我們的 leadfield 單位下，「練得越多」會把模型推向一個噪音大時定位差的解（RESULTS.md 第 9.3 節）。
+所以只靠多練，不一定會到論文的數字。
+
+**Q：DEMIST 在 Localize-MI 為什麼失敗？是程式寫錯嗎？**
+不是程式錯：同樣的模擬源放進 Localize-MI 的幾何，DEMIST 跟 S1 一樣是 27 mm。
+失敗有兩層。第一，評估算法：每個 trial 的窗大多是背景，這樣算連 eLORETA 也失敗；基線靠先平均 trial 才成功。
+第二，DEMIST 本身：先平均之後，它還是找不到刺激點的短脈衝。另外，在我們的 leadfield 單位下，訓練目標的最佳解本身就定位差。
+細節在 RESULTS.md 第 9、10 節。
 
 **Q：中途當掉怎麼辦？**
 重跑 `p_pretrain.py`。它會從 `ckpt/pretrain/latest.pt` 接著跑，累計時間也會接著算。

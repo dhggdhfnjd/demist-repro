@@ -67,3 +67,24 @@
 ./run_guard.sh: line 50: 92025 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
 11-29 21:43:44 啟動預訓練 pid 12510
 11-29 23:14:51 epoch 36（step 67500）存好；footprint 34 GB（門檻 40）
+11-30 00:21:14 epoch 37（step 69375）存好；footprint 39 GB（門檻 40）
+11-30 01:26:17 epoch 38（step 71250）存好；footprint 44 GB（門檻 40）
+11-30 01:26:17 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 12510 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-30 01:26:23 啟動預訓練 pid 45561
+11-30 02:30:07 epoch 39（step 73125）存好；footprint 34 GB（門檻 40）
+11-30 03:34:14 epoch 40（step 75000）存好；footprint 39 GB（門檻 40）
+11-30 04:38:17 epoch 41（step 76875）存好；footprint 44 GB（門檻 40）
+11-30 04:38:17 重啟，放掉洩漏的記憶體
+./run_guard.sh: line 50: 45561 Terminated: 15          nohup "$PY" p_pretrain.py --max_steps 80000 >> ../logs/pretrain.stdout 2>&1
+11-30 04:38:23 啟動預訓練 pid 66708
+11-30 05:41:47 epoch 42（step 78750）存好；footprint 34 GB（門檻 40）
+11-30 06:24:09 預訓練結束：../ckpt/pretrain/ep042_step80000.pt
+11-30 06:24:09 狀態：EVAL S1 評估中（ep042_step80000）
+11-30 06:28:07 狀態：EVAL S1 學習曲線中
+11-30 06:31:32 狀態：EVAL 雙源模擬（DEMIST）
+11-30 06:33:01 狀態：S1_DONE r2 fold A（Localize-MI 微調）中
+11-30 11:57:28 狀態：S1_DONE r2 fold B 中
+11-30 16:31:22 狀態：S1_DONE 對照檢查中（C2 不重新參考、C7 評估單位）
+兩次 zero-shot 的最大差： {'dle': 0.0, 'auc': 0.0}
+11-30 16:45:44 狀態：ALL_DONE 全部完成

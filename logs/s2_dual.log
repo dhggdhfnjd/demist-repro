@@ -1,0 +1,11 @@
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/model_io.py:18: UserWarning: SLTConfig: encoder_n=4 / decoder_n=4 are legacy fields and are IGNORED; the encoder and decoder are both N=6 layers deep. Set N to change depth.
+  return EEG2Source2EEG_autoregressive(SLTConfig(**{**CFG, **over}))
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/results/s2_demist_ep042_step80000.csv
+            sd    auc
+method  DEMIST DEMIST
+topo                 
+0       38.330  0.985
+1       32.660  0.966
+2       36.644  0.622
+3       69.927  0.406
+4       61.974  0.355

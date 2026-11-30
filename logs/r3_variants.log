@@ -1,0 +1,24 @@
+/Users/lidahuang/Desktop/EEG_Tommy_shu/claude_experiments/demist_repro_20261127/code/model_io.py:18: UserWarning: SLTConfig: encoder_n=4 / decoder_n=4 are legacy fields and are IGNORED; the encoder and decoder are both N=6 layers deep. Set N to change depth.
+  return EEG2Source2EEG_autoregressive(SLTConfig(**{**CFG, **over}))
+DEMIST_zeroshot none 完成
+DEMIST_ft_ep10 A_sub01-04 完成
+DEMIST_ft_ep50 A_sub01-04 完成
+DEMIST_ft_ep10 B_sub05-07 完成
+DEMIST_ft_ep50 B_sub05-07 完成
+                                         dle      sd    auc
+model           fold       agg                             
+DEMIST_ft_ep10  A_sub01-04 evoked     97.935  89.413  0.586
+                           meanJ      77.848  81.310  0.587
+                           trialpow   90.460  89.850  0.439
+                B_sub05-07 evoked     76.329  83.059  0.512
+                           meanJ      61.815  76.594  0.475
+                           trialpow   78.051  86.162  0.384
+DEMIST_ft_ep50  A_sub01-04 evoked    100.426  86.491  0.631
+                           meanJ      61.668  77.796  0.590
+                           trialpow   96.341  89.279  0.452
+                B_sub05-07 evoked     88.603  83.195  0.665
+                           meanJ      55.111  72.570  0.518
+                           trialpow   82.470  86.571  0.424
+DEMIST_zeroshot none       evoked     86.250  82.376  0.378
+                           meanJ      68.290  87.234  0.393
+                           trialpow   80.890  89.032  0.303
